@@ -1,0 +1,35 @@
+{
+  "page_title": "SOTAVENTO",
+  "meta_description": "",
+  "full_text": "01 800 500 7788        dpromocion@us.edu.mx",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "font",
+              "text": "01 800 500 7788        dpromocion@us.edu.mx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [],
+  "task_id": "universidad-de-sotavento__main__2020",
+  "university": "UNIVERSIDAD DE SOTAVENTO",
+  "site_type": "main",
+  "year": 2020,
+  "source_url": "https://web.archive.org/web/20201101003419/http://www.us.edu.mx/"
+}

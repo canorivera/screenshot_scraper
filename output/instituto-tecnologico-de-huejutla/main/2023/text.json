@@ -1,0 +1,614 @@
+{
+  "page_title": "TecNM Huejutla",
+  "meta_description": "",
+  "full_text": "Trámites Gobierno TecNM campus Huejutla Plantel Mensaje del director Filosofía educativa Organigrama Ubicación Inscripciones Nuevo ingreso Estudiantes Registrate como estudiante Realizar inscripción/reinscripcion ¿Olvidaste tu contraseña? Egresados Oferta educativa Avisos Servicios escolares Vinculación Galerías Descargas MINDBOX TecNM TecNM virtual Repositorio TecNM Reglamento de Estudiantes Noticias recientes Estímulos Administrativos 2024 Maestro Altamirano 2024 INFORME DE RENDICIÓN DE CUENTAS 2022 Valor del Mes Periodo de Convalidación, Traslado y Equivalencia DIRECTORIO: CENTROS DE JUSTICIA PARA LAS MUJERES. Inscripciones y reinscripciones abiertas Convenio de Colaboración con la SEDAGRO y la SEP del Estado de Hidalgo. PRODUCCION DE TALLER DE CARNES Certificación como una institución 100% libre de plástico 45 aniversario de la fundación del TecNM campus I. T. Huejutla Siguenos en nuestras redes Cargando OCC Widget Dirección Carretera Huejutla-Chalahuiyapa, Km 5.5 Huejutla de Reyes, Hidalgo C. P. 43000 Contacto Teléfono: (01- 789) 89-6-06-48 Email: dir_huejutla@tecnm.mx Enlaces Rendición de cuentas Calendario Buzón de comentarios y sugerencias Bolsa de trabajo CONRICYT Síguenos en Visitas:  565439 © Copyright 2021 TecNM - Todos los Derechos Reservados Aviso de Privacidad Última actualización: 25/06/2021 Enlaces Participa Publicaciones Oficiales Marco Jurídico Plataforma Nacional de Transparencia ¿Qué es gob.mx? Es el portal único de trámites, información y participación ciudadana. Leer más... Portal de datos abiertos Declaración de accesibilidad Aviso de privacidad integral Aviso de privacidad simplificado Términos y Condiciones Política de seguridad Mapa de sitio Denuncia contra servidores públicos Síguenos en",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "header",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "a",
+              "text": "Trámites",
+              "href": "https://www.gob.mx/tramites"
+            },
+            {
+              "tag": "a",
+              "text": "Gobierno",
+              "href": "https://www.gob.mx/gobierno"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "header",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "h1",
+              "text": "TecNM campus Huejutla"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "nav",
+      "children": [
+        {
+          "tag": "ul",
+          "children": [
+            {
+              "tag": "li",
+              "text": "Plantel Mensaje del director Filosofía educativa Organigrama Ubicación"
+            },
+            {
+              "tag": "li",
+              "text": "Inscripciones Nuevo ingreso Estudiantes Registrate como estudiante Realizar inscripción/reinscripcion ¿Olvidaste tu contraseña? Egresados"
+            },
+            {
+              "tag": "li",
+              "text": "Oferta educativa"
+            },
+            {
+              "tag": "li",
+              "text": "Avisos Servicios escolares Vinculación"
+            },
+            {
+              "tag": "li",
+              "text": "Galerías"
+            },
+            {
+              "tag": "li",
+              "text": "Descargas"
+            },
+            {
+              "tag": "li",
+              "text": "MINDBOX"
+            },
+            {
+              "tag": "li",
+              "text": "TecNM TecNM virtual Repositorio TecNM Reglamento de Estudiantes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "main",
+              "children": [
+                {
+                  "tag": "h2",
+                  "text": "Noticias recientes"
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "Estímulos Administrativos 2024",
+                      "href": "?vista=evento&val=142"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "Maestro Altamirano 2024",
+                      "href": "?vista=evento&val=141"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "INFORME DE RENDICIÓN DE CUENTAS 2022",
+                      "href": "?vista=evento&val=135"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "Valor del Mes",
+                      "href": "?vista=evento&val=131"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "Periodo de Convalidación, Traslado y Equivalencia",
+                      "href": "?vista=evento&val=129"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "DIRECTORIO: CENTROS DE JUSTICIA PARA LAS MUJERES.",
+                      "href": "?vista=evento&val=116"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "Inscripciones y reinscripciones abiertas",
+                      "href": "?vista=evento&val=111"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "Convenio de Colaboración con la SEDAGRO y la SEP del Estado de Hidalgo.",
+                      "href": "?vista=evento&val=108"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "PRODUCCION DE TALLER DE CARNES",
+                      "href": "?vista=evento&val=103"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "Certificación como una institución 100% libre de plástico",
+                      "href": "?vista=evento&val=93"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "45 aniversario de la fundación del TecNM campus I. T. Huejutla",
+                      "href": "?vista=evento&val=86"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "h2",
+                  "text": "Siguenos en nuestras redes"
+                },
+                {
+                  "tag": "#text",
+                  "text": "Page plugin's width will be 190px"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "#text",
+          "text": "Cargando OCC Widget"
+        }
+      ]
+    },
+    {
+      "tag": "footer",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h5",
+                      "text": "Dirección"
+                    },
+                    {
+                      "tag": "p",
+                      "text": "Carretera Huejutla-Chalahuiyapa, Km 5.5 Huejutla de Reyes, Hidalgo C. P. 43000"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h5",
+                      "text": "Contacto"
+                    },
+                    {
+                      "tag": "p",
+                      "text": "Teléfono: (01- 789) 89-6-06-48 Email: dir_huejutla@tecnm.mx"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h5",
+                      "text": "Enlaces"
+                    },
+                    {
+                      "tag": "ul",
+                      "children": [
+                        {
+                          "tag": "li",
+                          "text": "Rendición de cuentas"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Calendario"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Buzón de comentarios y sugerencias"
+                        },
+                        {
+                          "tag": "#text",
+                          "text": "li class=\"Info__Item\"><a class=\"Info__link\" href=\"\" target=\"_blank\">Sistemas de gestión</a></li"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Bolsa de trabajo"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "CONRICYT"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h5",
+                      "text": "Síguenos en"
+                    },
+                    {
+                      "tag": "p",
+                      "text": "Visitas:  565439"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": "© Copyright 2021 TecNM - Todos los Derechos Reservados Aviso de Privacidad Última actualización: 25/06/2021"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "h5",
+                          "text": "Enlaces"
+                        },
+                        {
+                          "tag": "ul",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "text": "Participa"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "Publicaciones Oficiales"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "Marco Jurídico"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "Plataforma Nacional de Transparencia"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h5",
+                      "text": "¿Qué es gob.mx?"
+                    },
+                    {
+                      "tag": "p",
+                      "text": "Es el portal único de trámites, información y participación ciudadana. Leer más..."
+                    },
+                    {
+                      "tag": "ul",
+                      "children": [
+                        {
+                          "tag": "li",
+                          "text": "Portal de datos abiertos"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Declaración de accesibilidad"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Aviso de privacidad integral"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Aviso de privacidad simplificado"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Términos y Condiciones"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Política de seguridad"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Mapa de sitio"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "h5",
+                          "text": "Denuncia contra servidores públicos"
+                        },
+                        {
+                          "tag": "h5",
+                          "text": "Síguenos en"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Trámites",
+      "href": "https://www.gob.mx/tramites"
+    },
+    {
+      "text": "Gobierno",
+      "href": "https://www.gob.mx/gobierno"
+    },
+    {
+      "text": "Mensaje del director",
+      "href": "?vista=director"
+    },
+    {
+      "text": "Filosofía educativa",
+      "href": "?vista=filosofia"
+    },
+    {
+      "text": "Organigrama",
+      "href": "?vista=organigrama"
+    },
+    {
+      "text": "Ubicación",
+      "href": "?vista=maps"
+    },
+    {
+      "text": "Nuevo ingreso",
+      "href": "https://ithuejutla.mindbox.app/login/aspirante"
+    },
+    {
+      "text": "Registrate como estudiante",
+      "href": "estudiantes/?vista=registro"
+    },
+    {
+      "text": "Realizar inscripción/reinscripcion",
+      "href": "estudiantes/?vista=login"
+    },
+    {
+      "text": "¿Olvidaste tu contraseña?",
+      "href": "estudiantes/?vista=recuperar"
+    },
+    {
+      "text": "Egresados",
+      "href": "egresados"
+    },
+    {
+      "text": "Oferta educativa",
+      "href": "?vista=carreras"
+    },
+    {
+      "text": "Servicios escolares",
+      "href": "?vista=se"
+    },
+    {
+      "text": "Vinculación",
+      "href": "?vista=vin"
+    },
+    {
+      "text": "Galerías",
+      "href": "?vista=galerias"
+    },
+    {
+      "text": "Descargas",
+      "href": "?vista=descargas"
+    },
+    {
+      "text": "MINDBOX",
+      "href": "https://ithuejutla.mindbox.app/login/aspirante"
+    },
+    {
+      "text": "TecNM virtual",
+      "href": "https://www.tecnm.mx/?vista=TecNM_Virtual"
+    },
+    {
+      "text": "Repositorio TecNM",
+      "href": "https://rinacional.tecnm.mx/"
+    },
+    {
+      "text": "Reglamento de Estudiantes",
+      "href": "https://www.tecnm.mx/normateca/Direcci%C3%B3n%20de%20Asuntos%20Escolares%20y%20Apoyo%20a%20Estudiantes/Reglamento_de_Estudiantes_del_TecNM.pdf"
+    },
+    {
+      "text": "Estímulos Administrativos 2024",
+      "href": "?vista=evento&val=142"
+    },
+    {
+      "text": "Maestro Altamirano 2024",
+      "href": "?vista=evento&val=141"
+    },
+    {
+      "text": "INFORME DE RENDICIÓN DE CUENTAS 2022",
+      "href": "?vista=evento&val=135"
+    },
+    {
+      "text": "Valor del Mes",
+      "href": "?vista=evento&val=131"
+    },
+    {
+      "text": "Periodo de Convalidación, Traslado y Equivalencia",
+      "href": "?vista=evento&val=129"
+    },
+    {
+      "text": "DIRECTORIO: CENTROS DE JUSTICIA PARA LAS MUJERES.",
+      "href": "?vista=evento&val=116"
+    },
+    {
+      "text": "Inscripciones y reinscripciones abiertas",
+      "href": "?vista=evento&val=111"
+    },
+    {
+      "text": "Convenio de Colaboración con la SEDAGRO y la SEP del Estado de Hidalgo.",
+      "href": "?vista=evento&val=108"
+    },
+    {
+      "text": "PRODUCCION DE TALLER DE CARNES",
+      "href": "?vista=evento&val=103"
+    },
+    {
+      "text": "Certificación como una institución 100% libre de plástico",
+      "href": "?vista=evento&val=93"
+    },
+    {
+      "text": "45 aniversario de la fundación del TecNM campus I. T. Huejutla",
+      "href": "?vista=evento&val=86"
+    },
+    {
+      "text": "Rendición de cuentas",
+      "href": "documentos/Rendicion.pdf"
+    },
+    {
+      "text": "Calendario",
+      "href": "documentos/CalendarioITHuejutla.pdf"
+    },
+    {
+      "text": "Buzón de comentarios y sugerencias",
+      "href": "?vista=comentario"
+    },
+    {
+      "text": "Bolsa de trabajo",
+      "href": "http://tecnm.occ.com.mx/Bolsa_Trabajo"
+    },
+    {
+      "text": "CONRICYT",
+      "href": "https://www.conricyt.mx/"
+    },
+    {
+      "text": "Aviso de Privacidad",
+      "href": "https://www.gob.mx/cms/uploads/attachment/file/328462/Proyecto_Aviso_Privacidad_TecNM_16052018.pdf"
+    },
+    {
+      "text": "Participa",
+      "href": "https://participa.gob.mx/"
+    },
+    {
+      "text": "Publicaciones Oficiales",
+      "href": "https://www.gob.mx/publicaciones"
+    },
+    {
+      "text": "Marco Jurídico",
+      "href": "http://www.ordenjuridico.gob.mx/"
+    },
+    {
+      "text": "Plataforma Nacional de Transparencia",
+      "href": "https://consultapublicamx.inai.org.mx/vut-web/"
+    },
+    {
+      "text": "Leer más...",
+      "href": "https://www.gob.mx/que-es-gobmx"
+    },
+    {
+      "text": "Portal de datos abiertos",
+      "href": "https://datos.gob.mx/"
+    },
+    {
+      "text": "Declaración de accesibilidad",
+      "href": "https://www.gob.mx/accesibilidad"
+    },
+    {
+      "text": "Aviso de privacidad integral",
+      "href": "https://www.gob.mx/privacidadintegral"
+    },
+    {
+      "text": "Aviso de privacidad simplificado",
+      "href": "https://www.gob.mx/privacidadsimplificado"
+    },
+    {
+      "text": "Términos y Condiciones",
+      "href": "https://www.gob.mx/terminos"
+    },
+    {
+      "text": "Política de seguridad",
+      "href": "https://www.gob.mx/terminos#medidas-seguridad-informacion"
+    },
+    {
+      "text": "Mapa de sitio",
+      "href": "https://www.gob.mx/sitemap"
+    },
+    {
+      "text": "Denuncia contra servidores públicos",
+      "href": "https://www.gob.mx/tramites/ficha/presentacion-de-quejas-y-denuncias-en-la-sfp/SFP54"
+    }
+  ],
+  "task_id": "instituto-tecnologico-de-huejutla__main__2023",
+  "university": "INSTITUTO TECNOLOGICO DE HUEJUTLA",
+  "site_type": "main",
+  "year": 2023,
+  "source_url": "https://web.archive.org/web/20231203153418/http://huejutla.tecnm.mx/"
+}

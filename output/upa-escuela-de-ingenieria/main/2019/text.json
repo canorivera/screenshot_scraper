@@ -1,0 +1,37 @@
+{
+  "page_title": "upapnl",
+  "meta_description": "",
+  "full_text": "",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "body start html embeds start"
+    },
+    {
+      "tag": "#text",
+      "text": "body start html embeds end"
+    },
+    {
+      "tag": "#text",
+      "text": "body end html embeds start"
+    },
+    {
+      "tag": "#text",
+      "text": "body end html embeds end"
+    }
+  ],
+  "links": [],
+  "task_id": "upa-escuela-de-ingenieria__main__2019",
+  "university": "UPA ESCUELA DE INGENIERÍA",
+  "site_type": "main",
+  "year": 2019,
+  "source_url": "https://web.archive.org/web/20191019230546/https://www.upapnl.edu.mx/"
+}

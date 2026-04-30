@@ -1,0 +1,305 @@
+{
+  "page_title": "UTTECAM",
+  "meta_description": "",
+  "full_text": "Nosotros Servicios Escolares Vinculación Becas Extensión Universitaria Nosotros Servicios Escolares Vinculación Becas Extensión Universitaria Normatividad Finanzas Recursos Humanos Transparencia Planeación y Evaluación SIG Información y Estadística Calendario Escolar Biblioteca Catálogo de Biblioteca E-Libro Correo electrónico uttecam@uttecam.com Teléfono +52-249-422-3303 Ubicación Avenida, Universidad Tecnológica 1, Barrio la Villita, 75483 Tecamachalco, Pue.",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "header",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "nav",
+                              "children": [
+                                {
+                                  "tag": "ul",
+                                  "children": [
+                                    {
+                                      "tag": "li",
+                                      "text": "Nosotros"
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "text": "Servicios Escolares"
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "text": "Vinculación"
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "text": "Becas"
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "text": "Extensión Universitaria"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "nav",
+                      "children": [
+                        {
+                          "tag": "ul",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "text": "Nosotros"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "Servicios Escolares"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "Vinculación"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "Becas"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "Extensión Universitaria"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "footer",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "ul",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "text": "Normatividad"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "Finanzas"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "Recursos Humanos"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "Transparencia"
+                            },
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "h1",
+                                  "text": "Planeación y Evaluación"
+                                },
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "text": "SIG",
+                                      "href": "https://uttecam.edu.mx/sig"
+                                    },
+                                    {
+                                      "tag": "a",
+                                      "text": "Información y Estadística",
+                                      "href": "https://uttecam.edu.mx/informaciónyEstadística"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "ul",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "text": "Calendario Escolar"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "Biblioteca Catálogo de Biblioteca E-Libro"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "ul",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "text": "Correo electrónico uttecam@uttecam.com"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "Teléfono +52-249-422-3303"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "Ubicación Avenida, Universidad Tecnológica 1, Barrio la Villita, 75483 Tecamachalco, Pue."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Nosotros",
+      "href": "https://uttecam.edu.mx/nosotros"
+    },
+    {
+      "text": "Servicios Escolares",
+      "href": "https://uttecam.edu.mx/serviciosEscolares"
+    },
+    {
+      "text": "Vinculación",
+      "href": "https://uttecam.edu.mx/vinculacion"
+    },
+    {
+      "text": "Becas",
+      "href": "https://uttecam.edu.mx/becas"
+    },
+    {
+      "text": "Extensión Universitaria",
+      "href": "#"
+    },
+    {
+      "text": "Nosotros",
+      "href": "https://uttecam.edu.mx/nosotros"
+    },
+    {
+      "text": "Servicios Escolares",
+      "href": "https://uttecam.edu.mx/serviciosEscolares"
+    },
+    {
+      "text": "Vinculación",
+      "href": "https://uttecam.edu.mx/vinculacion"
+    },
+    {
+      "text": "Becas",
+      "href": "https://uttecam.edu.mx/becas"
+    },
+    {
+      "text": "Extensión Universitaria",
+      "href": "#"
+    },
+    {
+      "text": "Normatividad",
+      "href": "https://uttecam.edu.mx/normatividad"
+    },
+    {
+      "text": "Finanzas",
+      "href": "https://uttecam.edu.mx/finanzas"
+    },
+    {
+      "text": "Recursos Humanos",
+      "href": "https://uttecam.edu.mx/recursosHumanos"
+    },
+    {
+      "text": "Transparencia",
+      "href": "https://uttecam.edu.mx/plataformaNacionaldeTransparencia"
+    },
+    {
+      "text": "SIG",
+      "href": "https://uttecam.edu.mx/sig"
+    },
+    {
+      "text": "Información y Estadística",
+      "href": "https://uttecam.edu.mx/informaciónyEstadística"
+    },
+    {
+      "text": "Calendario Escolar",
+      "href": "CALENDARIO UTTECAM  2024-2025 .pdf"
+    },
+    {
+      "text": "Catálogo de Biblioteca",
+      "href": "https://sibisut.utleon.edu.mx/janium-bin/busqueda_avanzada.pl?Id=20240718102448"
+    },
+    {
+      "text": "E-Libro",
+      "href": "https://elibro.net/es/lc/uttecam/login_usuario/?next=/es/lc/uttecam/inicio/"
+    },
+    {
+      "text": "uttecam@uttecam.com",
+      "href": "mailto:uttecam@uttecam.com"
+    },
+    {
+      "text": "+52-249-422-3303",
+      "href": "tel:+522494223303"
+    },
+    {
+      "text": "Avenida, Universidad Tecnológica 1, Barrio la Villita, 75483 Tecamachalco, Pue.",
+      "href": "https://maps.app.goo.gl/D2ipdKmru5fa1m437"
+    }
+  ],
+  "task_id": "universidad-tecnologica-de-tecamachalco__main__2024",
+  "university": "UNIVERSIDAD TECNOLÓGICA DE TECAMACHALCO",
+  "site_type": "main",
+  "year": 2024,
+  "source_url": "https://web.archive.org/web/20241103153305/https://uttecam.edu.mx/"
+}

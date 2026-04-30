@@ -1,0 +1,21 @@
+{
+  "page_title": "",
+  "meta_description": "",
+  "full_text": "502 Bad Gateway The server returned an invalid or incomplete response.",
+  "structure": [
+    {
+      "tag": "h1",
+      "text": "502 Bad Gateway"
+    },
+    {
+      "tag": "#text",
+      "text": "The server returned an invalid or incomplete response."
+    }
+  ],
+  "links": [],
+  "task_id": "instituto-tecnologico-autonomo-de-mexico__main__2019",
+  "university": "INSTITUTO TECNOLÓGICO AUTÓNOMO DE MÉXICO",
+  "site_type": "main",
+  "year": 2019,
+  "source_url": "https://web.archive.org/web/20191101034135/http://itam.mx/"
+}

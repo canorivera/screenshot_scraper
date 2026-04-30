@@ -1,0 +1,119 @@
+{
+  "page_title": "Universidad Vasco de Quiroga",
+  "meta_description": "",
+  "full_text": "24-11-2009 | 3:04:55 pm Buscar: Nuestra Universidad Oferta Académica Servicios UVAQ Actividades Académicas Servidor UVAQ Servidor Alumnos Educación  a   Distancia Acceso a la Plataforma Virtual UVAQ Educación Continua Educación a distancia Centro de Idiomas Internacional CAPS Intranet UVAQ Universidad Vasco de Quiroga A.C., Avenida Juan Pablo II No. 555 Col. Sta. María de Guido C.P. 58090, Morelia, Mich., México. Tel. (443) 323 51 71 webmaster@uvaq.edu.mx loading",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "WEBSITECEO:END:{764EEF2E-BC11-45CF-8627-300CE1BA2219}"
+    },
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "<body onload=\"MM_preloadImages('imagenes/btn-over_01.jpg','imagenes/btn-over_02.jpg','imagenes/btn-over_03.jpg','imagenes/btn-over_04.jpg')\">"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "24-11-2009 | 3:04:55 pm Buscar: Nuestra Universidad Oferta Académica Servicios UVAQ Actividades Académicas"
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Servidor UVAQ Servidor Alumnos Educación  a   Distancia Acceso a la Plataforma Virtual"
+                },
+                {
+                  "tag": "td",
+                  "text": "UVAQ Educación Continua Educación a distancia Centro de Idiomas Internacional CAPS Intranet UVAQ"
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Universidad Vasco de Quiroga A.C., Avenida Juan Pablo II No. 555 Col. Sta. María de Guido C.P. 58090, Morelia, Mich., México. Tel. (443) 323 51 71 webmaster@uvaq.edu.mx"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "span",
+      "text": "loading"
+    }
+  ],
+  "links": [
+    {
+      "text": "Nuestra Universidad",
+      "href": "interior.php?c=40&j=1"
+    },
+    {
+      "text": "Oferta Académica",
+      "href": "interior.php?c=64&j=2"
+    },
+    {
+      "text": "Servicios UVAQ",
+      "href": "interior.php?c=65&j=3"
+    },
+    {
+      "text": "Actividades Académicas",
+      "href": "interior.php?c=63&j=4"
+    },
+    {
+      "text": "UVAQ",
+      "href": "https://www.uvaq.edu.mx/"
+    },
+    {
+      "text": "Educación Continua",
+      "href": "interior.php?c=58&j=2"
+    },
+    {
+      "text": "Educación a distancia",
+      "href": "interior.php?c=66&j=2"
+    },
+    {
+      "text": "Centro de Idiomas",
+      "href": "https://www.uvaq.edu.mx/centroidiomas/index.php?c=68"
+    },
+    {
+      "text": "Internacional",
+      "href": "internacional/index.php?c=74"
+    },
+    {
+      "text": "CAPS",
+      "href": "interior.php?c=48"
+    },
+    {
+      "text": "Intranet UVAQ",
+      "href": "interior.php?c=56&j=3"
+    }
+  ],
+  "task_id": "universidad-vasco-de-quiroga-campus-santa-maria__main__2009",
+  "university": "UNIVERSIDAD VASCO DE QUIROGA - CAMPUS SANTA MARÍA",
+  "site_type": "main",
+  "year": 2009,
+  "source_url": "https://web.archive.org/web/20091124214448/http://www.uvaq.edu.mx:80/"
+}

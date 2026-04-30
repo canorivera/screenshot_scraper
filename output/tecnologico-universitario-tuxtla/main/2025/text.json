@@ -1,0 +1,937 @@
+{
+  "page_title": "Inicio | TuTuxtla E-Learning",
+  "meta_description": "Tecnologico Universitario Tuxtla",
+  "full_text": "Saltar al contenido principal Inicio Más Buscar Cerrar Alternar entrada de búsqueda Español - México ‎(es_mx)‎ English ‎(en)‎ Español - México ‎(es_mx)‎ Iniciar sesión (ingresar) Inicio Bloques Omitir Sistema SAEKO Sistema SAEKO Consulta tus calificaciones Ingresa al sistema SAEKO para revisar tus calificaciones, asistencia y más. Iniciar sesión en SAEKO Usa tu cuenta institucional para acceder. Omitir Biblioteca Virtual Biblioteca Virtual Biblioteca Virtual Acceso a e-Libro Ingresa a la Biblioteca Virtual para consultar tus recursos digitales. Iniciar sesión en e-Libro Utiliza tus credenciales institucionales para acceder. Omitir REGLAMENTO GENERAL INTERNO DEL TECNOLÓGICO UNIVERSITARIO TUXTLA REGLAMENTO GENERAL INTERNO DEL TECNOLÓGICO UNIVERSITARIO TUXTLA Descargar el Reglamento Tecnologico Universitario Tuxtla Omitir avisos del sitio Avisos del sitio REGLAMENTO GENERAL INTERNO DEL TECNOLÓGICO UNIVERSITARIO TUXTLA por ADM Ivan de Jesus Ramirez Lopez - lunes, 10 de noviembre de 2025, 11:52 Comunidad estudiantil y docentes: Les compartimos el Reglamento Interno del Tecnológico Universitario Tuxtla. Este documento reúne las normas y lineamientos que rigen nuestra vida académica, administrativa y formativa dentro de la institución. Descargar Reglamento (Editado por ADM- ANA LAURA MANCILLA VEGA - envío original lunes, 10 de noviembre de 2025, 11:52) Enlace permanente Discutir este tópico/tema (0 respuestas hasta el momento) ¡Aviso importante! por ADM Ivan de Jesus Ramirez Lopez - martes, 18 de noviembre de 2025, 11:02 Enlace permanente Discutir este tópico/tema (0 respuestas hasta el momento) ¡Aviso importante! por ADM Ivan de Jesus Ramirez Lopez - viernes, 7 de noviembre de 2025, 15:47 Enlace permanente Discutir este tópico/tema (0 respuestas hasta el momento) Tópicos/Temas antiguos... Usted no ha iniciado sesión. ( Iniciar sesión (ingresar) ) Resumen de conservación de datos Obtener la App Mobile Impulsado por Moodle",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "a",
+              "text": "Saltar al contenido principal",
+              "href": "#maincontent"
+            }
+          ]
+        },
+        {
+          "tag": "nav",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "nav",
+                      "children": [
+                        {
+                          "tag": "ul",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "text": "Inicio"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "Más"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "form",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "label",
+                                      "text": "Buscar"
+                                    },
+                                    {
+                                      "tag": "a",
+                                      "text": "Cerrar",
+                                      "href": "#searchform-navbar"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "a",
+                          "text": "Alternar entrada de búsqueda",
+                          "href": "#searchform-navbar"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "text": "Español - México ‎(es_mx)‎",
+                              "href": "#"
+                            },
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "text": "English ‎(en)‎",
+                                  "href": "https://moodle.tutuxtla.edu.mx/?lang=en"
+                                },
+                                {
+                                  "tag": "a",
+                                  "text": "Español - México ‎(es_mx)‎",
+                                  "href": "#"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "span",
+                              "text": "Iniciar sesión (ingresar)"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "Inicio",
+                      "href": "https://moodle.tutuxtla.edu.mx/"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "section",
+                  "children": [
+                    {
+                      "tag": "aside",
+                      "children": [
+                        {
+                          "tag": "h2",
+                          "text": "Bloques"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "Omitir Sistema SAEKO",
+                          "href": "#sb-1"
+                        },
+                        {
+                          "tag": "section",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "h3",
+                                  "text": "Sistema SAEKO"
+                                },
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "h3",
+                                              "text": "Consulta tus calificaciones"
+                                            },
+                                            {
+                                              "tag": "p",
+                                              "text": "Ingresa al sistema SAEKO para revisar tus calificaciones, asistencia y más."
+                                            },
+                                            {
+                                              "tag": "a",
+                                              "text": "Iniciar sesión en SAEKO",
+                                              "href": "https://app.saeko.io/login"
+                                            },
+                                            {
+                                              "tag": "p",
+                                              "text": "Usa tu cuenta institucional para acceder."
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "a",
+                          "text": "Omitir Biblioteca Virtual",
+                          "href": "#sb-2"
+                        },
+                        {
+                          "tag": "section",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "h3",
+                                  "text": "Biblioteca Virtual"
+                                },
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "h2",
+                                          "text": "Biblioteca Virtual"
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "h3",
+                                              "text": "Acceso a e-Libro"
+                                            },
+                                            {
+                                              "tag": "p",
+                                              "text": "Ingresa a la Biblioteca Virtual para consultar tus recursos digitales."
+                                            },
+                                            {
+                                              "tag": "a",
+                                              "text": "Iniciar sesión en e-Libro",
+                                              "href": "https://elibro.net/es/lc/tecplayacar/login_usuario/?next=/es/lc/tecplayacar/admin/"
+                                            },
+                                            {
+                                              "tag": "p",
+                                              "text": "Utiliza tus credenciales institucionales para acceder."
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "a",
+                          "text": "Omitir REGLAMENTO GENERAL INTERNO DEL TECNOLÓGICO UNIVERSITARIO TUXTLA",
+                          "href": "#sb-3"
+                        },
+                        {
+                          "tag": "section",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "h3",
+                                  "text": "REGLAMENTO GENERAL INTERNO DEL TECNOLÓGICO UNIVERSITARIO TUXTLA"
+                                },
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "a",
+                                              "text": "Descargar el Reglamento",
+                                              "href": "https://drive.google.com/uc?export=download&id=19h6r0Xxjj-OH0Un1xLYWHGdBF_dC1uCW"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "header",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "h1",
+                                          "text": "Tecnologico Universitario Tuxtla"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "section",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "text": "Omitir avisos del sitio",
+                                  "href": "#skipsitenews"
+                                },
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "h2",
+                                      "text": "Avisos del sitio"
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "article",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "header",
+                                                      "children": [
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "h3",
+                                                              "text": "REGLAMENTO GENERAL INTERNO DEL TECNOLÓGICO UNIVERSITARIO TUXTLA"
+                                                            },
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "#text",
+                                                                  "text": "por"
+                                                                },
+                                                                {
+                                                                  "tag": "a",
+                                                                  "text": "ADM Ivan de Jesus Ramirez Lopez",
+                                                                  "href": "https://moodle.tutuxtla.edu.mx/user/view.php?id=2091&course=1"
+                                                                },
+                                                                {
+                                                                  "tag": "#text",
+                                                                  "text": "-"
+                                                                },
+                                                                {
+                                                                  "tag": "time",
+                                                                  "text": "lunes, 10 de noviembre de 2025, 11:52"
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "tag": "div",
+                                                      "children": [
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "table",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "tbody",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "tr",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "td",
+                                                                              "text": "Comunidad estudiantil y docentes: Les compartimos el Reglamento Interno del Tecnológico Universitario Tuxtla. Este documento reúne las normas y lineamientos que rigen nuestra vida académica, administrativa y formativa dentro de la institución. Descargar Reglamento"
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                },
+                                                                {
+                                                                  "tag": "p",
+                                                                  "text": "(Editado por ADM- ANA LAURA MANCILLA VEGA - envío original lunes, 10 de noviembre de 2025, 11:52)"
+                                                                }
+                                                              ]
+                                                            },
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "div",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "a",
+                                                                      "text": "Enlace permanente",
+                                                                      "href": "https://moodle.tutuxtla.edu.mx/mod/forum/discuss.php?d=501#p767"
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            },
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "a",
+                                                                  "text": "Discutir este tópico/tema",
+                                                                  "href": "https://moodle.tutuxtla.edu.mx/mod/forum/discuss.php?d=501"
+                                                                },
+                                                                {
+                                                                  "tag": "#text",
+                                                                  "text": "(0 respuestas hasta el momento)"
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "article",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "header",
+                                                      "children": [
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "h3",
+                                                              "text": "¡Aviso importante!"
+                                                            },
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "#text",
+                                                                  "text": "por"
+                                                                },
+                                                                {
+                                                                  "tag": "a",
+                                                                  "text": "ADM Ivan de Jesus Ramirez Lopez",
+                                                                  "href": "https://moodle.tutuxtla.edu.mx/user/view.php?id=2091&course=1"
+                                                                },
+                                                                {
+                                                                  "tag": "#text",
+                                                                  "text": "-"
+                                                                },
+                                                                {
+                                                                  "tag": "time",
+                                                                  "text": "martes, 18 de noviembre de 2025, 11:02"
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "tag": "div",
+                                                      "children": [
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "div",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "a",
+                                                                      "text": "Enlace permanente",
+                                                                      "href": "https://moodle.tutuxtla.edu.mx/mod/forum/discuss.php?d=504#p770"
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            },
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "a",
+                                                                  "text": "Discutir este tópico/tema",
+                                                                  "href": "https://moodle.tutuxtla.edu.mx/mod/forum/discuss.php?d=504"
+                                                                },
+                                                                {
+                                                                  "tag": "#text",
+                                                                  "text": "(0 respuestas hasta el momento)"
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "article",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "header",
+                                                      "children": [
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "h3",
+                                                              "text": "¡Aviso importante!"
+                                                            },
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "#text",
+                                                                  "text": "por"
+                                                                },
+                                                                {
+                                                                  "tag": "a",
+                                                                  "text": "ADM Ivan de Jesus Ramirez Lopez",
+                                                                  "href": "https://moodle.tutuxtla.edu.mx/user/view.php?id=2091&course=1"
+                                                                },
+                                                                {
+                                                                  "tag": "#text",
+                                                                  "text": "-"
+                                                                },
+                                                                {
+                                                                  "tag": "time",
+                                                                  "text": "viernes, 7 de noviembre de 2025, 15:47"
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "tag": "div",
+                                                      "children": [
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "div",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "a",
+                                                                      "text": "Enlace permanente",
+                                                                      "href": "https://moodle.tutuxtla.edu.mx/mod/forum/discuss.php?d=500#p766"
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            },
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "a",
+                                                                  "text": "Discutir este tópico/tema",
+                                                                  "href": "https://moodle.tutuxtla.edu.mx/mod/forum/discuss.php?d=500"
+                                                                },
+                                                                {
+                                                                  "tag": "#text",
+                                                                  "text": "(0 respuestas hasta el momento)"
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "a",
+                                          "text": "Tópicos/Temas antiguos...",
+                                          "href": "https://moodle.tutuxtla.edu.mx/mod/forum/view.php?id=2"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "footer",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "#text",
+                                  "text": "Usted no ha iniciado sesión. ("
+                                },
+                                {
+                                  "tag": "a",
+                                  "text": "Iniciar sesión (ingresar)",
+                                  "href": "https://moodle.tutuxtla.edu.mx/login/index.php"
+                                },
+                                {
+                                  "tag": "#text",
+                                  "text": ")"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "text": "Resumen de conservación de datos",
+                              "href": "https://moodle.tutuxtla.edu.mx/admin/tool/dataprivacy/summary.php"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "text": "Obtener la App Mobile",
+                              "href": "https://download.moodle.org/mobile?version=2024100700&lang=es_mx&iosappid=633359593&androidappid=com.moodle.moodlemobile&siteurl=https%3A%2F%2Fmoodle.tutuxtla.edu.mx"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "#text",
+                              "text": "Impulsado por"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Moodle",
+                              "href": "https://moodle.com/"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Saltar al contenido principal",
+      "href": "#maincontent"
+    },
+    {
+      "text": "Inicio",
+      "href": "https://moodle.tutuxtla.edu.mx/"
+    },
+    {
+      "text": "Más",
+      "href": "#"
+    },
+    {
+      "text": "Cerrar",
+      "href": "#searchform-navbar"
+    },
+    {
+      "text": "Alternar entrada de búsqueda",
+      "href": "#searchform-navbar"
+    },
+    {
+      "text": "Español - México ‎(es_mx)‎",
+      "href": "#"
+    },
+    {
+      "text": "English ‎(en)‎",
+      "href": "https://moodle.tutuxtla.edu.mx/?lang=en"
+    },
+    {
+      "text": "Español - México ‎(es_mx)‎",
+      "href": "#"
+    },
+    {
+      "text": "Iniciar sesión (ingresar)",
+      "href": "https://moodle.tutuxtla.edu.mx/login/index.php"
+    },
+    {
+      "text": "Inicio",
+      "href": "https://moodle.tutuxtla.edu.mx/"
+    },
+    {
+      "text": "Omitir Sistema SAEKO",
+      "href": "#sb-1"
+    },
+    {
+      "text": "Iniciar sesión en SAEKO",
+      "href": "https://app.saeko.io/login"
+    },
+    {
+      "text": "Omitir Biblioteca Virtual",
+      "href": "#sb-2"
+    },
+    {
+      "text": "Iniciar sesión en e-Libro",
+      "href": "https://elibro.net/es/lc/tecplayacar/login_usuario/?next=/es/lc/tecplayacar/admin/"
+    },
+    {
+      "text": "Omitir REGLAMENTO GENERAL INTERNO DEL TECNOLÓGICO UNIVERSITARIO TUXTLA",
+      "href": "#sb-3"
+    },
+    {
+      "text": "Descargar el Reglamento",
+      "href": "https://drive.google.com/uc?export=download&id=19h6r0Xxjj-OH0Un1xLYWHGdBF_dC1uCW"
+    },
+    {
+      "text": "Omitir avisos del sitio",
+      "href": "#skipsitenews"
+    },
+    {
+      "text": "ADM Ivan de Jesus Ramirez Lopez",
+      "href": "https://moodle.tutuxtla.edu.mx/user/view.php?id=2091&course=1"
+    },
+    {
+      "text": "Descargar Reglamento",
+      "href": "https://drive.google.com/uc?export=download&id=19h6r0Xxjj-OH0Un1xLYWHGdBF_dC1uCW"
+    },
+    {
+      "text": "ADM- ANA LAURA MANCILLA VEGA",
+      "href": "https://moodle.tutuxtla.edu.mx/user/view.php?id=4314&course=1"
+    },
+    {
+      "text": "Enlace permanente",
+      "href": "https://moodle.tutuxtla.edu.mx/mod/forum/discuss.php?d=501#p767"
+    },
+    {
+      "text": "Discutir este tópico/tema",
+      "href": "https://moodle.tutuxtla.edu.mx/mod/forum/discuss.php?d=501"
+    },
+    {
+      "text": "ADM Ivan de Jesus Ramirez Lopez",
+      "href": "https://moodle.tutuxtla.edu.mx/user/view.php?id=2091&course=1"
+    },
+    {
+      "text": "Enlace permanente",
+      "href": "https://moodle.tutuxtla.edu.mx/mod/forum/discuss.php?d=504#p770"
+    },
+    {
+      "text": "Discutir este tópico/tema",
+      "href": "https://moodle.tutuxtla.edu.mx/mod/forum/discuss.php?d=504"
+    },
+    {
+      "text": "ADM Ivan de Jesus Ramirez Lopez",
+      "href": "https://moodle.tutuxtla.edu.mx/user/view.php?id=2091&course=1"
+    },
+    {
+      "text": "Enlace permanente",
+      "href": "https://moodle.tutuxtla.edu.mx/mod/forum/discuss.php?d=500#p766"
+    },
+    {
+      "text": "Discutir este tópico/tema",
+      "href": "https://moodle.tutuxtla.edu.mx/mod/forum/discuss.php?d=500"
+    },
+    {
+      "text": "Tópicos/Temas antiguos...",
+      "href": "https://moodle.tutuxtla.edu.mx/mod/forum/view.php?id=2"
+    },
+    {
+      "text": "Iniciar sesión (ingresar)",
+      "href": "https://moodle.tutuxtla.edu.mx/login/index.php"
+    },
+    {
+      "text": "Resumen de conservación de datos",
+      "href": "https://moodle.tutuxtla.edu.mx/admin/tool/dataprivacy/summary.php"
+    },
+    {
+      "text": "Obtener la App Mobile",
+      "href": "https://download.moodle.org/mobile?version=2024100700&lang=es_mx&iosappid=633359593&androidappid=com.moodle.moodlemobile&siteurl=https%3A%2F%2Fmoodle.tutuxtla.edu.mx"
+    },
+    {
+      "text": "Moodle",
+      "href": "https://moodle.com/"
+    }
+  ],
+  "task_id": "tecnologico-universitario-tuxtla__main__2025",
+  "university": "TECNOLÓGICO UNIVERSITARIO TUXTLA",
+  "site_type": "main",
+  "year": 2025,
+  "source_url": "https://web.archive.org/web/20251119012314/https://moodle.tutuxtla.edu.mx/"
+}

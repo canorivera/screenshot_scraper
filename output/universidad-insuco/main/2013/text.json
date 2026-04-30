@@ -1,0 +1,163 @@
+{
+  "page_title": "Home",
+  "meta_description": "",
+  "full_text": "< > Apodaca Cadereyta Escobedo Monterrey 5 de Mayo Cuauhtémoc Lincoln La Fe San Nicolás Santa Catarina La Fama Santa Catarina",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "#text",
+          "text": "column"
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "#text",
+                  "text": "group"
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "#text",
+                          "text": "content"
+                        },
+                        {
+                          "tag": "p",
+                          "text": "<"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "#text",
+                          "text": "content"
+                        },
+                        {
+                          "tag": "p",
+                          "text": ">"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "#text",
+                  "text": "group"
+                },
+                {
+                  "tag": "#text",
+                  "text": "state-based BG images"
+                },
+                {
+                  "tag": "#text",
+                  "text": "rasterized frame"
+                },
+                {
+                  "tag": "#text",
+                  "text": "rasterized frame"
+                },
+                {
+                  "tag": "ul",
+                  "children": [
+                    {
+                      "tag": "#text",
+                      "text": "row"
+                    },
+                    {
+                      "tag": "li",
+                      "text": "Apodaca Cadereyta Escobedo Monterrey 5 de Mayo Cuauhtémoc Lincoln La Fe San Nicolás Santa Catarina La Fama Santa Catarina"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "JS includes"
+    },
+    {
+      "tag": "#text",
+      "text": "Other scripts"
+    }
+  ],
+  "links": [
+    {
+      "text": "Apodaca",
+      "href": "http://goo.gl/maps/n0gQj"
+    },
+    {
+      "text": "Cadereyta",
+      "href": "http://goo.gl/maps/Ba9qn"
+    },
+    {
+      "text": "Escobedo",
+      "href": "http://goo.gl/maps/NjDk2"
+    },
+    {
+      "text": "5 de Mayo",
+      "href": "http://goo.gl/maps/81blw"
+    },
+    {
+      "text": "Cuauhtémoc",
+      "href": "http://goo.gl/maps/lJJxc"
+    },
+    {
+      "text": "Lincoln",
+      "href": "http://goo.gl/maps/ukQaL"
+    },
+    {
+      "text": "La Fe",
+      "href": "http://goo.gl/maps/tMvlu"
+    },
+    {
+      "text": "San Nicolás",
+      "href": "http://goo.gl/maps/0xIUO"
+    },
+    {
+      "text": "La Fama",
+      "href": "http://goo.gl/maps/k6Ana"
+    },
+    {
+      "text": "Santa Catarina",
+      "href": "http://goo.gl/maps/xrHBa"
+    }
+  ],
+  "task_id": "universidad-insuco__main__2013",
+  "university": "UNIVERSIDAD INSUCO",
+  "site_type": "main",
+  "year": 2013,
+  "source_url": "https://web.archive.org/web/20130518092611/http://insuco.edu.mx/"
+}

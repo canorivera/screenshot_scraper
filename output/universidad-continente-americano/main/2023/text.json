@@ -1,0 +1,931 @@
+{
+  "page_title": "Universidad Continente Americano",
+  "meta_description": "Página Institucional Universidad Continente Americano",
+  "full_text": "Universidad Continente Americano “In qualitate docendi prima” Nosotros Historia Misión y Visión Valores Principios Himno UCA Heráldica Aviso de Privacidad Planteles Abasolo Acámbaro Celaya Cortazar Irapuato León San Luis de la Paz San Miguel de Allende Yuriria Instituto Americano Admisiones Solicita informes Alumnos Portal de Alumnos Classroom Calendario ESC Calendario Mix Calendario Semestral Biblioteca Virtual Manual GSuite Becas Servicio Social Prácticas Titulación Reglamento SEG Reglamento SEP Reglamento CC Alumni-UCA Egresados Docentes Portal Docente Classroom Investigación Manuales Referencias Vancouver Referencias APA 7 Bioética Profesores Investigadores Ciencias biomédicas y de la conducta División de estudios de posgrado Bioética e Investigación Asentimiento informado Consentimiento informado padres Consentimiento informado +18 Contáctanos Instituto Adquirir Ficha Somos la Universidad con la mayor oferta educativa en todo el estado de Guanajuato Abasolo Acámbaro Celaya Cortazar Irapuato León San Luis de la Paz San Miguel de Allende Yuriria Instituto Americano Oferta Educativa UCA Universidad Continente Americano > Irrigación # 430, Col. Cuauhtémoc. C.P. 38034 Celaya Gto, México. (461) 608-8173 contacto@uca.edu.mx #ViveLaUCA Facebook Youtube Deportivo Convenios Nacionales e Internacionales Revista Universitaria Bibliotecas RADIO UCA Copyright © 2021",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "form",
+      "children": [
+        {
+          "tag": "#text",
+          "text": "scrollToTop"
+        },
+        {
+          "tag": "#text",
+          "text": "================"
+        },
+        {
+          "tag": "#text",
+          "text": "page wrapper start"
+        },
+        {
+          "tag": "#text",
+          "text": "================"
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "span",
+                          "text": "Universidad Continente Americano"
+                        },
+                        {
+                          "tag": "span",
+                          "text": "“In qualitate docendi prima”"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "#text",
+                      "text": "BOTONES DE REDES SOCIALES"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "header-container start"
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "#text",
+                  "text": "header-top start"
+                },
+                {
+                  "tag": "#text",
+                  "text": "classes:"
+                },
+                {
+                  "tag": "#text",
+                  "text": "\"dark\": dark version of header top e.g. class=\"header-top dark\""
+                },
+                {
+                  "tag": "#text",
+                  "text": "\"colored\": colored version of header top e.g. class=\"header-top colored\""
+                },
+                {
+                  "tag": "#text",
+                  "text": "================"
+                },
+                {
+                  "tag": "#text",
+                  "text": "header-top end"
+                },
+                {
+                  "tag": "#text",
+                  "text": "header start"
+                },
+                {
+                  "tag": "#text",
+                  "text": "classes:"
+                },
+                {
+                  "tag": "#text",
+                  "text": "\"fixed\": enables fixed navigation mode (sticky menu) e.g. class=\"header fixed clearfix\""
+                },
+                {
+                  "tag": "#text",
+                  "text": "\"fixed-desktop\": enables fixed navigation only for desktop devices e.g. class=\"header fixed fixed-desktop clearfix\""
+                },
+                {
+                  "tag": "#text",
+                  "text": "\"fixed-all\": enables fixed navigation only for all devices desktop and mobile e.g. class=\"header fixed fixed-desktop clearfix\""
+                },
+                {
+                  "tag": "#text",
+                  "text": "\"dark\": dark version of header e.g. class=\"header dark clearfix\""
+                },
+                {
+                  "tag": "#text",
+                  "text": "\"centered\": mandatory class for the centered logo layout"
+                },
+                {
+                  "tag": "#text",
+                  "text": "================"
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "header",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "#text",
+                                      "text": "header-second start"
+                                    },
+                                    {
+                                      "tag": "#text",
+                                      "text": "================"
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "#text",
+                                          "text": "main-navigation start"
+                                        },
+                                        {
+                                          "tag": "#text",
+                                          "text": "classes:"
+                                        },
+                                        {
+                                          "tag": "#text",
+                                          "text": "\"onclick\": Makes the dropdowns open on click, this the default bootstrap behavior e.g. class=\"main-navigation onclick\""
+                                        },
+                                        {
+                                          "tag": "#text",
+                                          "text": "\"animated\": Enables animations on dropdowns opening e.g. class=\"main-navigation animated\""
+                                        },
+                                        {
+                                          "tag": "#text",
+                                          "text": "================"
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "nav",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "#text",
+                                                      "text": "main-menu"
+                                                    },
+                                                    {
+                                                      "tag": "ul",
+                                                      "children": [
+                                                        {
+                                                          "tag": "#text",
+                                                          "text": "mega-menu start"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Nosotros Historia Misión y Visión Valores Principios Himno UCA Heráldica Aviso de Privacidad"
+                                                        },
+                                                        {
+                                                          "tag": "#text",
+                                                          "text": "mega-menu end"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Planteles Abasolo Acámbaro Celaya Cortazar Irapuato León San Luis de la Paz San Miguel de Allende Yuriria Instituto Americano"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Admisiones Solicita informes"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Alumnos Portal de Alumnos Classroom Calendario ESC Calendario Mix Calendario Semestral Biblioteca Virtual Manual GSuite Becas Servicio Social Prácticas Titulación Reglamento SEG Reglamento SEP Reglamento CC"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Alumni-UCA Egresados"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Docentes Portal Docente Classroom"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Investigación Manuales Referencias Vancouver Referencias APA 7 Bioética Profesores Investigadores Ciencias biomédicas y de la conducta División de estudios de posgrado Bioética e Investigación Asentimiento informado Consentimiento informado padres Consentimiento informado +18"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Contáctanos"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Instituto"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "tag": "#text",
+                                                      "text": "main-menu end"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "#text",
+                                          "text": "main-navigation end"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "#text",
+                                      "text": "header-second end"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "#text",
+                  "text": "header end"
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "header-container end"
+            },
+            {
+              "tag": "#text",
+              "text": "banner start"
+            },
+            {
+              "tag": "#text",
+              "text": "================"
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "#text",
+                  "text": "slideshow start"
+                },
+                {
+                  "tag": "#text",
+                  "text": "================"
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "#text",
+                      "text": "slider revolution start"
+                    },
+                    {
+                      "tag": "#text",
+                      "text": "================"
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "ul",
+                                  "children": [
+                                    {
+                                      "tag": "#text",
+                                      "text": "slide 1 start"
+                                    },
+                                    {
+                                      "tag": "#text",
+                                      "text": "================"
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "text": "Adquirir Ficha"
+                                    },
+                                    {
+                                      "tag": "#text",
+                                      "text": "slide 1 end"
+                                    },
+                                    {
+                                      "tag": "#text",
+                                      "text": "slide 2 start"
+                                    },
+                                    {
+                                      "tag": "#text",
+                                      "text": "================"
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "text": "Somos la Universidad con la mayor oferta educativa en todo el estado de Guanajuato Abasolo Acámbaro Celaya Cortazar Irapuato León San Luis de la Paz San Miguel de Allende Yuriria Instituto Americano Oferta Educativa"
+                                    },
+                                    {
+                                      "tag": "#text",
+                                      "text": "slide 2 end"
+                                    },
+                                    {
+                                      "tag": "#text",
+                                      "text": "OTRO SLIDE"
+                                    },
+                                    {
+                                      "tag": "#text",
+                                      "text": "<li data-transition=\"random\" data-slotamount=\"7\" data-masterspeed=\"default\" data-title=\"Universidad Continente Americano\">\n\n                                   \n                                    <img src=\"images/slider-fullscreen2-slide-4.png\" alt=\"slidebg2\" data-bgposition=\"center center\" data-bgrepeat=\"no-repeat\" data-bgfit=\"cover\" class=\"rev-slidebg\">\n                                </li>"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "span",
+                                          "text": "UCA"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "span",
+                                          "text": "Universidad Continente Americano"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "#text",
+                      "text": "slider revolution end"
+                    }
+                  ]
+                },
+                {
+                  "tag": "#text",
+                  "text": "slideshow end"
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "banner end"
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "#text",
+                              "text": "header-top-first start"
+                            },
+                            {
+                              "tag": "#text",
+                              "text": "================"
+                            },
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "ul",
+                                          "children": [
+                                            {
+                                              "tag": "#text",
+                                              "text": "<li class=\"twitter\"><a href=\"https://twitter.com/UcaCelaya\"><i class=\"fa fa-twitter\"></i></a></li>"
+                                            },
+                                            {
+                                              "tag": "#text",
+                                              "text": ">"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "ul",
+                                  "children": [
+                                    {
+                                      "tag": "li",
+                                      "text": "Irrigación # 430, Col. Cuauhtémoc. C.P. 38034 Celaya Gto, México."
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "text": "(461) 608-8173"
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "text": "contacto@uca.edu.mx"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "#text",
+                              "text": "header-top-first end"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "text": "#ViveLaUCA",
+                                  "href": "#"
+                                },
+                                {
+                                  "tag": "ul",
+                                  "children": [
+                                    {
+                                      "tag": "li",
+                                      "text": "Facebook Youtube"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Deportivo",
+                              "href": "https://www.facebook.com/UCADeportivo"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Convenios Nacionales e Internacionales",
+                              "href": "#"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Revista Universitaria",
+                              "href": "revistauniversitaria.pdf"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Bibliotecas",
+                              "href": "Biblioteca.aspx"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "RADIO UCA",
+                              "href": "https://open.spotify.com/show/0m13dMieY03av87d0oFyqq?si=U9ZkBTdTR6KDTSrsPoiA_Q"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "footer",
+              "children": [
+                {
+                  "tag": "#text",
+                  "text": ".subfooter start"
+                },
+                {
+                  "tag": "#text",
+                  "text": "================"
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "p",
+                                      "text": "Copyright © 2021"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "#text",
+                  "text": ".subfooter end"
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "footer end"
+            }
+          ]
+        },
+        {
+          "tag": "#text",
+          "text": "page-wrapper end"
+        },
+        {
+          "tag": "#text",
+          "text": "JavaScript files placed at the end of the document so the pages load faster"
+        },
+        {
+          "tag": "#text",
+          "text": "=================================================="
+        },
+        {
+          "tag": "#text",
+          "text": "Jquery and Bootstap core js files"
+        },
+        {
+          "tag": "#text",
+          "text": "jQuery Revolution Slider"
+        },
+        {
+          "tag": "#text",
+          "text": "Isotope javascript"
+        },
+        {
+          "tag": "#text",
+          "text": "Magnific Popup javascript"
+        },
+        {
+          "tag": "#text",
+          "text": "Appear javascript"
+        },
+        {
+          "tag": "#text",
+          "text": "Count To javascript"
+        },
+        {
+          "tag": "#text",
+          "text": "Slick carousel javascript"
+        },
+        {
+          "tag": "#text",
+          "text": "Initialization of Plugins"
+        },
+        {
+          "tag": "#text",
+          "text": "Custom Scripts"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Nosotros",
+      "href": "#"
+    },
+    {
+      "text": "Historia",
+      "href": "Historia.aspx"
+    },
+    {
+      "text": "Misión y Visión",
+      "href": "Somos.aspx"
+    },
+    {
+      "text": "Valores",
+      "href": "Valores.aspx"
+    },
+    {
+      "text": "Principios",
+      "href": "Principios.aspx"
+    },
+    {
+      "text": "Himno UCA",
+      "href": "Himno.aspx"
+    },
+    {
+      "text": "Heráldica",
+      "href": "Heraldica.aspx"
+    },
+    {
+      "text": "Aviso de Privacidad",
+      "href": "AvisoPrivacidadUCA_L.pdf"
+    },
+    {
+      "text": "Planteles",
+      "href": "#"
+    },
+    {
+      "text": "Abasolo",
+      "href": "Ablo/Default.aspx"
+    },
+    {
+      "text": "Acámbaro",
+      "href": "Acro/Default.aspx"
+    },
+    {
+      "text": "Celaya",
+      "href": "Ceya/Default.aspx"
+    },
+    {
+      "text": "Cortazar",
+      "href": "Coar/Default.aspx"
+    },
+    {
+      "text": "Irapuato",
+      "href": "Irto/Default.aspx"
+    },
+    {
+      "text": "León",
+      "href": "Leon/Default.aspx"
+    },
+    {
+      "text": "San Luis de la Paz",
+      "href": "Salp/Default.aspx"
+    },
+    {
+      "text": "San Miguel de Allende",
+      "href": "Alde/Default.aspx"
+    },
+    {
+      "text": "Yuriria",
+      "href": "Yuia/Default.aspx"
+    },
+    {
+      "text": "Instituto Americano",
+      "href": "http://www.instituto-americano.edu.mx/"
+    },
+    {
+      "text": "Admisiones",
+      "href": "#"
+    },
+    {
+      "text": "Solicita informes",
+      "href": "https://uca.edu.mx/Contacto.aspx"
+    },
+    {
+      "text": "Alumnos",
+      "href": "#"
+    },
+    {
+      "text": "Portal de Alumnos",
+      "href": "https://app.saeko.io/login"
+    },
+    {
+      "text": "Classroom",
+      "href": "https://classroom.google.com/"
+    },
+    {
+      "text": "Calendario ESC",
+      "href": "c_calendarios/2022 CALENDARIO ESCOLAR ESCOLARIZADA.pdf"
+    },
+    {
+      "text": "Calendario Mix",
+      "href": "c_calendarios/2022 CALENDARIO  ESCOLAR MIXTA Y POSGRADO.pdf"
+    },
+    {
+      "text": "Calendario Semestral",
+      "href": "c_calendarios/2022 CALENDARIO ESCOLAR ESCOLARIZADA.pdf"
+    },
+    {
+      "text": "Biblioteca Virtual",
+      "href": "https://search.ebscohost.com/"
+    },
+    {
+      "text": "Manual GSuite",
+      "href": "ManualGsuite.pdf"
+    },
+    {
+      "text": "Becas",
+      "href": "Becas.aspx"
+    },
+    {
+      "text": "Servicio Social",
+      "href": "Servicio.aspx"
+    },
+    {
+      "text": "Prácticas",
+      "href": "Practicas.aspx"
+    },
+    {
+      "text": "Titulación",
+      "href": "Titulacion.aspx"
+    },
+    {
+      "text": "Reglamento SEG",
+      "href": "C_INDUCCION_UCA_2018_Alum_cuat_SEG.pdf"
+    },
+    {
+      "text": "Reglamento SEP",
+      "href": "C_INDUCCION_UCA_2018_Alum_cuat_SEP.pdf"
+    },
+    {
+      "text": "Reglamento CC",
+      "href": "ReglamentoCC.pdf"
+    },
+    {
+      "text": "Alumni-UCA",
+      "href": "portfolio-grid-2-3-col.html"
+    },
+    {
+      "text": "Egresados",
+      "href": "#"
+    },
+    {
+      "text": "Docentes",
+      "href": "#"
+    },
+    {
+      "text": "Portal Docente",
+      "href": "https://app.saeko.io/login"
+    },
+    {
+      "text": "Classroom",
+      "href": "https://classroom.google.com/"
+    },
+    {
+      "text": "Investigación",
+      "href": "#"
+    },
+    {
+      "text": "Manuales",
+      "href": "#"
+    },
+    {
+      "text": "Referencias Vancouver",
+      "href": "Manuales/Manual de Referencias Vancouver.pdf"
+    },
+    {
+      "text": "Referencias APA 7",
+      "href": "Manuales/Manual_APA7.pdf"
+    },
+    {
+      "text": "Bioética",
+      "href": "Manuales/Manual del comité de bioética en investigación.pdf"
+    },
+    {
+      "text": "Profesores Investigadores",
+      "href": "#"
+    },
+    {
+      "text": "Ciencias biomédicas y de la conducta",
+      "href": "PadronDocentes.aspx"
+    },
+    {
+      "text": "División de estudios de posgrado",
+      "href": "DivisionPosgrado.aspx"
+    },
+    {
+      "text": "Bioética e Investigación",
+      "href": "#"
+    },
+    {
+      "text": "Asentimiento informado",
+      "href": "c_investigacion/Carta de asentimiento informado para investigación.pdf"
+    },
+    {
+      "text": "Consentimiento informado padres",
+      "href": "c_investigacion/Carta de consentimiento informado para padres, madres e hijes.pdf"
+    },
+    {
+      "text": "Consentimiento informado +18",
+      "href": "c_investigacion/Carta de consentimiento informado para investigación (adultos).pdf"
+    },
+    {
+      "text": "Contáctanos",
+      "href": "Contacto.aspx"
+    },
+    {
+      "text": "Instituto",
+      "href": "http://www.instituto-americano.edu.mx/"
+    },
+    {
+      "text": "Adquirir Ficha",
+      "href": "FichasAdmisiones.aspx"
+    },
+    {
+      "text": "Abasolo",
+      "href": "abasolo.com"
+    },
+    {
+      "text": "Oferta Educativa",
+      "href": "RVOES.aspx"
+    },
+    {
+      "text": "(461) 608-8173",
+      "href": "tel:4616088173"
+    },
+    {
+      "text": "contacto@uca.edu.mx",
+      "href": "mailto:contacto@uca.edu.mx"
+    },
+    {
+      "text": "#ViveLaUCA",
+      "href": "#"
+    },
+    {
+      "text": "Facebook",
+      "href": "https://www.facebook.com/continente.americano.3"
+    },
+    {
+      "text": "Youtube",
+      "href": "https://www.youtube.com/channel/UCcELKooNQqEx3cRuq0NG8qA"
+    },
+    {
+      "text": "Deportivo",
+      "href": "https://www.facebook.com/UCADeportivo"
+    },
+    {
+      "text": "Convenios Nacionales e Internacionales",
+      "href": "#"
+    },
+    {
+      "text": "Revista Universitaria",
+      "href": "revistauniversitaria.pdf"
+    },
+    {
+      "text": "Bibliotecas",
+      "href": "Biblioteca.aspx"
+    },
+    {
+      "text": "RADIO UCA",
+      "href": "https://open.spotify.com/show/0m13dMieY03av87d0oFyqq?si=U9ZkBTdTR6KDTSrsPoiA_Q"
+    }
+  ],
+  "task_id": "universidad-continente-americano__main__2023",
+  "university": "UNIVERSIDAD CONTINENTE AMÉRICANO",
+  "site_type": "main",
+  "year": 2023,
+  "source_url": "https://web.archive.org/web/20231102124644/http://uca.edu.mx/"
+}

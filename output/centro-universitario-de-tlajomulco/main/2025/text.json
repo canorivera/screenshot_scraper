@@ -1,0 +1,793 @@
+{
+  "page_title": "CUTLAJO | Centro Universitario de Tlajomulco",
+  "meta_description": "",
+  "full_text": "Pasar al contenido principal Buscar Sepia | Grises | Invertir de color | +A | -A | Normal Navegación principal Inicio Acerca de Misión y Visión Directorio Internationalization Informes de actividades Normatividad Noticias Ubicación Agenda de Eventos Sesiones de Consejo Oferta Académica Licenciaturas Especialidades CONVOCATORIAS Y BECAS Alumnos COVID Horarios por División Desarrollo Integral Planos de ubicación Primeros Contactos Extensión y Difusión Transparencia Portal de transparencia Previous Next Sepia | Grises | Invertir de color | +A | -A | Normal Noticias CUTLAJO concluye el mural “Colores que Curan, Comunidad que Abraza” La Comunidad CUTLAJO celebró con entusiasmo la conclusión del mural “Colores que Curan, Comunidad... 26/09/2025 La Comunidad CUTLAJO se une al Segundo Simulacro Nacional 2025 Hoy la Comunidad CUTLAJO participó activamente en el Segundo Simulacro Nacional 2025, reafirmando... 19/09/2025 Comunidad CUTLAJO y Ayuntamiento de Tlajomulco elaboran 4,500 “bombas de vida” para impulsar la reforestación aérea Con el objetivo de contribuir a la restauración de ecosistemas y fomentar una cultura de cuidado... 27/08/2025 Ver todas las noticias CUTLAJO Proximos Eventos Previous Next Información del portal UNIVERSIDAD DE GUADALAJARA CENTRO UNIVERSITARIO DE TLAJOMULCO Carretera Tlajomulco, Santa Fé Km. 3.5 No.595, Lomas de Tejeda, C. P. 45641 Tlajomulco de Zúñiga, Jal. Teléfono: +52 33 3134 2261 Menú principal Inicio Directorio Ubicación Derechos Derechos reservados ©1997 - 2023. Universidad de Guadalajara. Sitio desarrollado por CGSAIT | Créditos de sitio | Política de privacidad y manejo de datos",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "a",
+      "text": "Pasar al contenido principal",
+      "href": "#main-content"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "header",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "form",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "label",
+                                          "text": "Buscar"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "text": "Sepia",
+                              "href": "#"
+                            },
+                            {
+                              "tag": "#text",
+                              "text": "|"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Grises",
+                              "href": "#"
+                            },
+                            {
+                              "tag": "#text",
+                              "text": "|"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Invertir de color",
+                              "href": "#"
+                            },
+                            {
+                              "tag": "#text",
+                              "text": "|"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "+A",
+                              "href": "#"
+                            },
+                            {
+                              "tag": "#text",
+                              "text": "|"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "-A",
+                              "href": "#"
+                            },
+                            {
+                              "tag": "#text",
+                              "text": "|"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Normal",
+                              "href": "#"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "nav",
+                              "children": [
+                                {
+                                  "tag": "h2",
+                                  "text": "Navegación principal"
+                                },
+                                {
+                                  "tag": "ul",
+                                  "children": [
+                                    {
+                                      "tag": "li",
+                                      "text": "Inicio"
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "text": "Acerca de Misión y Visión Directorio Internationalization Informes de actividades Normatividad Noticias Ubicación Agenda de Eventos Sesiones de Consejo"
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "text": "Oferta Académica Licenciaturas Especialidades"
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "text": "CONVOCATORIAS Y BECAS"
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "text": "Alumnos COVID Horarios por División Desarrollo Integral Planos de ubicación Primeros Contactos Extensión y Difusión"
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "text": "Transparencia Portal de transparencia"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "section",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "text": "Previous",
+                                  "href": "#carousel-udg"
+                                },
+                                {
+                                  "tag": "a",
+                                  "text": "Next",
+                                  "href": "#carousel-udg"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "section",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "text": "Sepia",
+                                  "href": "#"
+                                },
+                                {
+                                  "tag": "#text",
+                                  "text": "|"
+                                },
+                                {
+                                  "tag": "a",
+                                  "text": "Grises",
+                                  "href": "#"
+                                },
+                                {
+                                  "tag": "#text",
+                                  "text": "|"
+                                },
+                                {
+                                  "tag": "a",
+                                  "text": "Invertir de color",
+                                  "href": "#"
+                                },
+                                {
+                                  "tag": "#text",
+                                  "text": "|"
+                                },
+                                {
+                                  "tag": "a",
+                                  "text": "+A",
+                                  "href": "#"
+                                },
+                                {
+                                  "tag": "#text",
+                                  "text": "|"
+                                },
+                                {
+                                  "tag": "a",
+                                  "text": "-A",
+                                  "href": "#"
+                                },
+                                {
+                                  "tag": "#text",
+                                  "text": "|"
+                                },
+                                {
+                                  "tag": "a",
+                                  "text": "Normal",
+                                  "href": "#"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "section",
+                      "children": [
+                        {
+                          "tag": "h2",
+                          "text": "Noticias"
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "span",
+                                              "text": "CUTLAJO concluye el mural “Colores que Curan, Comunidad que Abraza” La Comunidad CUTLAJO celebró con entusiasmo la conclusión del mural “Colores que Curan, Comunidad... 26/09/2025"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "span",
+                                              "text": "La Comunidad CUTLAJO se une al Segundo Simulacro Nacional 2025 Hoy la Comunidad CUTLAJO participó activamente en el Segundo Simulacro Nacional 2025, reafirmando... 19/09/2025"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "span",
+                                              "text": "Comunidad CUTLAJO y Ayuntamiento de Tlajomulco elaboran 4,500 “bombas de vida” para impulsar la reforestación aérea Con el objetivo de contribuir a la restauración de ecosistemas y fomentar una cultura de cuidado... 27/08/2025"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "p",
+                                      "text": "Ver todas las noticias"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "section",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "h1",
+                              "text": "CUTLAJO"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "section",
+                      "children": [
+                        {
+                          "tag": "h2",
+                          "text": "Proximos Eventos"
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "#text",
+                                          "text": "Controls"
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "a",
+                                              "text": "Previous",
+                                              "href": "#carouselBanner"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "a",
+                                              "text": "Next",
+                                              "href": "#carouselBanner"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "footer",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "section",
+                      "children": [
+                        {
+                          "tag": "h2",
+                          "text": "Información del portal"
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "p",
+                              "text": "UNIVERSIDAD DE GUADALAJARA"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "CENTRO UNIVERSITARIO DE TLAJOMULCO"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Carretera Tlajomulco, Santa Fé Km. 3.5 No.595, Lomas de Tejeda, C. P. 45641"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Tlajomulco de Zúñiga, Jal."
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Teléfono: +52 33 3134 2261"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "nav",
+                      "children": [
+                        {
+                          "tag": "h2",
+                          "text": "Menú principal"
+                        },
+                        {
+                          "tag": "ul",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "text": "Inicio"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "Directorio"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "Ubicación"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "section",
+                      "children": [
+                        {
+                          "tag": "h2",
+                          "text": "Derechos"
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "p",
+                              "text": "Derechos reservados ©1997 - 2023. Universidad de Guadalajara. Sitio desarrollado por CGSAIT | Créditos de sitio | Política de privacidad y manejo de datos"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Pasar al contenido principal",
+      "href": "#main-content"
+    },
+    {
+      "text": "Sepia",
+      "href": "#"
+    },
+    {
+      "text": "Grises",
+      "href": "#"
+    },
+    {
+      "text": "Invertir de color",
+      "href": "#"
+    },
+    {
+      "text": "+A",
+      "href": "#"
+    },
+    {
+      "text": "-A",
+      "href": "#"
+    },
+    {
+      "text": "Normal",
+      "href": "#"
+    },
+    {
+      "text": "Inicio",
+      "href": "https://cutlajomulco.udg.mx/"
+    },
+    {
+      "text": "Acerca de",
+      "href": "https://cutlajomulco.udg.mx/acerca"
+    },
+    {
+      "text": "Misión y Visión",
+      "href": "https://cutlajomulco.udg.mx/acerca/mision-vision"
+    },
+    {
+      "text": "Directorio",
+      "href": "https://cutlajomulco.udg.mx/acerca/directorio"
+    },
+    {
+      "text": "Internationalization",
+      "href": "https://cutlajomulco.udg.mx/internationalization"
+    },
+    {
+      "text": "Informes de actividades",
+      "href": "https://cutlajomulco.udg.mx/informe-de-actividades"
+    },
+    {
+      "text": "Normatividad",
+      "href": "https://secgral.udg.mx/normatividad/general"
+    },
+    {
+      "text": "Noticias",
+      "href": "https://cutlajomulco.udg.mx/noticias"
+    },
+    {
+      "text": "Ubicación",
+      "href": "https://cutlajomulco.udg.mx/ubicacion"
+    },
+    {
+      "text": "Agenda de Eventos",
+      "href": "https://cutlajomulco.udg.mx/eventos-cutlajo"
+    },
+    {
+      "text": "Sesiones de Consejo",
+      "href": "https://cutlajomulco.udg.mx/sesiones-de-consejo"
+    },
+    {
+      "text": "Oferta Académica",
+      "href": "https://cutlajomulco.udg.mx/oferta-academica"
+    },
+    {
+      "text": "Licenciaturas",
+      "href": "https://cutlajomulco.udg.mx/oferta-academica"
+    },
+    {
+      "text": "Especialidades",
+      "href": "https://cutlajomulco.udg.mx/oferta-academica/especialidades"
+    },
+    {
+      "text": "CONVOCATORIAS Y BECAS",
+      "href": "https://cutlajomulco.udg.mx/becas-y-convocatorias"
+    },
+    {
+      "text": "Alumnos",
+      "href": ""
+    },
+    {
+      "text": "COVID",
+      "href": "https://cutlajomulco.udg.mx/alumnos/covid"
+    },
+    {
+      "text": "Horarios por División",
+      "href": "https://cutlajomulco.udg.mx/alumnos/horarios-por-division"
+    },
+    {
+      "text": "Desarrollo Integral",
+      "href": "https://cutlajomulco.udg.mx/desarrollo-integral"
+    },
+    {
+      "text": "Planos de ubicación",
+      "href": "https://cutlajomulco.udg.mx/alumnos/mapas"
+    },
+    {
+      "text": "Primeros Contactos",
+      "href": "https://cutlajomulco.udg.mx/primeros-contactos"
+    },
+    {
+      "text": "Extensión y Difusión",
+      "href": "https://cutlajomulco.udg.mx/extension-y-difusion"
+    },
+    {
+      "text": "Transparencia",
+      "href": "http://www.transparencia.udg.mx/"
+    },
+    {
+      "text": "Portal de transparencia",
+      "href": "https://transparencia.udg.mx/"
+    },
+    {
+      "text": "Previous",
+      "href": "#carousel-udg"
+    },
+    {
+      "text": "Next",
+      "href": "#carousel-udg"
+    },
+    {
+      "text": "Sepia",
+      "href": "#"
+    },
+    {
+      "text": "Grises",
+      "href": "#"
+    },
+    {
+      "text": "Invertir de color",
+      "href": "#"
+    },
+    {
+      "text": "+A",
+      "href": "#"
+    },
+    {
+      "text": "-A",
+      "href": "#"
+    },
+    {
+      "text": "Normal",
+      "href": "#"
+    },
+    {
+      "text": "CUTLAJO concluye el mural “Colores que Curan, Comunidad que Abraza”",
+      "href": "https://cutlajomulco.udg.mx/noticias/cutlajo-concluye-el-mural-colores-que-curan-comunidad-que-abraza"
+    },
+    {
+      "text": "La Comunidad CUTLAJO se une al Segundo Simulacro Nacional 2025",
+      "href": "https://cutlajomulco.udg.mx/noticias/la-comunidad-cutlajo-se-une-al-segundo-simulacro-nacional-2025"
+    },
+    {
+      "text": "Comunidad CUTLAJO y Ayuntamiento de Tlajomulco elaboran 4,500 “bombas de vida” para impulsar la reforestación aérea",
+      "href": "https://cutlajomulco.udg.mx/noticias/comunidad-cutlajo-y-ayuntamiento-de-tlajomulco-elaboran-4500-bombas-de-vida-para-impulsar"
+    },
+    {
+      "text": "Ver todas las noticias",
+      "href": "https://cutlajomulco.udg.mx/noticias"
+    },
+    {
+      "text": "Previous",
+      "href": "#carouselBanner"
+    },
+    {
+      "text": "Next",
+      "href": "#carouselBanner"
+    },
+    {
+      "text": "Inicio",
+      "href": "https://cutlajomulco.udg.mx/"
+    },
+    {
+      "text": "Directorio",
+      "href": "https://cutlajomulco.udg.mx/acerca/directorio"
+    },
+    {
+      "text": "Ubicación",
+      "href": "https://cutlajomulco.udg.mx/ubicacion"
+    },
+    {
+      "text": "CGSAIT",
+      "href": "http://cgsait.udg.mx/"
+    },
+    {
+      "text": "Créditos de sitio",
+      "href": "http://www.udg.mx/info/creditos"
+    },
+    {
+      "text": "Política de privacidad y manejo de datos",
+      "href": "https://transparencia.udg.mx/aviso-confidencialidad-corto"
+    }
+  ],
+  "task_id": "centro-universitario-de-tlajomulco__main__2025",
+  "university": "CENTRO UNIVERSITARIO DE TLAJOMULCO",
+  "site_type": "main",
+  "year": 2025,
+  "source_url": "https://web.archive.org/web/20251006043406/https://cutlajomulco.udg.mx"
+}

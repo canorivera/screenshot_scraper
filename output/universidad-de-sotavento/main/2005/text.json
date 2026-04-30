@@ -1,0 +1,78 @@
+{
+  "page_title": "Sitio Oficial de la Universidad de Sotavento",
+  "meta_description": "La Universidad de Sotavento, inicia sus actividades en la Ciudad de Coatzacoalcos, Ver., con Planes y Programas de Estudio Incorporados a la UNAM",
+  "full_text": "coatza.us.edu.mx | orizaba.us.edu.mx | villahermosa.us.edu.mx | catedra.us.edu.mx | calendario.us.edu.mx | galeria.us.edu.mx ©1994-2005 Universidad de Sotavento A.C. | info@us.edu.mx",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "coatza.us.edu.mx | orizaba.us.edu.mx | villahermosa.us.edu.mx | catedra.us.edu.mx | calendario.us.edu.mx | galeria.us.edu.mx"
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "©1994-2005 Universidad de Sotavento A.C. | info@us.edu.mx"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "coatza.us.edu.mx",
+      "href": "http://coatza.us.edu.mx/"
+    },
+    {
+      "text": "orizaba.us.edu.mx",
+      "href": "http://orizaba.us.edu.mx/"
+    },
+    {
+      "text": "villahermosa.us.edu.mx",
+      "href": "http://villahermosa.us.edu.mx/"
+    },
+    {
+      "text": "catedra.us.edu.mx",
+      "href": "http://catedra.us.edu.mx/"
+    },
+    {
+      "text": "calendario.us.edu.mx",
+      "href": "http://calendario.us.edu.mx/"
+    },
+    {
+      "text": "galeria.us.edu.mx",
+      "href": "http://galeria.us.edu.mx/"
+    },
+    {
+      "text": "info@us.edu.mx",
+      "href": "http://mailto:info@us.edu.mx"
+    }
+  ],
+  "task_id": "universidad-de-sotavento__main__2005",
+  "university": "UNIVERSIDAD DE SOTAVENTO",
+  "site_type": "main",
+  "year": 2005,
+  "source_url": "https://web.archive.org/web/20051026085350/http://www.us.edu.mx:80/"
+}

@@ -1,0 +1,69 @@
+{
+  "page_title": "Index",
+  "meta_description": "",
+  "full_text": "Te damos la bienvenida al sitio oficial de UAD \"CLICK PARA CONTINUAR\"",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "#text",
+          "text": "group"
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "#text",
+              "text": "group"
+            },
+            {
+              "tag": "#text",
+              "text": "m_editable region-id=\"editable-static-tag-U1308982-BP_infinity\" template=\"index.html\" data-type=\"html\" data-ice-options=\"disableImageResize,link,clickable,txtStyleTarget\" data-ice-editable=\"link\""
+            },
+            {
+              "tag": "a",
+              "text": "Te damos la bienvenida al sitio oficial de UAD \"CLICK PARA CONTINUAR\"",
+              "href": "bienvenido.html"
+            },
+            {
+              "tag": "#text",
+              "text": "/m_editable"
+            },
+            {
+              "tag": "#text",
+              "text": "m_editable region-id=\"editable-static-tag-U1308983-BP_infinity\" template=\"index.html\" data-type=\"html\" data-ice-options=\"clickable\" data-ice-editable=\"link\""
+            },
+            {
+              "tag": "#text",
+              "text": "/m_editable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "Other scripts"
+    },
+    {
+      "tag": "#text",
+      "text": "RequireJS script"
+    }
+  ],
+  "links": [
+    {
+      "text": "Te damos la bienvenida al sitio oficial de UAD\"CLICK PARA CONTINUAR\"",
+      "href": "bienvenido.html"
+    }
+  ],
+  "task_id": "universidad-autonoma-de-durango-campus-zacatecas__main__2021",
+  "university": "UNIVERSIDAD AUTÓNOMA DE DURANGO CAMPUS ZACATECAS",
+  "site_type": "main",
+  "year": 2021,
+  "source_url": "https://web.archive.org/web/20211228195827/http://uadlobos.mx/"
+}

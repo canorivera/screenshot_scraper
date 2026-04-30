@@ -1,0 +1,44 @@
+{
+  "page_title": "Firewall Notification",
+  "meta_description": "",
+  "full_text": "Firewall Notification Your access has been blocked by firewall policy 678. If you have any further concerns, please contact your network administrator for more information.",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "form",
+              "children": [
+                {
+                  "tag": "h1",
+                  "text": "Firewall Notification"
+                },
+                {
+                  "tag": "h2",
+                  "text": "Your access has been blocked by firewall policy 678. If you have any further concerns, please contact your network administrator for more information."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [],
+  "task_id": "centro-universitario-uaem-valle-de-mexico__main__2023",
+  "university": "CENTRO UNIVERSITARIO UAEM VALLE DE MÉXICO",
+  "site_type": "main",
+  "year": 2023,
+  "source_url": "https://web.archive.org/web/20231101010127/http://www.uaemex.mx/"
+}

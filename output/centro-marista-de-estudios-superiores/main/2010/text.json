@@ -1,0 +1,118 @@
+{
+  "page_title": "Universidad Marista de Mérida",
+  "meta_description": "",
+  "full_text": "Aspirante Estudiante Egresado Profesor Organismo Ver todos Selecciona tu Perfil Al seleccionar un perfil, verás en el sitio los eventos y las noticias más relevantes para ti y se creará un menú de accesos directos para facilitar tu navegación. Si no quieres usar esta opción, simplemente elige \"Ver todos”. Periférico Norte Tablaje Catastral 13941 Carretera Mérida - Progreso. C.P. 97300 Mérida Yucatán, México. Teléfono: (999) 942-9700",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "Document"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "#text",
+          "text": "Header"
+        },
+        {
+          "tag": "#text",
+          "text": "Body"
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "ul",
+              "children": [
+                {
+                  "tag": "li",
+                  "text": "Aspirante"
+                },
+                {
+                  "tag": "li",
+                  "text": "Estudiante"
+                },
+                {
+                  "tag": "li",
+                  "text": "Egresado"
+                },
+                {
+                  "tag": "li",
+                  "text": "Profesor"
+                },
+                {
+                  "tag": "li",
+                  "text": "Organismo"
+                },
+                {
+                  "tag": "li",
+                  "text": "Ver todos"
+                }
+              ]
+            },
+            {
+              "tag": "h1",
+              "text": "Selecciona tu Perfil"
+            },
+            {
+              "tag": "p",
+              "text": "Al seleccionar un perfil, verás en el sitio los eventos y las noticias más relevantes para ti y se creará un menú de accesos directos para facilitar tu navegación. Si no quieres usar esta opción, simplemente elige \"Ver todos”."
+            }
+          ]
+        },
+        {
+          "tag": "#text",
+          "text": "Footer"
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "#text",
+              "text": "Periférico Norte Tablaje Catastral 13941 Carretera Mérida - Progreso. C.P. 97300 Mérida Yucatán, México. Teléfono: (999) 942-9700"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Aspirante",
+      "href": "http://www.marista.edu.mx/inicio?perfil=aspirante"
+    },
+    {
+      "text": "Estudiante",
+      "href": "http://www.marista.edu.mx/inicio?perfil=estudiante"
+    },
+    {
+      "text": "Egresado",
+      "href": "http://www.marista.edu.mx/inicio?perfil=egresado"
+    },
+    {
+      "text": "Profesor",
+      "href": "http://www.marista.edu.mx/inicio?perfil=profesor"
+    },
+    {
+      "text": "Organismo",
+      "href": "http://www.marista.edu.mx/inicio?perfil=organismo"
+    },
+    {
+      "text": "Ver todos",
+      "href": "http://www.marista.edu.mx/inicio?perfil=todos"
+    }
+  ],
+  "task_id": "centro-marista-de-estudios-superiores__main__2010",
+  "university": "CENTRO MARISTA DE ESTUDIOS SUPERIORES",
+  "site_type": "main",
+  "year": 2010,
+  "source_url": "https://web.archive.org/web/20101102023328/http://www.marista.edu.mx:80/"
+}

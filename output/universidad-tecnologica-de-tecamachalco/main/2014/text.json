@@ -1,0 +1,287 @@
+{
+  "page_title": "Universidad Tecnologica de Tecamachalco",
+  "meta_description": "Universidad Tecnologica de Tecamachalco que ofrece dos niveles de egreso Tecnico Superior Universitario e Ingenieria",
+  "full_text": "INSTITUCIONAL CONVOCATORIAS PARA DOCENTES CONVOCATORIAS PARA ADMINISTRATIVOS EQUIDAD DE GÉNERO VINCULACIÓN ESTADIAS EGRESADOS SERVICIO SOCIAL EDUCACION CONTINUA SERVICIOS TECNOLOGICOS SERVICIOS AL ESTUDIANTE CALIFICACIONES BECAS CATÁLOGO DE BECAS SUBES - sistema Único de Beneficiarios IDIOMAS FRANCES INGLÉS ALEMAN JAPONES BIBLIOTECA CULTURA Y DEPORTE SEGURIDAD SOCIAL EVALUACIÓN DE SERVICIOS AVISOS NOTICIAS IDENTIDAD ADMISIÓN INTERNACIONALIZACIÓN AVENIDA UNIVERSIDAD TECNOLÓGICA NO. 1 COL. BARRIO LA VILLITA, C.P. 75483 TECAMACHALCO, PUEBLA, MÉXICO TEL. 01 (249) 422 33 26 / O1 800 0001 888",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "Menú Superior (3 opciones verde)"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "#text",
+              "text": "end .header"
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "ul",
+                  "children": [
+                    {
+                      "tag": "li",
+                      "text": "INSTITUCIONAL CONVOCATORIAS PARA DOCENTES CONVOCATORIAS PARA ADMINISTRATIVOS EQUIDAD DE GÉNERO"
+                    },
+                    {
+                      "tag": "li",
+                      "text": "VINCULACIÓN ESTADIAS EGRESADOS SERVICIO SOCIAL EDUCACION CONTINUA SERVICIOS TECNOLOGICOS"
+                    },
+                    {
+                      "tag": "li",
+                      "text": "SERVICIOS AL ESTUDIANTE CALIFICACIONES BECAS CATÁLOGO DE BECAS SUBES - sistema Único de Beneficiarios IDIOMAS FRANCES INGLÉS ALEMAN JAPONES BIBLIOTECA CULTURA Y DEPORTE SEGURIDAD SOCIAL EVALUACIÓN DE SERVICIOS AVISOS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "#text",
+              "text": "Fin de Menú Superior (3 opciones verde)"
+            },
+            {
+              "tag": "#text",
+              "text": "Logos y Menú General (4 opciones Negro)"
+            },
+            {
+              "tag": "table",
+              "children": [
+                {
+                  "tag": "tbody",
+                  "children": [
+                    {
+                      "tag": "tr",
+                      "children": [
+                        {
+                          "tag": "td",
+                          "text": "NOTICIAS"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "IDENTIDAD"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "ADMISIÓN"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "INTERNACIONALIZACIÓN"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "Fin de Logos y Menú General (4 opciones Negro)"
+            },
+            {
+              "tag": "#text",
+              "text": "Presentación de Fotografías"
+            },
+            {
+              "tag": "#text",
+              "text": "FIN de Presentación de Fotografías"
+            },
+            {
+              "tag": "#text",
+              "text": "Oferta Educativa y Enlaces Principales (Esferas Verdes)"
+            },
+            {
+              "tag": "#text",
+              "text": "Oferta Educativa y Enlaces Principales (Esferas Verdes)"
+            },
+            {
+              "tag": "#text",
+              "text": "AVISOS (cuadrados)"
+            },
+            {
+              "tag": "#text",
+              "text": "FIN de AVISOS (cuadrados)"
+            },
+            {
+              "tag": "#text",
+              "text": "Línea adicional para AVISOS"
+            },
+            {
+              "tag": "#text",
+              "text": "FIN de Línea adicional para AVISOS"
+            }
+          ]
+        },
+        {
+          "tag": "#text",
+          "text": "PIE de Página"
+        },
+        {
+          "tag": "#text",
+          "text": "Logos de Pie de Página"
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "p",
+          "text": "AVENIDA UNIVERSIDAD TECNOLÓGICA NO. 1 COL. BARRIO LA VILLITA, C.P. 75483"
+        },
+        {
+          "tag": "p",
+          "text": "TECAMACHALCO, PUEBLA, MÉXICO"
+        },
+        {
+          "tag": "p",
+          "text": "TEL. 01 (249) 422 33 26 / O1 800 0001 888"
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "end .container"
+    }
+  ],
+  "links": [
+    {
+      "text": "INSTITUCIONAL",
+      "href": "#"
+    },
+    {
+      "text": "CONVOCATORIAS PARA DOCENTES",
+      "href": "http://uttecam.edu.mx/Convocatorias.docx/"
+    },
+    {
+      "text": "CONVOCATORIAS PARA ADMINISTRATIVOS",
+      "href": "#"
+    },
+    {
+      "text": "EQUIDAD DE GÉNERO",
+      "href": "http://uttecam.edu.mx/paginas/genero/"
+    },
+    {
+      "text": "VINCULACIÓN",
+      "href": "#"
+    },
+    {
+      "text": "ESTADIAS",
+      "href": "#"
+    },
+    {
+      "text": "EGRESADOS",
+      "href": "#"
+    },
+    {
+      "text": "SERVICIO SOCIAL",
+      "href": "#"
+    },
+    {
+      "text": "EDUCACION CONTINUA",
+      "href": "#"
+    },
+    {
+      "text": "SERVICIOS TECNOLOGICOS",
+      "href": "#"
+    },
+    {
+      "text": "SERVICIOS AL ESTUDIANTE",
+      "href": "#"
+    },
+    {
+      "text": "CALIFICACIONES",
+      "href": "http://saiiut.uttecam.edu.mx/"
+    },
+    {
+      "text": "BECAS",
+      "href": "#"
+    },
+    {
+      "text": "CATÁLOGO DE BECAS",
+      "href": "https://sites.google.com/site/becasuttecam/"
+    },
+    {
+      "text": "SUBES - sistema Único de Beneficiarios",
+      "href": "http://www.subes.sep.gob.mx/"
+    },
+    {
+      "text": "IDIOMAS",
+      "href": "#"
+    },
+    {
+      "text": "FRANCES",
+      "href": "servicios_al_estudiante/frances/index.html"
+    },
+    {
+      "text": "INGLÉS",
+      "href": "#"
+    },
+    {
+      "text": "ALEMAN",
+      "href": "#"
+    },
+    {
+      "text": "JAPONES",
+      "href": "#"
+    },
+    {
+      "text": "BIBLIOTECA",
+      "href": "servicios_al_estudiante/biblioteca/index.php"
+    },
+    {
+      "text": "CULTURA Y DEPORTE",
+      "href": "servicios_al_estudiante/becas.html"
+    },
+    {
+      "text": "SEGURIDAD SOCIAL",
+      "href": "#"
+    },
+    {
+      "text": "EVALUACIÓN DE SERVICIOS",
+      "href": "paginas/evaluacion/index.php"
+    },
+    {
+      "text": "AVISOS",
+      "href": "servicios_al_estudiante/avisos/avisos.html"
+    },
+    {
+      "text": "NOTICIAS",
+      "href": "paginas/noticias"
+    },
+    {
+      "text": "IDENTIDAD",
+      "href": "paginas/identidadutt.html"
+    },
+    {
+      "text": "ADMISIÓN",
+      "href": "paginas/Admision.html"
+    },
+    {
+      "text": "INTERNACIONALIZACIÓN",
+      "href": "internacionalizacion/internacionalizacion.html"
+    }
+  ],
+  "task_id": "universidad-tecnologica-de-tecamachalco__main__2014",
+  "university": "UNIVERSIDAD TECNOLÓGICA DE TECAMACHALCO",
+  "site_type": "main",
+  "year": 2014,
+  "source_url": "https://web.archive.org/web/20141217141252/http://www.uttecam.edu.mx/"
+}

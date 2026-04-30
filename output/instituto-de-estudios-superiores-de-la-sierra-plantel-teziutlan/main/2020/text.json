@@ -1,0 +1,379 @@
+{
+  "page_title": "",
+  "meta_description": "",
+  "full_text": "Ir al contenido INICIO OPORTUNIDADES EDUCATIVAS BACHILLERATO UNIVERSITARIO LICENCIATURAS POSGRADOS DIPLOMADOS BECAS IES LAB LABORATORIOS TALLERES CLÍNICAS ESTANCIAS PROFESIONALES IES REGIONAL CUETZALAN TEZIUTLAN TLATLAUQUITEPEC LIBRES ZACAPOAXTLA ZARAGOZA IES DIGITAL DIGITAL LEARNING SYSTEM BIBLIOTECA DIGITAL IES COMUNIDAD Descargas Horarios Libros SERVICIOS ESCOLARES DIRECTIVOS CONTROL ESCOLAR TITULACIÓN INICIO OPORTUNIDADES EDUCATIVAS IES REGIONAL IES DIGITAL IES COMUNIDAD SERVICIOS ESCOLARES Dirección | Margarita Cardoso Ramirez 7, 73965 Teziutlán, Pue.",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "a",
+          "text": "Ir al contenido",
+          "href": "#content"
+        },
+        {
+          "tag": "header",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "#text",
+                              "text": ".site-branding"
+                            },
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "nav",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "ul",
+                                              "children": [
+                                                {
+                                                  "tag": "li",
+                                                  "text": "INICIO"
+                                                },
+                                                {
+                                                  "tag": "li",
+                                                  "text": "OPORTUNIDADES EDUCATIVAS BACHILLERATO UNIVERSITARIO LICENCIATURAS POSGRADOS DIPLOMADOS BECAS IES LAB LABORATORIOS TALLERES CLÍNICAS ESTANCIAS PROFESIONALES"
+                                                },
+                                                {
+                                                  "tag": "li",
+                                                  "text": "IES REGIONAL CUETZALAN TEZIUTLAN TLATLAUQUITEPEC LIBRES ZACAPOAXTLA ZARAGOZA"
+                                                },
+                                                {
+                                                  "tag": "li",
+                                                  "text": "IES DIGITAL DIGITAL LEARNING SYSTEM BIBLIOTECA DIGITAL"
+                                                },
+                                                {
+                                                  "tag": "li",
+                                                  "text": "IES COMUNIDAD Descargas Horarios Libros"
+                                                },
+                                                {
+                                                  "tag": "li",
+                                                  "text": "SERVICIOS ESCOLARES DIRECTIVOS CONTROL ESCOLAR TITULACIÓN"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "#text",
+                          "text": "Main Header Container"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "#text",
+                      "text": "ast-row"
+                    }
+                  ]
+                },
+                {
+                  "tag": "#text",
+                  "text": "Main Header Bar"
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "Main Header Bar Wrap"
+            }
+          ]
+        },
+        {
+          "tag": "#text",
+          "text": "#masthead"
+        },
+        {
+          "tag": "#text",
+          "text": "#content"
+        },
+        {
+          "tag": "footer",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "ul",
+                                      "children": [
+                                        {
+                                          "tag": "li",
+                                          "text": "INICIO"
+                                        },
+                                        {
+                                          "tag": "li",
+                                          "text": "OPORTUNIDADES EDUCATIVAS"
+                                        },
+                                        {
+                                          "tag": "li",
+                                          "text": "IES REGIONAL"
+                                        },
+                                        {
+                                          "tag": "li",
+                                          "text": "IES DIGITAL"
+                                        },
+                                        {
+                                          "tag": "li",
+                                          "text": "IES COMUNIDAD"
+                                        },
+                                        {
+                                          "tag": "li",
+                                          "text": "SERVICIOS ESCOLARES"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "#text",
+                                  "text": "Dirección | Margarita Cardoso Ramirez 7, 73965 Teziutlán, Pue."
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "#text",
+                          "text": ".ast-row .ast-small-footer-wrap"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "#text",
+                      "text": ".ast-container"
+                    }
+                  ]
+                },
+                {
+                  "tag": "#text",
+                  "text": ".ast-footer-overlay"
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": ".ast-small-footer"
+            }
+          ]
+        },
+        {
+          "tag": "#text",
+          "text": "#colophon"
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "#page"
+    }
+  ],
+  "links": [
+    {
+      "text": "Ir al contenido",
+      "href": "#content"
+    },
+    {
+      "text": "INICIO",
+      "href": "http://www.ies.mx/"
+    },
+    {
+      "text": "OPORTUNIDADES EDUCATIVAS",
+      "href": "#"
+    },
+    {
+      "text": "BACHILLERATO UNIVERSITARIO",
+      "href": "#"
+    },
+    {
+      "text": "LICENCIATURAS",
+      "href": "https://www.ies.mx/licenciaturas/"
+    },
+    {
+      "text": "POSGRADOS",
+      "href": "https://www.ies.mx/category/maestrias/"
+    },
+    {
+      "text": "DIPLOMADOS",
+      "href": "#"
+    },
+    {
+      "text": "BECAS",
+      "href": "#"
+    },
+    {
+      "text": "IES LAB",
+      "href": "#"
+    },
+    {
+      "text": "LABORATORIOS",
+      "href": "#"
+    },
+    {
+      "text": "TALLERES",
+      "href": "#"
+    },
+    {
+      "text": "CLÍNICAS",
+      "href": "#"
+    },
+    {
+      "text": "ESTANCIAS PROFESIONALES",
+      "href": "#"
+    },
+    {
+      "text": "IES REGIONAL",
+      "href": "#"
+    },
+    {
+      "text": "CUETZALAN",
+      "href": "#"
+    },
+    {
+      "text": "TEZIUTLAN",
+      "href": "http://www.ies.mx/teziutlan"
+    },
+    {
+      "text": "TLATLAUQUITEPEC",
+      "href": "#"
+    },
+    {
+      "text": "LIBRES",
+      "href": "https://www.ies.mx/plantel-libres/"
+    },
+    {
+      "text": "ZACAPOAXTLA",
+      "href": "https://www.iesszacapoaxtla.com/"
+    },
+    {
+      "text": "ZARAGOZA",
+      "href": "https://www.ies.mx/plante-zaragoza/"
+    },
+    {
+      "text": "IES DIGITAL",
+      "href": "#"
+    },
+    {
+      "text": "DIGITAL LEARNING SYSTEM",
+      "href": "https://www.ies-dl.net/"
+    },
+    {
+      "text": "BIBLIOTECA DIGITAL",
+      "href": "http://rickmaxter.wixsite.com/biblioteca-ies"
+    },
+    {
+      "text": "IES COMUNIDAD",
+      "href": "http://www.ies.mx/featured"
+    },
+    {
+      "text": "Descargas",
+      "href": "#"
+    },
+    {
+      "text": "Horarios",
+      "href": "https://www.ies.mx/descargas/horarios/"
+    },
+    {
+      "text": "Libros",
+      "href": "https://www.ies.mx/libros/"
+    },
+    {
+      "text": "SERVICIOS ESCOLARES",
+      "href": "#"
+    },
+    {
+      "text": "DIRECTIVOS",
+      "href": "#"
+    },
+    {
+      "text": "CONTROL ESCOLAR",
+      "href": "#"
+    },
+    {
+      "text": "TITULACIÓN",
+      "href": "#"
+    },
+    {
+      "text": "INICIO",
+      "href": "http://www.ies.mx/"
+    },
+    {
+      "text": "OPORTUNIDADES EDUCATIVAS",
+      "href": "#"
+    },
+    {
+      "text": "IES REGIONAL",
+      "href": "#"
+    },
+    {
+      "text": "IES DIGITAL",
+      "href": "#"
+    },
+    {
+      "text": "IES COMUNIDAD",
+      "href": "http://www.ies.mx/featured"
+    },
+    {
+      "text": "SERVICIOS ESCOLARES",
+      "href": "#"
+    }
+  ],
+  "task_id": "instituto-de-estudios-superiores-de-la-sierra-plantel-teziutlan__main__2020",
+  "university": "INSTITUTO DE ESTUDIOS SUPERIORES DE LA SIERRA, PLANTEL TEZIUTLÁN",
+  "site_type": "main",
+  "year": 2020,
+  "source_url": "https://web.archive.org/web/20201020091256/https://www.ies.mx/"
+}

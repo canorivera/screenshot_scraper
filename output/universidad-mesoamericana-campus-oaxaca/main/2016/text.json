@@ -1,0 +1,21 @@
+{
+  "page_title": "",
+  "meta_description": "",
+  "full_text": "502 Bad Gateway The server returned an invalid or incomplete response.",
+  "structure": [
+    {
+      "tag": "h1",
+      "text": "502 Bad Gateway"
+    },
+    {
+      "tag": "#text",
+      "text": "The server returned an invalid or incomplete response."
+    }
+  ],
+  "links": [],
+  "task_id": "universidad-mesoamericana-campus-oaxaca__main__2016",
+  "university": "UNIVERSIDAD MESOAMERICANA - CAMPUS OAXACA",
+  "site_type": "main",
+  "year": 2016,
+  "source_url": "https://web.archive.org/web/20161020093740/http://www.lameso.edu.mx/oaxaca/"
+}

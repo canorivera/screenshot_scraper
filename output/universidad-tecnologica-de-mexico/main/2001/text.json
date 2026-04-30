@@ -1,0 +1,142 @@
+{
+  "page_title": "Bienvenido a UNITEC - Universidad Tecnológica de México",
+  "meta_description": "Página de la Universidad Tecnológica de México, ciencia y técnica con humanismo. Contiene información para prospectos, alumnos, exalumnos. Visítanos.",
+  "full_text": ". . . . . . . Noticias recientes: UNITEC® y Sun Microsystems, Inc. firman acuerdo para establecer \n              una incubadora de empresas en negocios Próximos eventos: En Junio 2da. \n            Jornada de Teatro UNITEC® 2001 [Ver \n              calendario de eventos] INITE Espacios \n      Virtuales Acad.. UNITEC®-EOI Directorio Ligas \n      interesantes . . . Ver 1.4",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "."
+                },
+                {
+                  "tag": "td",
+                  "text": "."
+                },
+                {
+                  "tag": "td",
+                  "text": "."
+                },
+                {
+                  "tag": "td",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "."
+                },
+                {
+                  "tag": "td",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Noticias recientes: UNITEC® y Sun Microsystems, Inc. firman acuerdo para establecer \n              una incubadora de empresas en negocios Próximos eventos: En Junio 2da. \n            Jornada de Teatro UNITEC® 2001 [Ver \n              calendario de eventos]"
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "INITE Espacios \n      Virtuales Acad.. UNITEC®-EOI Directorio Ligas \n      interesantes ."
+                },
+                {
+                  "tag": "td",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "font",
+      "text": "Ver 1.4"
+    }
+  ],
+  "links": [
+    {
+      "text": "UNITEC® y Sun Microsystems, Inc. firman acuerdo para establecer \n              una incubadora de empresas en negocios",
+      "href": "Noticias/index.html"
+    },
+    {
+      "text": "2da. \n            Jornada de Teatro UNITEC® 2001",
+      "href": "010601-2JT.html"
+    },
+    {
+      "text": "[Ver \n              calendario de eventos]",
+      "href": "eventos.html"
+    },
+    {
+      "text": "INITE",
+      "href": "inite/index.html"
+    },
+    {
+      "text": "Espacios \n      Virtuales Acad..",
+      "href": "http://www.eva.com.mx/"
+    },
+    {
+      "text": "UNITEC®-EOI",
+      "href": "UNITEC-EOI/index.html"
+    },
+    {
+      "text": "Directorio",
+      "href": "pa/ig/dir/index.html"
+    },
+    {
+      "text": "Ligas \n      interesantes",
+      "href": "ligas.html"
+    }
+  ],
+  "task_id": "universidad-tecnologica-de-mexico__main__2001",
+  "university": "UNIVERSIDAD TECNOLOGICA DE MEXICO",
+  "site_type": "main",
+  "year": 2001,
+  "source_url": "https://web.archive.org/web/20010601061449/http://www.unitec.mx:80/"
+}

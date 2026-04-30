@@ -1,0 +1,160 @@
+{
+  "page_title": "ITSON - Instituto Tecnológico de Sonora",
+  "meta_description": "",
+  "full_text": "ENG Ayuda / Directorio / Mapa del Sitio / Contacto Aspirantes Alumnos Empleados Egresados Comunidad Empresas",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "form",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "text": "ENG",
+                          "href": "http://www.itson.mx/eng"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "table",
+                          "children": [
+                            {
+                              "tag": "tbody",
+                              "children": [
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "text": "Ayuda / Directorio / Mapa del Sitio / Contacto"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "Aspirantes",
+                      "href": "http://www.itson.mx/aspirantes/Paginas/aspirantes.aspx"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "Alumnos",
+                      "href": "http://www.itson.mx/Alumnos/Paginas/alumnos.aspx"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "Empleados",
+                      "href": "http://www.itson.mx/empleados/Paginas/empleado.aspx"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "Egresados",
+                      "href": "http://www.itson.mx/Egresados/Paginas/egresados.aspx"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "Comunidad",
+                      "href": "http://www.itson.mx/Comunidad/Paginas/comunidad.aspx"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "Empresas",
+                      "href": "http://www.itson.mx/Empresas/Paginas/empresas.aspx"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "ENG",
+      "href": "http://www.itson.mx/eng"
+    },
+    {
+      "text": "Ayuda",
+      "href": "http://www.itson.mx/Paginas/ayuda.aspx"
+    },
+    {
+      "text": "Directorio",
+      "href": "http://www.itson.mx/Paginas/directoriotelefonico.aspx"
+    },
+    {
+      "text": "Mapa del Sitio",
+      "href": "http://www.itson.mx/Paginas/mapadelsitio.aspx"
+    },
+    {
+      "text": "Contacto",
+      "href": "http://www.itson.mx/Paginas/contacto.aspx"
+    },
+    {
+      "text": "Aspirantes",
+      "href": "http://www.itson.mx/aspirantes/Paginas/aspirantes.aspx"
+    },
+    {
+      "text": "Alumnos",
+      "href": "http://www.itson.mx/Alumnos/Paginas/alumnos.aspx"
+    },
+    {
+      "text": "Empleados",
+      "href": "http://www.itson.mx/empleados/Paginas/empleado.aspx"
+    },
+    {
+      "text": "Egresados",
+      "href": "http://www.itson.mx/Egresados/Paginas/egresados.aspx"
+    },
+    {
+      "text": "Comunidad",
+      "href": "http://www.itson.mx/Comunidad/Paginas/comunidad.aspx"
+    },
+    {
+      "text": "Empresas",
+      "href": "http://www.itson.mx/Empresas/Paginas/empresas.aspx"
+    }
+  ],
+  "task_id": "instituto-tecnologico-de-sonora-unidad-navojoa__main__2017",
+  "university": "INSTITUTO TECNOLÓGICO DE SONORA UNIDAD NAVOJOA",
+  "site_type": "main",
+  "year": 2017,
+  "source_url": "https://web.archive.org/web/20171117061754/http://itson.mx:80/"
+}

@@ -1,0 +1,29 @@
+{
+  "page_title": "Not Found",
+  "meta_description": "",
+  "full_text": "Not Found HTTP Error 404. The requested resource is not found.",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "h2",
+      "text": "Not Found"
+    },
+    {
+      "tag": "p",
+      "text": "HTTP Error 404. The requested resource is not found."
+    }
+  ],
+  "links": [],
+  "task_id": "universidad-autonoma-de-la-ciudad-de-mexico-plantel-san-lorenzo-tezonco__main__2019",
+  "university": "UNIVERSIDAD AUTÓNOMA DE LA CIUDAD DE MÉXICO, PLANTEL SAN LORENZO TEZONCO",
+  "site_type": "main",
+  "year": 2019,
+  "source_url": "https://web.archive.org/web/20191101034116/http://uacm.edu.mx/"
+}

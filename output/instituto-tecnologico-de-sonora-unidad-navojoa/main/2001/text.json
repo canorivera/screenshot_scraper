@@ -1,0 +1,49 @@
+{
+  "page_title": "",
+  "meta_description": "",
+  "full_text": "Usted está utilizando. Netscape 5 Esta página fue diseñada para visualizarse con Microsoft Internet Explorer 5 . Es posible que su navegador despliegue algunas secciones incorrectamente. Haga click aquí para ir a la página principal",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Usted está utilizando. Netscape 5 Esta página fue diseñada para visualizarse con Microsoft Internet Explorer 5 . Es posible que su navegador despliegue algunas secciones incorrectamente. Haga click aquí para ir a la página principal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Microsoft Internet Explorer 5",
+      "href": "http://ftp://ftp.itson.mx/pub/Navegadores/MSexplorer/ie5/"
+    },
+    {
+      "text": "Haga click aquí para ir a la página principal",
+      "href": "index.html"
+    }
+  ],
+  "task_id": "instituto-tecnologico-de-sonora-unidad-navojoa__main__2001",
+  "university": "INSTITUTO TECNOLÓGICO DE SONORA UNIDAD NAVOJOA",
+  "site_type": "main",
+  "year": 2001,
+  "source_url": "https://web.archive.org/web/20010924232230/http://www.itson.mx:80/"
+}

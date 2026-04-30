@@ -1,0 +1,244 @@
+{
+  "page_title": "Bienvenidos a la portada",
+  "meta_description": "Joomla! - el motor de portales dinámicos y sistema de administración de contenidos",
+  "full_text": "Saltar al contenido Saltar a la navegación principal Saltar a la primera columna Saltar a la segunda columna Instituto Tecnológico Superior de Uruapan Bienvenidos a la portada Principal Lunes, 22 de Junio de 2009 12:12 administrador Última actualización el Lunes, 22 de Junio de 2009 12:15 Menú principal Inicio Descargar cédula de inscipción Servicios Escolares Calidad Correo institucional",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "ul",
+      "children": [
+        {
+          "tag": "li",
+          "text": "Saltar al contenido"
+        },
+        {
+          "tag": "li",
+          "text": "Saltar a la navegación principal"
+        },
+        {
+          "tag": "li",
+          "text": "Saltar a la primera columna"
+        },
+        {
+          "tag": "li",
+          "text": "Saltar a la segunda columna"
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "#text",
+          "text": "BEGIN: HEADER"
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "h1",
+                  "text": "Instituto Tecnológico Superior de Uruapan"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "#text",
+          "text": "END: HEADER"
+        },
+        {
+          "tag": "#text",
+          "text": "BEGIN: MAIN NAVIGATION"
+        },
+        {
+          "tag": "#text",
+          "text": "END: MAIN NAVIGATION"
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "#text",
+                              "text": "BEGIN: CONTENT"
+                            },
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "#text",
+                                          "text": "Bienvenidos a la portada"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "table",
+                                      "children": [
+                                        {
+                                          "tag": "tbody",
+                                          "children": [
+                                            {
+                                              "tag": "tr",
+                                              "children": [
+                                                {
+                                                  "tag": "td",
+                                                  "text": "Principal Lunes, 22 de Junio de 2009 12:12 administrador Última actualización el Lunes, 22 de Junio de 2009 12:15"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "#text",
+                              "text": "END: CONTENT"
+                            },
+                            {
+                              "tag": "#text",
+                              "text": "BEGIN: LEFT COLUMN"
+                            },
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "h3",
+                                      "text": "Menú principal"
+                                    },
+                                    {
+                                      "tag": "ul",
+                                      "children": [
+                                        {
+                                          "tag": "li",
+                                          "text": "Inicio"
+                                        },
+                                        {
+                                          "tag": "li",
+                                          "text": "Descargar cédula de inscipción"
+                                        },
+                                        {
+                                          "tag": "li",
+                                          "text": "Servicios Escolares"
+                                        },
+                                        {
+                                          "tag": "li",
+                                          "text": "Calidad"
+                                        },
+                                        {
+                                          "tag": "li",
+                                          "text": "Correo institucional"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "#text",
+                              "text": "END: LEFT COLUMN"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "#text",
+          "text": "BEGIN: FOOTER"
+        },
+        {
+          "tag": "#text",
+          "text": "END: FOOTER"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Saltar al contenido",
+      "href": "#ja-content"
+    },
+    {
+      "text": "Saltar a la navegación principal",
+      "href": "#ja-mainnav"
+    },
+    {
+      "text": "Saltar a la primera columna",
+      "href": "#ja-col1"
+    },
+    {
+      "text": "Saltar a la segunda columna",
+      "href": "#ja-col2"
+    },
+    {
+      "text": "Instituto Tecnológico Superior de Uruapan",
+      "href": "http://tecuruapan.edu.mx/index.php"
+    },
+    {
+      "text": "Inicio",
+      "href": "http://tecuruapan.edu.mx/"
+    },
+    {
+      "text": "Descargar cédula de inscipción",
+      "href": "http://www.tecuruapan.edu.mx/info/CEDULA_DE_INSCRIPCION_2009.doc"
+    },
+    {
+      "text": "Servicios Escolares",
+      "href": "http://www.serviciosescolares.tecuruapan.com/"
+    },
+    {
+      "text": "Calidad",
+      "href": "http://www.tecuruapan.edu.mx/calidad"
+    },
+    {
+      "text": "Correo institucional",
+      "href": "http://www.itesu.edu.mx/webmail"
+    }
+  ],
+  "task_id": "isntituto-tecnologico-superior-de-uruapan__main__2009",
+  "university": "ISNTITUTO TECNOLÓGICO SUPERIOR DE URUAPAN",
+  "site_type": "main",
+  "year": 2009,
+  "source_url": "https://web.archive.org/web/20090628172725/http://tecuruapan.edu.mx:80/"
+}

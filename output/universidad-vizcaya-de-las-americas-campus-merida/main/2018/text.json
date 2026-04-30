@@ -1,0 +1,54 @@
+{
+  "page_title": "Universidad Vizcaya de las Américas",
+  "meta_description": "22 Campus en 12 Estados de la República Mexicana. ¡Sé Gente Vizcaya!",
+  "full_text": "Elige el campus que deseas visitar Campeche Cd. Acuña Cd. Delicias Cd. Obregón Cd. Victoria Chetumal Colima Ensenada Guaymas Hermosillo Lázaro Cárdenas Manzanillo Mérida Mexicali Monclova Piedras Negras Puerto Vallarta Saltillo Tepic Tijuana Torreón Uruapan Universidad Vizcaya de las Américas © 2018",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "select",
+                      "text": "Elige el campus que deseas visitar Campeche Cd. Acuña Cd. Delicias Cd. Obregón Cd. Victoria Chetumal Colima Ensenada Guaymas Hermosillo Lázaro Cárdenas Manzanillo Mérida Mexicali Monclova Piedras Negras Puerto Vallarta Saltillo Tepic Tijuana Torreón Uruapan"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": "Universidad Vizcaya de las Américas © 2018"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [],
+  "task_id": "universidad-vizcaya-de-las-americas-campus-merida__main__2018",
+  "university": "UNIVERSIDAD VIZCAYA DE LAS AMÉRICAS - CAMPUS MÉRIDA",
+  "site_type": "main",
+  "year": 2018,
+  "source_url": "https://web.archive.org/web/20181024102647/http://uva.edu.mx:80/"
+}

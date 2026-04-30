@@ -1,0 +1,38 @@
+{
+  "page_title": "404 Not Found",
+  "meta_description": "",
+  "full_text": "Not Found The requested URL / was not found on this server. Apache/1.3.26 Server at correo.uaemex.mx Port 80",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "h1",
+      "text": "Not Found"
+    },
+    {
+      "tag": "#text",
+      "text": "The requested URL / was not found on this server."
+    },
+    {
+      "tag": "address",
+      "children": [
+        {
+          "tag": "#text",
+          "text": "Apache/1.3.26 Server at correo.uaemex.mx Port 80"
+        }
+      ]
+    }
+  ],
+  "links": [],
+  "task_id": "centro-universitario-uaem-valle-de-mexico__main__2004",
+  "university": "CENTRO UNIVERSITARIO UAEM VALLE DE MÉXICO",
+  "site_type": "main",
+  "year": 2004,
+  "source_url": "https://web.archive.org/web/20041126230322/http://uaemex.mx:80/"
+}

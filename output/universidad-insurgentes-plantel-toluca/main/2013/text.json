@@ -1,0 +1,21 @@
+{
+  "page_title": "",
+  "meta_description": "",
+  "full_text": "503 Service Unavailable No server is available to handle this request.",
+  "structure": [
+    {
+      "tag": "h1",
+      "text": "503 Service Unavailable"
+    },
+    {
+      "tag": "#text",
+      "text": "No server is available to handle this request."
+    }
+  ],
+  "links": [],
+  "task_id": "universidad-insurgentes-plantel-toluca__main__2013",
+  "university": "UNIVERSIDAD INSURGENTES PLANTEL TOLUCA",
+  "site_type": "main",
+  "year": 2013,
+  "source_url": "https://web.archive.org/web/20131004151557/http://universidadinsurgentes.edu.mx/"
+}

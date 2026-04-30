@@ -1,0 +1,631 @@
+{
+  "page_title": "Bienvenida",
+  "meta_description": "",
+  "full_text": "Menu Bienvenida Oferta Educativa Alumnos Docentes Directorio Servicios Licenciatura en Pedagogía Licenciatura en Bibliotecología y Gestión de Información Licenciatura en Tecnologías de Información y Comunicación aplicadas a la Educación Licenciatura en Comunicación Licenciatura en Lengua y Literatura Hipanoamericana Licenciatura en Filosofía Especialidad en Procesos Lecto – Escritores Maestría en Estudios Culturales Doctorado en Estudios Culturales Mallas Curriculares Calendario Escolar Movilidad Académica Desarrollo Personal Profesores de Ingles Titulación Centro de Atención Tutorias Legislación Universitaria Cuerpos Académicos Publicaciones Organigrama Coordinaciones y Departamentos Bolsa de Trabajo Diplomado Titulación\t\t\t\t\t\tDiplomado de Titulación Diplomado 2016, conoce las bases y descarga tu ficha de pago ... Leer más... Cédula de Registro de Egreso Descarga el formato dando clic en la imagen Proyecto Académico 2014-2018 Diplomado en Linea\t\t\t\t\t\tDiplomado de Titulación en linea Octubre NUEVO INICIO Leer más... Correo UNACH Derechos reservados ©. Universidad Autónoma de Chiapas. Facultad de Humanidades C-VI",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "[if lt IE 9]>\n\t\t<style>.alert-browser {background: #faf1ac; text-align: center;font-size: 18px;}</style>\n             <div class=\"alert-browser\">\n\t\t\t\tOops! Parece que estás usando un navegador obsoleto. Por favor <a href=\"http://browsehappy.com/?locale=es_ES\">actualiza tu navegador</a> para mejorar tu experiencia en la web.\n\t\t\t</div>\n        <![endif]"
+    },
+    {
+      "tag": "#text",
+      "text": "Off canvas menu"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "nav",
+              "children": [
+                {
+                  "tag": "section",
+                  "children": [
+                    {
+                      "tag": "h1",
+                      "text": "Menu"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "********"
+            },
+            {
+              "tag": "section",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "nav",
+                          "children": [
+                            {
+                              "tag": "section",
+                              "children": [
+                                {
+                                  "tag": "#text",
+                                  "text": "debut Maximenu CK, par cedric keiflin"
+                                },
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "ul",
+                                          "children": [
+                                            {
+                                              "tag": "li",
+                                              "text": "Bienvenida"
+                                            },
+                                            {
+                                              "tag": "li",
+                                              "text": "Oferta Educativa"
+                                            },
+                                            {
+                                              "tag": "li",
+                                              "text": "Alumnos"
+                                            },
+                                            {
+                                              "tag": "li",
+                                              "text": "Docentes"
+                                            },
+                                            {
+                                              "tag": "li",
+                                              "text": "Directorio"
+                                            },
+                                            {
+                                              "tag": "li",
+                                              "text": "Servicios"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "ul",
+                                                      "children": [
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Licenciatura en Pedagogía"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Licenciatura en Bibliotecología y Gestión de Información"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Licenciatura en Tecnologías de Información y Comunicación aplicadas a la Educación"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Licenciatura en Comunicación"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Licenciatura en Lengua y Literatura Hipanoamericana"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Licenciatura en Filosofía"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Especialidad en Procesos Lecto – Escritores"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Maestría en Estudios Culturales"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Doctorado en Estudios Culturales"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Mallas Curriculares"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "ul",
+                                                      "children": [
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Calendario Escolar"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Movilidad Académica"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Desarrollo Personal"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Profesores de Ingles"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Titulación"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Centro de Atención"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Tutorias"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Legislación Universitaria"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "ul",
+                                                      "children": [
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Cuerpos Académicos Publicaciones"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "ul",
+                                                      "children": [
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Organigrama"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Coordinaciones y Departamentos"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "ul",
+                                                      "children": [
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Bolsa de Trabajo"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "#text",
+                                  "text": "fin maximenuCK"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "#text",
+                          "text": "[if lte IE 7]>\n\t\t<link href=\"/modules/mod_slideshowck/themes/default/css/camera_ie.css\" rel=\"stylesheet\" type=\"text/css\" />\n\t\t<![endif]"
+                        },
+                        {
+                          "tag": "#text",
+                          "text": "[if IE 8]>\n\t\t<link href=\"/modules/mod_slideshowck/themes/default/css/camera_ie8.css\" rel=\"stylesheet\" type=\"text/css\" />\n\t\t<![endif]"
+                        },
+                        {
+                          "tag": "#text",
+                          "text": "debut Slideshow CK"
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "#text",
+                                          "text": "Diplomado Titulación\t\t\t\t\t\tDiplomado de Titulación"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "#text",
+                                          "text": "Diplomado 2016, conoce las bases y descarga tu ficha de pago"
+                                        },
+                                        {
+                                          "tag": "p",
+                                          "text": "..."
+                                        },
+                                        {
+                                          "tag": "a",
+                                          "text": "Leer más...",
+                                          "href": "http://www.humanidades.unach.mx/index.php/9-alumnos/23-ddt"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "#text",
+                                          "text": "Cédula de Registro de Egreso"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "#text",
+                                          "text": "Descarga el formato dando clic en la imagen"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "#text",
+                                          "text": "Proyecto Académico 2014-2018"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "#text",
+                                          "text": "Diplomado en Linea\t\t\t\t\t\tDiplomado de Titulación en linea"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "#text",
+                                          "text": "Octubre NUEVO INICIO"
+                                        },
+                                        {
+                                          "tag": "h3",
+                                          "text": "Leer más..."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "#text",
+                          "text": "fin Slideshow CK"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "#text",
+                      "text": "Bottom"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "text": "Correo UNACH"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "footer",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "p",
+                          "text": "Derechos reservados ©. Universidad Autónoma de Chiapas. Facultad de Humanidades C-VI"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Bienvenida",
+      "href": "http://www.humanidades.unach.mx/index.php"
+    },
+    {
+      "text": "Oferta Educativa",
+      "href": "http://www.humanidades.unach.mx/index.php"
+    },
+    {
+      "text": "Alumnos",
+      "href": "http://www.humanidades.unach.mx/index.php?Itemid=115"
+    },
+    {
+      "text": "Docentes",
+      "href": "http://www.humanidades.unach.mx/index.php"
+    },
+    {
+      "text": "Directorio",
+      "href": "http://www.humanidades.unach.mx/index.php"
+    },
+    {
+      "text": "Servicios",
+      "href": "http://www.humanidades.unach.mx/index.php"
+    },
+    {
+      "text": "Licenciatura en Pedagogía",
+      "href": "http://www.humanidades.unach.mx/index.php/2015-11-18-02-39-59/licenciatura-en-pedagogia"
+    },
+    {
+      "text": "Licenciatura en Bibliotecología y Gestión de Información",
+      "href": "http://www.humanidades.unach.mx/index.php/2015-11-18-02-39-59/licenciatura-en-bibliotecologia-y-gestion-de-informacion"
+    },
+    {
+      "text": "Licenciatura en Tecnologías de Información y Comunicación aplicadas a la Educación",
+      "href": "http://www.humanidades.unach.mx/index.php/2015-11-18-02-39-59/licenciatura-en-tecnologias-de-informacion-y-comunicacion-aplicadas-a-la-educacion"
+    },
+    {
+      "text": "Licenciatura en Comunicación",
+      "href": "http://www.humanidades.unach.mx/index.php/2015-11-18-02-39-59/licenciatura-en-comunicacion"
+    },
+    {
+      "text": "Licenciatura en Lengua y Literatura Hipanoamericana",
+      "href": "http://www.humanidades.unach.mx/index.php/2015-11-18-02-39-59/licenciatura-en-lengua-y-literatura-hipanoamericana"
+    },
+    {
+      "text": "Licenciatura en Filosofía",
+      "href": "http://www.humanidades.unach.mx/index.php/2015-11-18-02-39-59/licenciatura-en-filosofia"
+    },
+    {
+      "text": "Especialidad en Procesos Lecto – Escritores",
+      "href": "http://www.humanidades.unach.mx/index.php/2015-11-18-02-39-59/especialidad-en-procesos-lecto-escritores"
+    },
+    {
+      "text": "Maestría en Estudios Culturales",
+      "href": "http://www.humanidades.unach.mx/index.php/2015-11-18-02-39-59/maestria-en-estudios-culturales"
+    },
+    {
+      "text": "Doctorado en Estudios Culturales",
+      "href": "http://www.humanidades.unach.mx/index.php/2015-11-18-02-39-59/doctorado-en-estudios-culturales"
+    },
+    {
+      "text": "Mallas Curriculares",
+      "href": "http://www.humanidades.unach.mx/index.php/2015-11-18-02-39-59/mallas-curriculares"
+    },
+    {
+      "text": "Calendario Escolar",
+      "href": "http://www.humanidades.unach.mx/index.php/alumnos/calendario-escolar"
+    },
+    {
+      "text": "Movilidad Académica",
+      "href": "http://www.humanidades.unach.mx/index.php/alumnos/movilidad-academica"
+    },
+    {
+      "text": "Desarrollo Personal",
+      "href": "http://www.humanidades.unach.mx/index.php/alumnos/desarrollo-personal"
+    },
+    {
+      "text": "Profesores de Ingles",
+      "href": "http://www.humanidades.unach.mx/index.php/alumnos/profesores-de-ingles"
+    },
+    {
+      "text": "Titulación",
+      "href": "http://www.humanidades.unach.mx/index.php/alumnos/titulacion"
+    },
+    {
+      "text": "Centro de Atención",
+      "href": "http://www.humanidades.unach.mx/index.php/alumnos/centro-de-atencion"
+    },
+    {
+      "text": "Tutorias",
+      "href": "http://www.humanidades.unach.mx/index.php/alumnos/tutorias"
+    },
+    {
+      "text": "Legislación Universitaria",
+      "href": "http://www.humanidades.unach.mx/index.php/alumnos/lu"
+    },
+    {
+      "text": "Cuerpos Académicos",
+      "href": "http://www.humanidades.unach.mx/index.php/2015-11-18-15-11-16/cuerpos-academicos"
+    },
+    {
+      "text": "Publicaciones",
+      "href": "http://www.humanidades.unach.mx/index.php/2015-11-18-15-11-16/cuerpos-academicos/pub-academi"
+    },
+    {
+      "text": "Organigrama",
+      "href": "http://www.humanidades.unach.mx/index.php/2015-11-18-15-28-32/organigrama"
+    },
+    {
+      "text": "Coordinaciones y Departamentos",
+      "href": "http://www.humanidades.unach.mx/index.php/2015-11-18-15-28-32/coordinaciones-y-departamentos"
+    },
+    {
+      "text": "Bolsa de Trabajo",
+      "href": "http://www.humanidades.unach.mx/index.php/2015-11-18-16-23-23/bolsa-de-trabajo"
+    },
+    {
+      "text": "Leer más...",
+      "href": "http://www.humanidades.unach.mx/index.php/9-alumnos/23-ddt"
+    },
+    {
+      "text": "Leer más...",
+      "href": "http://www.humanidades.unach.mx/index.php/2-uncategorised/26-dtel"
+    }
+  ],
+  "task_id": "facultad-de-humanidades-campus-vi__main__2016",
+  "university": "FACULTAD DE HUMANIDADES CAMPUS VI",
+  "site_type": "main",
+  "year": 2016,
+  "source_url": "https://web.archive.org/web/20161210145927/http://www.humanidades.unach.mx/"
+}

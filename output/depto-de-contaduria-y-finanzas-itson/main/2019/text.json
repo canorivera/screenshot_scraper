@@ -1,0 +1,333 @@
+{
+  "page_title": "ITSON - Instituto Tecnológico de Sonora",
+  "meta_description": "",
+  "full_text": "Activar el modo de accesibilidad Desactivar el modo de accesibilidad Omitir los comandos de cinta Saltar al contenido principal Desactivar animaciones Activar animaciones Inicio de sesión Ayuda / Directorio / Mapa del Sitio / Contacto Aspirantes Alumnos Empleados Egresados Comunidad Empresas Ayuda Directorio Mapa del sitio Contacto Aspirantes Alumnos Empleados Egresados Comunidad Empresas",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "form",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "a",
+              "text": "Activar el modo de accesibilidad",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "a",
+              "text": "Desactivar el modo de accesibilidad",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "a",
+              "text": "Omitir los comandos de cinta",
+              "href": "javascript:;"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "a",
+              "text": "Saltar al contenido principal",
+              "href": "javascript:;"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "a",
+              "text": "Desactivar animaciones",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "a",
+              "text": "Activar animaciones",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "text": "Inicio de sesión"
+        },
+        {
+          "tag": "#text",
+          "text": "Contenido de la página"
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "#text",
+                  "text": "Header"
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "#text",
+                              "text": "<div class=\"eng-top\">\n                                <a href=\"/eng\">ENG</a>\n                            </div>"
+                            },
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "text": "Ayuda",
+                                  "href": "https://www.itson.mx/Paginas/ayuda.aspx"
+                                },
+                                {
+                                  "tag": "#text",
+                                  "text": "/"
+                                },
+                                {
+                                  "tag": "a",
+                                  "text": "Directorio",
+                                  "href": "https://www.itson.mx/universidad/Paginas/directoriotelefonico.aspx"
+                                },
+                                {
+                                  "tag": "#text",
+                                  "text": "/"
+                                },
+                                {
+                                  "tag": "a",
+                                  "text": "Mapa del Sitio",
+                                  "href": "https://www.itson.mx/Paginas/mapadelsitio.aspx"
+                                },
+                                {
+                                  "tag": "#text",
+                                  "text": "/"
+                                },
+                                {
+                                  "tag": "a",
+                                  "text": "Contacto",
+                                  "href": "https://www.itson.mx/Paginas/contacto.aspx"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "#text",
+                  "text": "Menu hamburguesa"
+                },
+                {
+                  "tag": "label",
+                  "text": "Aspirantes Alumnos Empleados Egresados Comunidad Empresas Ayuda Directorio Mapa del sitio Contacto"
+                },
+                {
+                  "tag": "#text",
+                  "text": "Fin de menu hamburguesa"
+                },
+                {
+                  "tag": "#text",
+                  "text": "Menú principal"
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "text": "Aspirantes",
+                          "href": "https://www.itson.mx/aspirantes/paginas/aspirantes.aspx"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "Alumnos",
+                          "href": "https://www.itson.mx/alumnos/paginas/alumnos.aspx"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "Empleados",
+                          "href": "https://www.itson.mx/empleados/paginas/empleados.aspx"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "Egresados",
+                          "href": "https://www.itson.mx/egresados/paginas/egresados.aspx"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "Comunidad",
+                          "href": "https://www.itson.mx/comunidad/paginas/comunidad.aspx"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "Empresas",
+                          "href": "https://www.itson.mx/empresas/paginas/empresas.aspx"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "#text",
+                  "text": "Cuerpo de contenido"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Activar el modo de accesibilidad",
+      "href": "#"
+    },
+    {
+      "text": "Desactivar el modo de accesibilidad",
+      "href": "#"
+    },
+    {
+      "text": "Omitir los comandos de cinta",
+      "href": "javascript:;"
+    },
+    {
+      "text": "Saltar al contenido principal",
+      "href": "javascript:;"
+    },
+    {
+      "text": "Desactivar animaciones",
+      "href": "#"
+    },
+    {
+      "text": "Activar animaciones",
+      "href": "#"
+    },
+    {
+      "text": "Inicio de sesión",
+      "href": "https://www.itson.mx/_layouts/15/Authenticate.aspx?Source=%2FPaginas%2Findex%2Easpx"
+    },
+    {
+      "text": "Ayuda",
+      "href": "https://www.itson.mx/Paginas/ayuda.aspx"
+    },
+    {
+      "text": "Directorio",
+      "href": "https://www.itson.mx/universidad/Paginas/directoriotelefonico.aspx"
+    },
+    {
+      "text": "Mapa del Sitio",
+      "href": "https://www.itson.mx/Paginas/mapadelsitio.aspx"
+    },
+    {
+      "text": "Contacto",
+      "href": "https://www.itson.mx/Paginas/contacto.aspx"
+    },
+    {
+      "text": "Aspirantes",
+      "href": "https://www.itson.mx/aspirantes/paginas/aspirantes.aspx"
+    },
+    {
+      "text": "Alumnos",
+      "href": "https://www.itson.mx/alumnos/paginas/alumnos.aspx"
+    },
+    {
+      "text": "Empleados",
+      "href": "https://www.itson.mx/empleados/paginas/empleados.aspx"
+    },
+    {
+      "text": "Egresados",
+      "href": "https://www.itson.mx/egresados/paginas/egresados.aspx"
+    },
+    {
+      "text": "Comunidad",
+      "href": "https://www.itson.mx/comunidad/paginas/comunidad.aspx"
+    },
+    {
+      "text": "Empresas",
+      "href": "https://www.itson.mx/empresas/paginas/empresas.aspx"
+    },
+    {
+      "text": "Ayuda",
+      "href": "https://www.itson.mx/Paginas/ayuda.aspx"
+    },
+    {
+      "text": "Directorio",
+      "href": "https://www.itson.mx/universidad/Paginas/directoriotelefonico.aspx"
+    },
+    {
+      "text": "Mapa del sitio",
+      "href": "https://www.itson.mx/Paginas/mapadelsitio.aspx"
+    },
+    {
+      "text": "Contacto",
+      "href": "https://www.itson.mx/Paginas/contacto.aspx"
+    },
+    {
+      "text": "Aspirantes",
+      "href": "https://www.itson.mx/aspirantes/paginas/aspirantes.aspx"
+    },
+    {
+      "text": "Alumnos",
+      "href": "https://www.itson.mx/alumnos/paginas/alumnos.aspx"
+    },
+    {
+      "text": "Empleados",
+      "href": "https://www.itson.mx/empleados/paginas/empleados.aspx"
+    },
+    {
+      "text": "Egresados",
+      "href": "https://www.itson.mx/egresados/paginas/egresados.aspx"
+    },
+    {
+      "text": "Comunidad",
+      "href": "https://www.itson.mx/comunidad/paginas/comunidad.aspx"
+    },
+    {
+      "text": "Empresas",
+      "href": "https://www.itson.mx/empresas/paginas/empresas.aspx"
+    }
+  ],
+  "task_id": "depto-de-contaduria-y-finanzas-itson__main__2019",
+  "university": "DEPTO DE CONTADURIA Y FINANZAS ITSON",
+  "site_type": "main",
+  "year": 2019,
+  "source_url": "https://web.archive.org/web/20191101034137/http://itson.mx/"
+}

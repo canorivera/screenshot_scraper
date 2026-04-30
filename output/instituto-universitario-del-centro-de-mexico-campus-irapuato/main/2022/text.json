@@ -1,0 +1,41 @@
+{
+  "page_title": "Sistema de Apoyo Educativo",
+  "meta_description": "",
+  "full_text": "Salta al contenido principal",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "a",
+              "text": "Salta al contenido principal",
+              "href": "#maincontent"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Salta al contenido principal",
+      "href": "#maincontent"
+    }
+  ],
+  "task_id": "instituto-universitario-del-centro-de-mexico-campus-irapuato__main__2022",
+  "university": "INSTITUTO UNIVERSITARIO DEL CENTRO DE MEXICO CAMPUS IRAPUATO",
+  "site_type": "main",
+  "year": 2022,
+  "source_url": "https://web.archive.org/web/20221116025138/https://irapuato.tecnm.mx/"
+}

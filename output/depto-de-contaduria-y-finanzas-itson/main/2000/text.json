@@ -1,0 +1,100 @@
+{
+  "page_title": "Instituto Tecnológico de Sonora",
+  "meta_description": "",
+  "full_text": "Instituto Tecnológico de Sonora,5 de Febrero 818 Sur, Colonia Centro, Cd. Obregón, Sonora, México, C.P. 85000 Esta página se\n          ve mejor con una resolución de 800X600 Créditos , Comentarios\n          a: webmaster@itson.mx Navegadores: Netscape o Internet\n          Explorer en versión 4.0 o superior.",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "center",
+          "text": "Instituto Tecnológico de Sonora,5 de Febrero 818 Sur, Colonia Centro, Cd. Obregón, Sonora, México, C.P. 85000"
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "table",
+          "children": [
+            {
+              "tag": "tbody",
+              "children": [
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "Esta página se\n          ve mejor con una resolución de 800X600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "table",
+          "children": [
+            {
+              "tag": "tbody",
+              "children": [
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "Créditos ,"
+                    },
+                    {
+                      "tag": "td",
+                      "text": "Comentarios\n          a: webmaster@itson.mx"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "center",
+          "text": "Navegadores: Netscape o Internet\n          Explorer en versión 4.0 o superior."
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Créditos",
+      "href": "creditos/creditos.html"
+    },
+    {
+      "text": "webmaster@itson.mx",
+      "href": "http://mailto:webmaster@itson.mx"
+    }
+  ],
+  "task_id": "depto-de-contaduria-y-finanzas-itson__main__2000",
+  "university": "DEPTO DE CONTADURIA Y FINANZAS ITSON",
+  "site_type": "main",
+  "year": 2000,
+  "source_url": "https://web.archive.org/web/20001109153800/http://www.itson.mx:80/"
+}

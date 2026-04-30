@@ -1,0 +1,62 @@
+{
+  "page_title": "Universidad Insurgentes",
+  "meta_description": "",
+  "full_text": "[Saltar Intro]",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "End ImageReady Slices"
+    },
+    {
+      "tag": "#text",
+      "text": "ImageReady Slices (frente.psd)"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "table",
+          "children": [
+            {
+              "tag": "#text",
+              "text": "MSTableType=\"layout\""
+            },
+            {
+              "tag": "tbody",
+              "children": [
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "[Saltar Intro]"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "[Saltar Intro]",
+      "href": "homeui.htm"
+    }
+  ],
+  "task_id": "universidad-insurgentes-plantel-leon__main__2006",
+  "university": "UNIVERSIDAD INSURGENTES PLANTEL LEON",
+  "site_type": "main",
+  "year": 2006,
+  "source_url": "https://web.archive.org/web/20061106053738/http://www.universidadinsurgentes.edu.mx:80/"
+}

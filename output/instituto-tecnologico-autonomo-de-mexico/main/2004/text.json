@@ -1,0 +1,64 @@
+{
+  "page_title": "Error 404: No se encuentra el archivo",
+  "meta_description": "Instituto Tecnológico Autónomo de México",
+  "full_text": "Error 404: No se encuentra el archivo Lo sentimos mucho. El archivo /index.html que usted solicitó no se encuentra en nuestro servidor. Si\n                       gusta, utilice nuestro servicio de búsqueda de páginas\n                       para localizar la información requerida. Coincidir: Todos Algunos Booleano Formato: Largo Corto Ordenar por: Coincidencias Fecha Título Coincidencias (Invertido) Fecha (Invertido) Título (Invertido) Buscar: ITAM Webmaster webmaster en itam.mx Derechos \n        Reservados © ITAM, 2003. Río Hondo No. 1, Col. Tizapán \n        San Ángel, México, D.F., 01000 Tel. +52 (55) 5628 4000 webmaster",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Error 404: No se encuentra el archivo Lo sentimos mucho. El archivo /index.html que usted solicitó no se encuentra en nuestro servidor. Si\n                       gusta, utilice nuestro servicio de búsqueda de páginas\n                       para localizar la información requerida. Coincidir: Todos Algunos Booleano Formato: Largo Corto Ordenar por: Coincidencias Fecha Título Coincidencias (Invertido) Fecha (Invertido) Título (Invertido) Buscar: ITAM Webmaster webmaster en itam.mx"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Derechos \n        Reservados © ITAM, 2003. Río Hondo No. 1, Col. Tizapán \n        San Ángel, México, D.F., 01000 Tel. +52 (55) 5628 4000 webmaster"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "webmaster",
+      "href": "http://www.itam.mx/contactos/webmaster.html"
+    }
+  ],
+  "task_id": "instituto-tecnologico-autonomo-de-mexico__main__2004",
+  "university": "INSTITUTO TECNOLÓGICO AUTÓNOMO DE MÉXICO",
+  "site_type": "main",
+  "year": 2004,
+  "source_url": "https://web.archive.org/web/20041009125003/http://www.itam.mx:80/"
+}

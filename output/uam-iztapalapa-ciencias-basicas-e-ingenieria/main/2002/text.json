@@ -1,0 +1,37 @@
+{
+  "page_title": "Universidad Autónoma Metropolitana Iztapalapa",
+  "meta_description": "",
+  "full_text": "Usted es el visitante número: Administrador y diseñador de WebSite D.I. Juan Naves Zaballa",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "p",
+      "text": "Usted es el visitante número:"
+    },
+    {
+      "tag": "#text",
+      "text": "WEBBOT bot=\"HTMLMarkup\" startspan ALT=\"Site Meter\""
+    },
+    {
+      "tag": "#text",
+      "text": "WEBBOT bot=\"HTMLMarkup\" Endspan"
+    },
+    {
+      "tag": "p",
+      "text": "Administrador y diseñador de WebSite"
+    },
+    {
+      "tag": "p",
+      "text": "D.I. Juan Naves Zaballa"
+    }
+  ],
+  "links": [],
+  "task_id": "uam-iztapalapa-ciencias-basicas-e-ingenieria__main__2002",
+  "university": "UAM IZTAPALAPA CIENCIAS BASICAS E INGENIERIA",
+  "site_type": "main",
+  "year": 2002,
+  "source_url": "https://web.archive.org/web/20020325115653/http://iztapalapa.uam.mx:80/"
+}

@@ -1,0 +1,1247 @@
+{
+  "page_title": "ITSON - Instituto Tecnológico de Sonora",
+  "meta_description": "",
+  "full_text": "Activar el modo de accesibilidad Desactivar el modo de accesibilidad Omitir los comandos de cinta Saltar al contenido principal Desactivar animaciones Activar animaciones Inicio de sesión Ayuda / Directorio / Mapa del Sitio / Contacto Aspirantes Alumnos Empleados Egresados Comunidad Empresas Ayuda Directorio Mapa del sitio Contacto Aspirantes Alumnos Empleados Egresados Comunidad Empresas Admisiones​​ Oferta Universidad Reporte del Rector Últimas Noticias Imagen Título Reconocen a alumnos y egresados distinguidos del ITSON 1 - 1 Seguir javascript: SP.SOD.executeFunc('followingcommon.js', 'FollowDoc', function() { FollowDoc('{ListId}', {ItemId}); }); 0x0 0x0 ContentType 0x01 1100 Detalles de cumplimiento javascript:if(CalloutManager && CalloutManager.closeAll) CalloutManager.closeAll(); commonShowModalDialog('{SiteUrl}'+ \n            '/_layouts/15/itemexpiration.aspx' \n            +'?ID={ItemId}&List={ListId}', 'center:1;dialogHeight:500px;dialogWidth:500px;resizable:yes;status:no;location:no;menubar:no;help:no', function GotoPageAfterClose(pageid){if(pageid == 'hold') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+ \n            '/_layouts/15/hold.aspx' \n            +'?ID={ItemId}&List={ListId}');  return false;} if(pageid == 'audit') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+\n            '/_layouts/15/Reporting.aspx'\n            +'?Category=Auditing&backtype=item&ID={ItemId}&List={ListId}'); return false;} if(pageid == 'config') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+\n            '/_layouts/15/expirationconfig.aspx'\n            +'?ID={ItemId}&List={ListId}'); return false;}}, null); 0x0 0x1 ContentType 0x01 898 Historial de versiones del conjunto de documentos /_layouts/15/images/versions.gif?rev=40 javascript:SP.UI.ModalDialog.ShowPopupDialog('{SiteUrl}'+ \n                '/_layouts/15/DocSetVersions.aspx'\n                + '?List={ListId}&ID={ItemId}') 0x0 0x0 ContentType 0x0120D520 330 Enviar a otra ubicación /_layouts/15/images/sendOtherLoc.gif?rev=40 javascript:GoToPage('{SiteUrl}' +\n                '/_layouts/15/docsetsend.aspx' \n                + '?List={ListId}&ID={ItemId}') 0x0 0x0 ContentType 0x0120D520 350 Título Reconocen a alumnos y egresados distinguidos del ITSON Tiene ITSON nuevo Laboratorio de Mecatrónica Inaugura ITSON Laboratorio de Matemáticas Realiza ITSON I Congreso Internacional de Género Trabaja ITSON por la internacionalización Celebra ITSON a Personal Secretarial y Administrativo de Apoyo Inaugura ITSON exposición gráfica Tenku-Ánia 1 - 7 Agenda Universitaria fecha2 Título 7  sep Convocatoria \"Rescate Documental\" de la Unidad Guaymas 8  oct Licenciatura: solicitud de admisión 8  oct Licenciatura: solicitud de cambio de programa 15  oct Licenciatura: solicitud de baja parcial 15  oct Semana de Contaduría y Administración 16  oct Plática Informativa del Programa Campus Seguro 20  oct Futbol americano: Potros ITSON vs. Cimarrones UABC Tijuana 22  oct Licenciatura: semana de cédula profesional 22  oct Virtual: solicitud de baja parcial 22  oct Semana de Ingeniería en Software 1 - 10 ¿Sabías qué? 3 alumnas del ITSON formaron parte del Cultural Exchange Program de Disney, en donde participan jóvenes de diferentes países.. Facebook Twitter YouTube Instituto Tecnológico de Sonora 5 de Febrero 818 Sur, Col. Centro, Ciudad Obregón, Sonora, México. Aviso Legal / Aviso de Privacidad / Admin",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "form",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "a",
+              "text": "Activar el modo de accesibilidad",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "a",
+              "text": "Desactivar el modo de accesibilidad",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "a",
+              "text": "Omitir los comandos de cinta",
+              "href": "javascript:;"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "a",
+              "text": "Saltar al contenido principal",
+              "href": "javascript:;"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "a",
+              "text": "Desactivar animaciones",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "a",
+              "text": "Activar animaciones",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "tag": "span",
+          "text": "Inicio de sesión"
+        },
+        {
+          "tag": "#text",
+          "text": "Contenido de la página"
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "#text",
+                  "text": "Header"
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "#text",
+                              "text": "<div class=\"eng-top\">\n                                <a href=\"/eng\">ENG\n                                \n                                \n                                \n                                </a>\n                            </div>"
+                            },
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "text": "Ayuda",
+                                  "href": "https://www.itson.mx/Paginas/ayuda.aspx"
+                                },
+                                {
+                                  "tag": "#text",
+                                  "text": "/"
+                                },
+                                {
+                                  "tag": "a",
+                                  "text": "Directorio",
+                                  "href": "https://www.itson.mx/universidad/Paginas/directoriotelefonico.aspx"
+                                },
+                                {
+                                  "tag": "#text",
+                                  "text": "/"
+                                },
+                                {
+                                  "tag": "a",
+                                  "text": "Mapa del Sitio",
+                                  "href": "https://www.itson.mx/Paginas/mapadelsitio.aspx"
+                                },
+                                {
+                                  "tag": "#text",
+                                  "text": "/"
+                                },
+                                {
+                                  "tag": "a",
+                                  "text": "Contacto",
+                                  "href": "https://www.itson.mx/Paginas/contacto.aspx"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "#text",
+                  "text": "Menu hamburguesa"
+                },
+                {
+                  "tag": "label",
+                  "text": "Aspirantes Alumnos Empleados Egresados Comunidad Empresas Ayuda Directorio Mapa del sitio Contacto"
+                },
+                {
+                  "tag": "#text",
+                  "text": "Fin de menu hamburguesa"
+                },
+                {
+                  "tag": "#text",
+                  "text": "Menú principal"
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "text": "Aspirantes",
+                          "href": "https://www.itson.mx/aspirantes/paginas/aspirantes.aspx"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "Alumnos",
+                          "href": "https://www.itson.mx/alumnos/paginas/alumnos.aspx"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "Empleados",
+                          "href": "https://www.itson.mx/empleados/paginas/empleados.aspx"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "Egresados",
+                          "href": "https://www.itson.mx/egresados/paginas/egresados.aspx"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "Comunidad",
+                          "href": "https://www.itson.mx/comunidad/paginas/comunidad.aspx"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "Empresas",
+                          "href": "https://www.itson.mx/empresas/paginas/empresas.aspx"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "#text",
+                  "text": "Cuerpo de contenido"
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "div",
+                                                      "children": [
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "div",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "div",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "a",
+                                                                          "text": "Admisiones​​",
+                                                                          "href": "https://www.itson.mx/aspirantes/admisiones"
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "tag": "div",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "a",
+                                                                          "text": "Oferta",
+                                                                          "href": "https://www.itson.mx/oferta"
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "tag": "div",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "a",
+                                                                          "text": "Universidad",
+                                                                          "href": "https://www.itson.mx/universidad"
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "tag": "div",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "a",
+                                                                          "text": "Reporte del Rector",
+                                                                          "href": "https://www.itson.mx/rector"
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "div",
+                                                      "children": [
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "span",
+                                                                  "text": "Últimas Noticias"
+                                                                }
+                                                              ]
+                                                            },
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "table",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "tbody",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "tr",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "td",
+                                                                              "text": "Imagen Título Reconocen a alumnos y egresados distinguidos del ITSON"
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                },
+                                                                {
+                                                                  "tag": "table",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "tbody",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "tr",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "td",
+                                                                              "text": "1 - 1"
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                },
+                                                                {
+                                                                  "tag": "div",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "div",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "Seguir"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "javascript: SP.SOD.executeFunc('followingcommon.js', 'FollowDoc', function() { FollowDoc('{ListId}', {ItemId}); });"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "0x0"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "0x0"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "ContentType"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "0x01"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "1100"
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "tag": "div",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "Detalles de cumplimiento"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "javascript:if(CalloutManager && CalloutManager.closeAll) CalloutManager.closeAll(); commonShowModalDialog('{SiteUrl}'+ \n            '/_layouts/15/itemexpiration.aspx' \n            +'?ID={ItemId}&List={ListId}', 'center:1;dialogHeight:500px;dialogWidth:500px;resizable:yes;status:no;location:no;menubar:no;help:no', function GotoPageAfterClose(pageid){if(pageid == 'hold') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+ \n            '/_layouts/15/hold.aspx' \n            +'?ID={ItemId}&List={ListId}');  return false;} if(pageid == 'audit') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+\n            '/_layouts/15/Reporting.aspx'\n            +'?Category=Auditing&backtype=item&ID={ItemId}&List={ListId}'); return false;} if(pageid == 'config') {STSNavigate(unescape(decodeURI('{SiteUrl}'))+\n            '/_layouts/15/expirationconfig.aspx'\n            +'?ID={ItemId}&List={ListId}'); return false;}}, null);"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "0x0"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "0x1"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "ContentType"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "0x01"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "898"
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "tag": "div",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "Historial de versiones del conjunto de documentos"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "/_layouts/15/images/versions.gif?rev=40"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "javascript:SP.UI.ModalDialog.ShowPopupDialog('{SiteUrl}'+ \n                '/_layouts/15/DocSetVersions.aspx'\n                + '?List={ListId}&ID={ItemId}')"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "0x0"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "0x0"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "ContentType"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "0x0120D520"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "330"
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "tag": "div",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "Enviar a otra ubicación"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "/_layouts/15/images/sendOtherLoc.gif?rev=40"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "javascript:GoToPage('{SiteUrl}' +\n                '/_layouts/15/docsetsend.aspx' \n                + '?List={ListId}&ID={ItemId}')"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "0x0"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "0x0"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "ContentType"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "0x0120D520"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "#text",
+                                                                              "text": "350"
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "tag": "div",
+                                                      "children": [
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "table",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "tbody",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "tr",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "td",
+                                                                              "text": "Título Reconocen a alumnos y egresados distinguidos del ITSON Tiene ITSON nuevo Laboratorio de Mecatrónica Inaugura ITSON Laboratorio de Matemáticas Realiza ITSON I Congreso Internacional de Género Trabaja ITSON por la internacionalización Celebra ITSON a Personal Secretarial y Administrativo de Apoyo Inaugura ITSON exposición gráfica Tenku-Ánia"
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                },
+                                                                {
+                                                                  "tag": "div",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "table",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "tbody",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "tr",
+                                                                              "children": [
+                                                                                {
+                                                                                  "tag": "td",
+                                                                                  "text": "1 - 7"
+                                                                                }
+                                                                              ]
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "div",
+                                                      "children": [
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "span",
+                                                                  "text": "Agenda Universitaria"
+                                                                }
+                                                              ]
+                                                            },
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "table",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "tbody",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "tr",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "td",
+                                                                              "text": "fecha2 Título 7  sep Convocatoria \"Rescate Documental\" de la Unidad Guaymas 8  oct Licenciatura: solicitud de admisión 8  oct Licenciatura: solicitud de cambio de programa 15  oct Licenciatura: solicitud de baja parcial 15  oct Semana de Contaduría y Administración 16  oct Plática Informativa del Programa Campus Seguro 20  oct Futbol americano: Potros ITSON vs. Cimarrones UABC Tijuana 22  oct Licenciatura: semana de cédula profesional 22  oct Virtual: solicitud de baja parcial 22  oct Semana de Ingeniería en Software"
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                },
+                                                                {
+                                                                  "tag": "div",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "table",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "tbody",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "tr",
+                                                                              "children": [
+                                                                                {
+                                                                                  "tag": "td",
+                                                                                  "text": "1 - 10"
+                                                                                }
+                                                                              ]
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "tag": "div",
+                                                      "children": [
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "div",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "div",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "p",
+                                                                              "text": "¿Sabías qué?"
+                                                                            },
+                                                                            {
+                                                                              "tag": "span",
+                                                                              "text": "3 alumnas del ITSON formaron parte del Cultural Exchange Program de Disney, en donde participan jóvenes de diferentes países.."
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "#text",
+                  "text": "Pie de página"
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "text": "Facebook",
+                                          "href": "http://go.itson.mx/itsonfacebook"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "text": "Twitter",
+                                          "href": "http://go.itson.mx/itsontwitter"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "text": "YouTube",
+                                          "href": "http://www.youtube.com/ITSONOFICIAL"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "#text",
+                                      "text": "<div id=\"red-four\">\n                                        <a href=\"http://go.itson.mx/itson4sq\" target=\"_blank\" title=\"Foursquare\">Foursquare\n                                        \n                                        \n                                        \n                                        \n                                        </a>\n                                    </div>"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "span",
+                                      "text": "Instituto Tecnológico de Sonora"
+                                    },
+                                    {
+                                      "tag": "span",
+                                      "text": "5 de Febrero 818 Sur, Col. Centro,"
+                                    },
+                                    {
+                                      "tag": "span",
+                                      "text": "Ciudad Obregón, Sonora, México."
+                                    },
+                                    {
+                                      "tag": "a",
+                                      "text": "Aviso Legal",
+                                      "href": "#"
+                                    },
+                                    {
+                                      "tag": "#text",
+                                      "text": "/"
+                                    },
+                                    {
+                                      "tag": "a",
+                                      "text": "Aviso de Privacidad",
+                                      "href": "https://www.itson.mx/micrositios/transparencia/Paginas/avisos-de-privacidad.aspx"
+                                    },
+                                    {
+                                      "tag": "#text",
+                                      "text": "/"
+                                    },
+                                    {
+                                      "tag": "a",
+                                      "text": "Admin",
+                                      "href": "https://www.itson.mx/paginas/admin.aspx"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "#text",
+          "text": "Global site tag (gtag.js) - Google Analytics"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Activar el modo de accesibilidad",
+      "href": "#"
+    },
+    {
+      "text": "Desactivar el modo de accesibilidad",
+      "href": "#"
+    },
+    {
+      "text": "Omitir los comandos de cinta",
+      "href": "javascript:;"
+    },
+    {
+      "text": "Saltar al contenido principal",
+      "href": "javascript:;"
+    },
+    {
+      "text": "Desactivar animaciones",
+      "href": "#"
+    },
+    {
+      "text": "Activar animaciones",
+      "href": "#"
+    },
+    {
+      "text": "Inicio de sesión",
+      "href": "https://www.itson.mx/_layouts/15/Authenticate.aspx?Source=%2FPaginas%2Findex%2Easpx"
+    },
+    {
+      "text": "Ayuda",
+      "href": "https://www.itson.mx/Paginas/ayuda.aspx"
+    },
+    {
+      "text": "Directorio",
+      "href": "https://www.itson.mx/universidad/Paginas/directoriotelefonico.aspx"
+    },
+    {
+      "text": "Mapa del Sitio",
+      "href": "https://www.itson.mx/Paginas/mapadelsitio.aspx"
+    },
+    {
+      "text": "Contacto",
+      "href": "https://www.itson.mx/Paginas/contacto.aspx"
+    },
+    {
+      "text": "Aspirantes",
+      "href": "https://www.itson.mx/aspirantes/paginas/aspirantes.aspx"
+    },
+    {
+      "text": "Alumnos",
+      "href": "https://www.itson.mx/alumnos/paginas/alumnos.aspx"
+    },
+    {
+      "text": "Empleados",
+      "href": "https://www.itson.mx/empleados/paginas/empleados.aspx"
+    },
+    {
+      "text": "Egresados",
+      "href": "https://www.itson.mx/egresados/paginas/egresados.aspx"
+    },
+    {
+      "text": "Comunidad",
+      "href": "https://www.itson.mx/comunidad/paginas/comunidad.aspx"
+    },
+    {
+      "text": "Empresas",
+      "href": "https://www.itson.mx/empresas/paginas/empresas.aspx"
+    },
+    {
+      "text": "Ayuda",
+      "href": "https://www.itson.mx/Paginas/ayuda.aspx"
+    },
+    {
+      "text": "Directorio",
+      "href": "https://www.itson.mx/universidad/Paginas/directoriotelefonico.aspx"
+    },
+    {
+      "text": "Mapa del sitio",
+      "href": "https://www.itson.mx/Paginas/mapadelsitio.aspx"
+    },
+    {
+      "text": "Contacto",
+      "href": "https://www.itson.mx/Paginas/contacto.aspx"
+    },
+    {
+      "text": "Aspirantes",
+      "href": "https://www.itson.mx/aspirantes/paginas/aspirantes.aspx"
+    },
+    {
+      "text": "Alumnos",
+      "href": "https://www.itson.mx/alumnos/paginas/alumnos.aspx"
+    },
+    {
+      "text": "Empleados",
+      "href": "https://www.itson.mx/empleados/paginas/empleados.aspx"
+    },
+    {
+      "text": "Egresados",
+      "href": "https://www.itson.mx/egresados/paginas/egresados.aspx"
+    },
+    {
+      "text": "Comunidad",
+      "href": "https://www.itson.mx/comunidad/paginas/comunidad.aspx"
+    },
+    {
+      "text": "Empresas",
+      "href": "https://www.itson.mx/empresas/paginas/empresas.aspx"
+    },
+    {
+      "text": "Admisiones​​",
+      "href": "https://www.itson.mx/aspirantes/admisiones"
+    },
+    {
+      "text": "Oferta",
+      "href": "https://www.itson.mx/oferta"
+    },
+    {
+      "text": "Universidad",
+      "href": "https://www.itson.mx/universidad"
+    },
+    {
+      "text": "Reporte del Rector",
+      "href": "https://www.itson.mx/rector"
+    },
+    {
+      "text": "Imagen",
+      "href": "javascript: "
+    },
+    {
+      "text": "Título",
+      "href": "javascript: "
+    },
+    {
+      "text": "Reconocen a alumnos y egresados distinguidos del ITSON",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B39F0B667%2DCA55%2D4774%2D8D42%2D0713FCC8FF69%7D&ID=2702&ContentTypeID=0x0104004DA3B718FBF0C6419EA99C9ECEC963DC"
+    },
+    {
+      "text": "Título",
+      "href": "javascript: "
+    },
+    {
+      "text": "Reconocen a alumnos y egresados distinguidos del ITSON",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B39F0B667%2DCA55%2D4774%2D8D42%2D0713FCC8FF69%7D&ID=2702&ContentTypeID=0x0104004DA3B718FBF0C6419EA99C9ECEC963DC"
+    },
+    {
+      "text": "Tiene ITSON nuevo Laboratorio de Mecatrónica",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B39F0B667%2DCA55%2D4774%2D8D42%2D0713FCC8FF69%7D&ID=2701&ContentTypeID=0x0104004DA3B718FBF0C6419EA99C9ECEC963DC"
+    },
+    {
+      "text": "Inaugura ITSON Laboratorio de Matemáticas",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B39F0B667%2DCA55%2D4774%2D8D42%2D0713FCC8FF69%7D&ID=2699&ContentTypeID=0x0104004DA3B718FBF0C6419EA99C9ECEC963DC"
+    },
+    {
+      "text": "Realiza ITSON I Congreso Internacional de Género",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B39F0B667%2DCA55%2D4774%2D8D42%2D0713FCC8FF69%7D&ID=2698&ContentTypeID=0x0104004DA3B718FBF0C6419EA99C9ECEC963DC"
+    },
+    {
+      "text": "Trabaja ITSON por la internacionalización",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B39F0B667%2DCA55%2D4774%2D8D42%2D0713FCC8FF69%7D&ID=2697&ContentTypeID=0x0104004DA3B718FBF0C6419EA99C9ECEC963DC"
+    },
+    {
+      "text": "Celebra ITSON a Personal Secretarial y Administrativo de Apoyo",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B39F0B667%2DCA55%2D4774%2D8D42%2D0713FCC8FF69%7D&ID=2696&ContentTypeID=0x0104004DA3B718FBF0C6419EA99C9ECEC963DC"
+    },
+    {
+      "text": "Inaugura ITSON exposición gráfica Tenku-Ánia",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B39F0B667%2DCA55%2D4774%2D8D42%2D0713FCC8FF69%7D&ID=2695&ContentTypeID=0x0104004DA3B718FBF0C6419EA99C9ECEC963DC"
+    },
+    {
+      "text": "fecha2",
+      "href": "javascript: "
+    },
+    {
+      "text": "Título",
+      "href": "javascript: "
+    },
+    {
+      "text": "Convocatoria \"Rescate Documental\" de la Unidad Guaymas",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B89E334C9%2D5825%2D4AD3%2DA11E%2DDCFC3C61AFAC%7D&ID=5352&ContentTypeID=0x010200900618D6F326714D95E1A04F19EC9BCF"
+    },
+    {
+      "text": "Licenciatura: solicitud de admisión",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B89E334C9%2D5825%2D4AD3%2DA11E%2DDCFC3C61AFAC%7D&ID=4923&ContentTypeID=0x010200900618D6F326714D95E1A04F19EC9BCF"
+    },
+    {
+      "text": "Licenciatura: solicitud de cambio de programa",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B89E334C9%2D5825%2D4AD3%2DA11E%2DDCFC3C61AFAC%7D&ID=4924&ContentTypeID=0x010200900618D6F326714D95E1A04F19EC9BCF"
+    },
+    {
+      "text": "Licenciatura: solicitud de baja parcial",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B89E334C9%2D5825%2D4AD3%2DA11E%2DDCFC3C61AFAC%7D&ID=4925&ContentTypeID=0x010200900618D6F326714D95E1A04F19EC9BCF"
+    },
+    {
+      "text": "Semana de Contaduría y Administración",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B89E334C9%2D5825%2D4AD3%2DA11E%2DDCFC3C61AFAC%7D&ID=5392&ContentTypeID=0x010200900618D6F326714D95E1A04F19EC9BCF"
+    },
+    {
+      "text": "Plática Informativa del Programa Campus Seguro",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B89E334C9%2D5825%2D4AD3%2DA11E%2DDCFC3C61AFAC%7D&ID=5396&ContentTypeID=0x010200900618D6F326714D95E1A04F19EC9BCF"
+    },
+    {
+      "text": "Futbol americano: Potros ITSON vs. Cimarrones UABC Tijuana",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B89E334C9%2D5825%2D4AD3%2DA11E%2DDCFC3C61AFAC%7D&ID=5399&ContentTypeID=0x010200900618D6F326714D95E1A04F19EC9BCF"
+    },
+    {
+      "text": "Licenciatura: semana de cédula profesional",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B89E334C9%2D5825%2D4AD3%2DA11E%2DDCFC3C61AFAC%7D&ID=4926&ContentTypeID=0x010200900618D6F326714D95E1A04F19EC9BCF"
+    },
+    {
+      "text": "Virtual: solicitud de baja parcial",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B89E334C9%2D5825%2D4AD3%2DA11E%2DDCFC3C61AFAC%7D&ID=4967&ContentTypeID=0x010200900618D6F326714D95E1A04F19EC9BCF"
+    },
+    {
+      "text": "Semana de Ingeniería en Software",
+      "href": "https://www.itson.mx/_layouts/15/listform.aspx?PageType=4&ListId=%7B89E334C9%2D5825%2D4AD3%2DA11E%2DDCFC3C61AFAC%7D&ID=5356&ContentTypeID=0x010200900618D6F326714D95E1A04F19EC9BCF"
+    },
+    {
+      "text": "Facebook",
+      "href": "http://go.itson.mx/itsonfacebook"
+    },
+    {
+      "text": "Twitter",
+      "href": "http://go.itson.mx/itsontwitter"
+    },
+    {
+      "text": "YouTube",
+      "href": "http://www.youtube.com/ITSONOFICIAL"
+    },
+    {
+      "text": "Aviso Legal",
+      "href": "#"
+    },
+    {
+      "text": "Aviso de Privacidad",
+      "href": "https://www.itson.mx/micrositios/transparencia/Paginas/avisos-de-privacidad.aspx"
+    },
+    {
+      "text": "Admin",
+      "href": "https://www.itson.mx/paginas/admin.aspx"
+    }
+  ],
+  "task_id": "instituto-tecnologico-de-sonora-unidad-navojoa__main__2018",
+  "university": "INSTITUTO TECNOLÓGICO DE SONORA UNIDAD NAVOJOA",
+  "site_type": "main",
+  "year": 2018,
+  "source_url": "https://web.archive.org/web/20181107075126/http://www.itson.mx/"
+}

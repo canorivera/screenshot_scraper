@@ -1,0 +1,63 @@
+{
+  "page_title": "pagcentral",
+  "meta_description": "",
+  "full_text": "Optimizada\n            para Internet Explorer Versión 5.0 o Superior, Resolución de Pantalla\n            1024 x 768 Saltar\n      la Presentación",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "ImageReady Slices (pagcentral.psd)"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "table",
+          "children": [
+            {
+              "tag": "tbody",
+              "children": [
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "Optimizada\n            para Internet Explorer Versión 5.0 o Superior, Resolución de Pantalla\n            1024 x 768"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "Saltar\n      la Presentación"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Saltar\n      la Presentación",
+      "href": "homeui.php"
+    }
+  ],
+  "task_id": "universidad-insurgentes-plantel-leon__main__2004",
+  "university": "UNIVERSIDAD INSURGENTES PLANTEL LEON",
+  "site_type": "main",
+  "year": 2004,
+  "source_url": "https://web.archive.org/web/20041026013956/http://www.universidadinsurgentes.edu.mx:80/"
+}

@@ -1,0 +1,1097 @@
+{
+  "page_title": "Universidad Autónoma de Campeche | Facultad de Ingeniería",
+  "meta_description": "",
+  "full_text": "UAC Principal UNIVERSIDAD AUTÓNOMA DE CAMPECHE Iniciar sesión Facultad de Ingeniería Inicio Oferta Educativa Licenciaturas Ingeniería Civil y Administración Plan 2009 Horarios Ingeniería en Energía Plan 2009 Horarios Ingeniería en Sistemas Computacionales Plan 2009 Horarios Ingeniería en Mecatrónica Plan 2009 Horarios Manual del estudiante Vídeos IM VÍDEO LAB. DE AUTOMATIZACIÓN VÍDEO ING MECATRÓNICA Posgrado Maestría en Ingeniería Convocatoria Perfil de Egreso Objetivos Plan de estudios NÚMERO DE ALUMNOS MATRICULADOS MAPA CURRICULAR NÚCLEO ACADÉMICO LINEAS DE GENERACIÓN Y/O APLICACIÓN DE CONOCIMIENTOS DEL PROGRAMA TUTORÍA VINCULACIÓN PROCESOS ADMINISTRATIVOS MAESTRÍA EN CIENCIAS DE LA PRESERVACIÓN DE MATERIA Programas de las Unidades de Aprendizaje ::INGLES:: ::BÁSICAS:: ::ING EN SISTEMAS COMPUTACIONALES:: ::ING EN ENERGÍA:: ::ING CIVIL Y ADMON:: ::ING EN MECATRÓNICA:: Laboratorios Centro de Cómputo Lab. electrónica Lab. de máquinas y herramientas Lab. de Control de Calidad de Suelos, Pavimentos y Concretos Departamento de fotogrametría Lab. de Mecatrónica caadetra Aplicación  FILab´s Laboratorios Lab. de Redes de Datos Lab. de Diseño de Aplicaciones Lab. de Ciencias Básicas y Electricidad Industrial Docencia Academias Básicas Ing. C y A Ing. Energía Ing. ISC Ing. Mecatrónica Profesores Servicios Formatos Plataforma Moodle Biblioteca Tutorías Tutorías Fac Ing. Formatos Tutores FI Lista de Tutorados PAEI Programa Ambiental Institucional YUM KAAX Alumnado Aneic ieee safiuac Capítulo ACM Bolsa de trabajo FI Reglamentos Eventos No hay eventos disponibles Menú Antecedentes MISIÓN Y VISIÓN Directorio Educacion continua ALUMNOS DESTACADOS Calendario Escolar BOLSA DE TRABAJO Convocatorias Semana de Ing. 2016 Portadas de Revistas Facultad de  Ing. Noticias Semana de ingeniería 2016 ::Informativa:: CONVOCATORIA POSGRADO :: Bienvenidos :: La Facultad de Ingeniería de la Universidad Autónoma de Campeche, les da la mas cordial bienvenida a su sitio web, en donde encontraran información relevante y actual de los servicios,  eventos, noticias, programas educativos, y proyectos relacionados con al ámbito profesional que desempeña. Sean Bienvenidos!! Tweets por @fdi_uac Videos Vida Universitaria Vida Universitaria Posada de los alumnos en la Facultad de Ingenieria INSTAGRAM ::Contacto:: FACEBOOK Universidad Autónoma de Campeche © 2012 Todos los derechos reservados | Políticas de Privacidad Desarrollado por Grupo Icarus® S.A. de C.V.",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "[if LT IE 9]>\n  <script src=\"http://html5shim.googlecode.com/svn/trunk/html5.js\"></script>\n  <![endif]"
+    },
+    {
+      "tag": "#text",
+      "text": "[if lte IE 8]>\n <style type=\"text/css\">\n     .poll .bar, .poll .bar .foreground, ul.sf-menu li a, #edit-cancel,\n  .node .field-name-author a, .node .field-name-post-date\n   { behavior:url(css/render/PIE.php); position:relative;}\n </style>\n  <![endif]"
+    },
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "ul",
+          "children": [
+            {
+              "tag": "li",
+              "text": "UAC Principal"
+            },
+            {
+              "tag": "li",
+              "text": "UNIVERSIDAD AUTÓNOMA DE CAMPECHE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "header",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "div",
+                                                      "children": [
+                                                        {
+                                                          "tag": "ul",
+                                                          "children": [
+                                                            {
+                                                              "tag": "li",
+                                                              "text": "Iniciar sesión"
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "tag": "#text",
+                                                      "text": "/.content"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "tag": "#text",
+                                                  "text": "/.block"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "table",
+                                                      "children": [
+                                                        {
+                                                          "tag": "tbody",
+                                                          "children": [
+                                                            {
+                                                              "tag": "tr",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "td",
+                                                                  "text": "Facultad de Ingeniería"
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "div",
+                                                      "children": [
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "ul",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "li",
+                                                                  "text": "Inicio"
+                                                                },
+                                                                {
+                                                                  "tag": "li",
+                                                                  "text": "Oferta Educativa Licenciaturas Ingeniería Civil y Administración Plan 2009 Horarios Ingeniería en Energía Plan 2009 Horarios Ingeniería en Sistemas Computacionales Plan 2009 Horarios Ingeniería en Mecatrónica Plan 2009 Horarios Manual del estudiante Vídeos IM VÍDEO LAB. DE AUTOMATIZACIÓN VÍDEO ING MECATRÓNICA Posgrado Maestría en Ingeniería Convocatoria Perfil de Egreso Objetivos Plan de estudios NÚMERO DE ALUMNOS MATRICULADOS MAPA CURRICULAR NÚCLEO ACADÉMICO LINEAS DE GENERACIÓN Y/O APLICACIÓN DE CONOCIMIENTOS DEL PROGRAMA TUTORÍA VINCULACIÓN PROCESOS ADMINISTRATIVOS MAESTRÍA EN CIENCIAS DE LA PRESERVACIÓN DE MATERIA Programas de las Unidades de Aprendizaje ::INGLES:: ::BÁSICAS:: ::ING EN SISTEMAS COMPUTACIONALES:: ::ING EN ENERGÍA:: ::ING CIVIL Y ADMON:: ::ING EN MECATRÓNICA::"
+                                                                },
+                                                                {
+                                                                  "tag": "li",
+                                                                  "text": "Laboratorios Centro de Cómputo Lab. electrónica Lab. de máquinas y herramientas Lab. de Control de Calidad de Suelos, Pavimentos y Concretos Departamento de fotogrametría Lab. de Mecatrónica caadetra Aplicación  FILab´s Laboratorios Lab. de Redes de Datos Lab. de Diseño de Aplicaciones Lab. de Ciencias Básicas y Electricidad Industrial"
+                                                                },
+                                                                {
+                                                                  "tag": "li",
+                                                                  "text": "Docencia Academias Básicas Ing. C y A Ing. Energía Ing. ISC Ing. Mecatrónica Profesores"
+                                                                },
+                                                                {
+                                                                  "tag": "li",
+                                                                  "text": "Servicios Formatos Plataforma Moodle Biblioteca Tutorías Tutorías Fac Ing. Formatos Tutores FI Lista de Tutorados PAEI Programa Ambiental Institucional YUM KAAX"
+                                                                },
+                                                                {
+                                                                  "tag": "li",
+                                                                  "text": "Alumnado Aneic ieee safiuac Capítulo ACM Bolsa de trabajo FI Reglamentos"
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "tag": "#text",
+                                                          "text": "/.content"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "tag": "#text",
+                                                      "text": "/.block"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "#text",
+                                          "text": "/section-2 clearfix"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "#text",
+                                      "text": "/#header"
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "aside",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "section",
+                                                      "children": [
+                                                        {
+                                                          "tag": "h2",
+                                                          "text": "Eventos"
+                                                        },
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "div",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "div",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "span",
+                                                                              "text": "No hay eventos disponibles"
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "tag": "#text",
+                                                          "text": "/.content"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "tag": "#text",
+                                                      "text": "/.block"
+                                                    },
+                                                    {
+                                                      "tag": "#text",
+                                                      "text": "/.block"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "#text",
+                                              "text": "/.section"
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "h2",
+                                                  "text": "Menú"
+                                                },
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "ul",
+                                                      "children": [
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Antecedentes"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "MISIÓN Y VISIÓN"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Directorio"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Educacion continua"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "ALUMNOS DESTACADOS"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Calendario Escolar"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "BOLSA DE TRABAJO"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Convocatorias Semana de Ing. 2016"
+                                                        },
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Portadas de Revistas Facultad de  Ing."
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "#text",
+                                          "text": "/#sidebar-second"
+                                        },
+                                        {
+                                          "tag": "aside",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "section",
+                                                      "children": [
+                                                        {
+                                                          "tag": "h2",
+                                                          "text": "Noticias"
+                                                        },
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "div",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "ul",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "li",
+                                                                          "text": "Semana de ingeniería 2016"
+                                                                        },
+                                                                        {
+                                                                          "tag": "li",
+                                                                          "text": "::Informativa::"
+                                                                        },
+                                                                        {
+                                                                          "tag": "li",
+                                                                          "text": "CONVOCATORIA POSGRADO"
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "tag": "#text",
+                                                          "text": "/.content"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "tag": "#text",
+                                                      "text": "/.block"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "#text",
+                                              "text": "/.section"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "#text",
+                                          "text": "/#sidebar-first"
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "#text",
+                                                      "text": "/.block"
+                                                    },
+                                                    {
+                                                      "tag": "section",
+                                                      "children": [
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "div",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "div",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "div",
+                                                                          "children": [
+                                                                            {
+                                                                              "tag": "h3",
+                                                                              "text": ":: Bienvenidos ::"
+                                                                            },
+                                                                            {
+                                                                              "tag": "p",
+                                                                              "text": "La Facultad de Ingeniería de la Universidad Autónoma de Campeche, les da la mas cordial bienvenida a su sitio web, en donde encontraran información relevante y actual de los servicios,  eventos, noticias, programas educativos, y proyectos relacionados con al ámbito profesional que desempeña. Sean Bienvenidos!!"
+                                                                            },
+                                                                            {
+                                                                              "tag": "a",
+                                                                              "text": "Tweets por @fdi_uac",
+                                                                              "href": "https://twitter.com/fdi_uac"
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "tag": "#text",
+                                                          "text": "/.content"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "tag": "#text",
+                                                      "text": "/.block"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "#text",
+                                              "text": "/.section"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "#text",
+                                          "text": "/#content"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "#text",
+                                      "text": "/#main"
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "div",
+                                                      "children": [
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "span",
+                                                                  "text": "Videos"
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "span",
+                                                                  "text": "Vida Universitaria"
+                                                                }
+                                                              ]
+                                                            },
+                                                            {
+                                                              "tag": "div",
+                                                              "children": [
+                                                                {
+                                                                  "tag": "div",
+                                                                  "children": [
+                                                                    {
+                                                                      "tag": "h1",
+                                                                      "text": "Vida Universitaria"
+                                                                    },
+                                                                    {
+                                                                      "tag": "div",
+                                                                      "children": [
+                                                                        {
+                                                                          "tag": "a",
+                                                                          "text": "Posada de los alumnos en la Facultad de Ingenieria",
+                                                                          "href": "?modulo_micrositio=vida_universitaria"
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "#text",
+                                              "text": "/.content"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "#text",
+                                          "text": "/.block"
+                                        },
+                                        {
+                                          "tag": "#text",
+                                          "text": "/.block"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "footer",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "div",
+                                                      "children": [
+                                                        {
+                                                          "tag": "ul",
+                                                          "children": [
+                                                            {
+                                                              "tag": "li",
+                                                              "text": "INSTAGRAM"
+                                                            },
+                                                            {
+                                                              "tag": "li",
+                                                              "text": "::Contacto::"
+                                                            },
+                                                            {
+                                                              "tag": "li",
+                                                              "text": "FACEBOOK"
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "div",
+                                                      "children": [
+                                                        {
+                                                          "tag": "#text",
+                                                          "text": "Universidad Autónoma de Campeche © 2012 Todos los derechos reservados"
+                                                        },
+                                                        {
+                                                          "tag": "span",
+                                                          "text": "|"
+                                                        },
+                                                        {
+                                                          "tag": "a",
+                                                          "text": "Políticas de Privacidad",
+                                                          "href": "#"
+                                                        },
+                                                        {
+                                                          "tag": "#text",
+                                                          "text": "Desarrollado por"
+                                                        },
+                                                        {
+                                                          "tag": "a",
+                                                          "text": "Grupo Icarus® S.A. de C.V.",
+                                                          "href": "http://grupoicarus.com.mx/"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "tag": "#text",
+                                                      "text": "/.content"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "tag": "#text",
+                                                  "text": "/.block"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "#text",
+                                          "text": "/#footer-wrapper"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "#text",
+                                      "text": "/#footer"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "#text",
+                          "text": "/#page"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "UAC Principal",
+      "href": "http://www.uacam.mx/"
+    },
+    {
+      "text": "Iniciar sesión",
+      "href": "?modulo_micrositio=admin"
+    },
+    {
+      "text": "Inicio",
+      "href": "http://fi.uacam.mx/index.php"
+    },
+    {
+      "text": "Oferta Educativa",
+      "href": "#"
+    },
+    {
+      "text": "Licenciaturas",
+      "href": "#"
+    },
+    {
+      "text": "Ingeniería Civil y Administración",
+      "href": "#"
+    },
+    {
+      "text": "Plan 2009",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fg=="
+    },
+    {
+      "text": "Horarios",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fUY="
+    },
+    {
+      "text": "Ingeniería en Energía",
+      "href": "#"
+    },
+    {
+      "text": "Plan 2009",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fA=="
+    },
+    {
+      "text": "Horarios",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fUQ="
+    },
+    {
+      "text": "Ingeniería en Sistemas Computacionales",
+      "href": "#"
+    },
+    {
+      "text": "Plan 2009",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=cg=="
+    },
+    {
+      "text": "Horarios",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fUU="
+    },
+    {
+      "text": "Ingeniería en Mecatrónica",
+      "href": "#"
+    },
+    {
+      "text": "Plan 2009",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=cw=="
+    },
+    {
+      "text": "Horarios",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fUs="
+    },
+    {
+      "text": "Manual del estudiante",
+      "href": "https://drive.google.com/file/d/0B4Ep1-e-newlRUswUUhWaEhyN2c/view?usp=sharing"
+    },
+    {
+      "text": "Vídeos IM",
+      "href": "#"
+    },
+    {
+      "text": "VÍDEO LAB. DE AUTOMATIZACIÓN",
+      "href": "https://www.youtube.com/watch?v=QAiQcravgpw"
+    },
+    {
+      "text": "VÍDEO ING MECATRÓNICA",
+      "href": "https://www.youtube.com/watch?v=E3TrMxh8w60"
+    },
+    {
+      "text": "Posgrado",
+      "href": "#"
+    },
+    {
+      "text": "Maestría en Ingeniería",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=ekE="
+    },
+    {
+      "text": "Convocatoria",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fkE="
+    },
+    {
+      "text": "Perfil de Egreso",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=f0M="
+    },
+    {
+      "text": "Objetivos",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=f0I="
+    },
+    {
+      "text": "Plan de estudios",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=f0E="
+    },
+    {
+      "text": "NÚMERO DE ALUMNOS MATRICULADOS",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=f0A="
+    },
+    {
+      "text": "MAPA CURRICULAR",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=f0c="
+    },
+    {
+      "text": "NÚCLEO ACADÉMICO",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=f0Y="
+    },
+    {
+      "text": "LINEAS DE GENERACIÓN Y/O APLICACIÓN DE CONOCIMIENTOS DEL PROGRAMA",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=f0U="
+    },
+    {
+      "text": "TUTORÍA",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=f0Q="
+    },
+    {
+      "text": "VINCULACIÓN",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=f0s="
+    },
+    {
+      "text": "PROCESOS ADMINISTRATIVOS",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=f0o="
+    },
+    {
+      "text": "MAESTRÍA EN CIENCIAS DE LA PRESERVACIÓN DE MATERIA",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fkA="
+    },
+    {
+      "text": "Programas de las Unidades de Aprendizaje",
+      "href": "#"
+    },
+    {
+      "text": "::INGLES::",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fEo="
+    },
+    {
+      "text": "::BÁSICAS::",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=c0I="
+    },
+    {
+      "text": "::ING EN SISTEMAS COMPUTACIONALES::",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=c0E="
+    },
+    {
+      "text": "::ING EN ENERGÍA::",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=c0A="
+    },
+    {
+      "text": "::ING CIVIL Y ADMON::",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=c0Y="
+    },
+    {
+      "text": "::ING EN MECATRÓNICA::",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=c0c="
+    },
+    {
+      "text": "Laboratorios",
+      "href": "#"
+    },
+    {
+      "text": "Centro de Cómputo",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eUU="
+    },
+    {
+      "text": "Lab. electrónica",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eUo="
+    },
+    {
+      "text": "Lab. de máquinas y herramientas",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eEM="
+    },
+    {
+      "text": "Lab. de Control de Calidad de Suelos, Pavimentos y Concretos",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eEI="
+    },
+    {
+      "text": "Departamento de fotogrametría",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eEE="
+    },
+    {
+      "text": "Lab. de Mecatrónica",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eEA="
+    },
+    {
+      "text": "caadetra",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eEc="
+    },
+    {
+      "text": "Aplicación  FILab´s Laboratorios",
+      "href": "http://balam.uacam.mx/filabs/index.jsp"
+    },
+    {
+      "text": "Lab. de Redes de Datos",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=ckc="
+    },
+    {
+      "text": "Lab. de Diseño de Aplicaciones",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=ckY="
+    },
+    {
+      "text": "Lab. de Ciencias Básicas y Electricidad Industrial",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=ckU="
+    },
+    {
+      "text": "Docencia",
+      "href": "#"
+    },
+    {
+      "text": "Academias",
+      "href": "#"
+    },
+    {
+      "text": "Básicas",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eUA="
+    },
+    {
+      "text": "Ing. C y A",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eUI="
+    },
+    {
+      "text": "Ing. Energía",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eUE="
+    },
+    {
+      "text": "Ing. ISC",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eUc="
+    },
+    {
+      "text": "Ing. Mecatrónica",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eUY="
+    },
+    {
+      "text": "Profesores",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eUM="
+    },
+    {
+      "text": "Servicios",
+      "href": "#"
+    },
+    {
+      "text": "Formatos",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fEI="
+    },
+    {
+      "text": "Plataforma Moodle",
+      "href": "http://sacbe.uacam.mx/moodle/"
+    },
+    {
+      "text": "Biblioteca",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eUQ="
+    },
+    {
+      "text": "Tutorías",
+      "href": "#"
+    },
+    {
+      "text": "Tutorías Fac Ing.",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fEY="
+    },
+    {
+      "text": "Formatos",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=ckQ="
+    },
+    {
+      "text": "Tutores FI",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fEQ="
+    },
+    {
+      "text": "Lista de Tutorados",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=c0Q="
+    },
+    {
+      "text": "PAEI",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eEs="
+    },
+    {
+      "text": "Programa Ambiental Institucional YUM KAAX",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=cko="
+    },
+    {
+      "text": "Alumnado",
+      "href": "#"
+    },
+    {
+      "text": "Aneic",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eEU="
+    },
+    {
+      "text": "ieee",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eEQ="
+    },
+    {
+      "text": "safiuac",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eEY="
+    },
+    {
+      "text": "Capítulo ACM",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fUo="
+    },
+    {
+      "text": "Bolsa de trabajo FI",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fEM="
+    },
+    {
+      "text": "Reglamentos",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=ckI="
+    },
+    {
+      "text": "No hay eventos disponibles",
+      "href": "#"
+    },
+    {
+      "text": "Antecedentes",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=eg=="
+    },
+    {
+      "text": "MISIÓN Y VISIÓN",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fkM="
+    },
+    {
+      "text": "Directorio",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=c0s="
+    },
+    {
+      "text": "Educacion continua",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fko="
+    },
+    {
+      "text": "ALUMNOS DESTACADOS",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fkI="
+    },
+    {
+      "text": "Calendario Escolar",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fUE="
+    },
+    {
+      "text": "BOLSA DE TRABAJO",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=fEM="
+    },
+    {
+      "text": "Convocatorias Semana de Ing. 2016",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=cks="
+    },
+    {
+      "text": "Portadas de Revistas Facultad de  Ing.",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=paginas&acciones_micrositio=ver&id_pagina=ekNe"
+    },
+    {
+      "text": "Tweets por @fdi_uac",
+      "href": "https://twitter.com/fdi_uac"
+    },
+    {
+      "text": "Posada de los alumnos en la Facultad de Ingenieria",
+      "href": "?modulo_micrositio=vida_universitaria"
+    },
+    {
+      "text": "INSTAGRAM",
+      "href": "https://www.instagram.com/fdi_uac/"
+    },
+    {
+      "text": "::Contacto::",
+      "href": "http://fi.uacam.mx/?modulo_micrositio=contacto"
+    },
+    {
+      "text": "FACEBOOK",
+      "href": "https://www.facebook.com/Facultad-de-Ingenier%C3%ADa-Universidad-Aut%C3%B3noma-de-Campeche-164967613675439/?ref=hl"
+    },
+    {
+      "text": "Políticas de Privacidad",
+      "href": "#"
+    },
+    {
+      "text": "Grupo Icarus® S.A. de C.V.",
+      "href": "http://grupoicarus.com.mx/"
+    }
+  ],
+  "task_id": "facultad-de-ingenieria__main__2016",
+  "university": "FACULTAD DE INGENIERÍA",
+  "site_type": "main",
+  "year": 2016,
+  "source_url": "https://web.archive.org/web/20161016233707/http://fi.uacam.mx/"
+}

@@ -1,0 +1,91 @@
+{
+  "page_title": "ITSON - Instituto Tecnológico de Sonora",
+  "meta_description": "",
+  "full_text": "Ayuda / Directorio / Mapa del Sitio / Contacto Información para: Alumnos | Aspirantes | Comunidad | Egresados | Empresas | Empleados",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "form",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "table",
+              "children": [
+                {
+                  "tag": "tbody",
+                  "children": [
+                    {
+                      "tag": "tr",
+                      "children": [
+                        {
+                          "tag": "td",
+                          "text": "Ayuda / Directorio / Mapa del Sitio / Contacto Información para: Alumnos | Aspirantes | Comunidad | Egresados | Empresas | Empleados"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Ayuda",
+      "href": "http://www.itson.mx/Paginas/ayuda.aspx"
+    },
+    {
+      "text": "Directorio",
+      "href": "http://www.itson.mx/paginas/directoriotelefonico.aspx"
+    },
+    {
+      "text": "Mapa del Sitio",
+      "href": "http://www.itson.mx/paginas/mapadelsitio.aspx"
+    },
+    {
+      "text": "Contacto",
+      "href": "http://www.itson.mx/Paginas/contacto.aspx"
+    },
+    {
+      "text": "Alumnos",
+      "href": "http://www.itson.mx/Alumnos"
+    },
+    {
+      "text": "Aspirantes",
+      "href": "http://www.itson.mx/aspirantes"
+    },
+    {
+      "text": "Comunidad",
+      "href": "http://www.itson.mx/Comunidad"
+    },
+    {
+      "text": "Egresados",
+      "href": "http://www.itson.mx/Egresados"
+    },
+    {
+      "text": "Empresas",
+      "href": "http://www.itson.mx/Empresas"
+    },
+    {
+      "text": "Empleados",
+      "href": "http://www.itson.mx/empleados"
+    }
+  ],
+  "task_id": "instituto-tecnologico-de-sonora-unidad-navojoa__main__2012",
+  "university": "INSTITUTO TECNOLÓGICO DE SONORA UNIDAD NAVOJOA",
+  "site_type": "main",
+  "year": 2012,
+  "source_url": "https://web.archive.org/web/20121016015309/http://itson.mx/"
+}

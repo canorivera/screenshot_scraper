@@ -1,0 +1,14 @@
+﻿attrs==26.1.0
+beautifulsoup4==4.14.3
+certifi==2026.2.25
+cffi==2.0.0
+charset-normalizer==3.4.7
+greenlet==3.5.0
+idna==3.11
+playwright==1.58.0
+pycparser==3.0
+pyee==13.0.1
+requests==2.33.1
+soupsieve==2.8.3
+typing_extensions==4.15.0
+urllib3==2.6.3

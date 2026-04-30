@@ -1,0 +1,839 @@
+{
+  "page_title": "Universidad Vizcaya de las Américas",
+  "meta_description": "",
+  "full_text": ". Sistema UVA Encuesta Alumnos 2014 Cd. Delicias, Chih. Cd. Obregón, Son. Cd. Victoria, Tamps. Chetumal, Q.Roo. Colima, Col. Ensenada, B.C. Guaymas, Son. Lázaro Cárdenas, Mich. Manzanillo, Col. Mexicali, B.C. Monclova, Coah. Piedras Negras, Coah. Puerto Vallarta, Jal. Tepic, Nay. Uruapan, Mich. Elige un Campus Cd. Delicias, Chih. Cd. Obregón, Son. Cd. Victoria, Tamps. Chetumal, Q.Roo. Colima, Col. Ensenada, B.C. Guaymas, Son. Lázaro Cárdenas, Mich. Manzanillo, Col. Mexicali, B.C. Monclova, Coah. Piedras Negras, Coah. Puerto Vallarta, Jal. Saltillo, Coah. Tepic, Nay. Uruapan, Mich. Licenciaturas Cd. Delicias, Chih. Admón. de empresas Arquitectura Ciencias de la educación Comercio Internacional y aduanas Contaduría Criminología Derecho Diseño gráfico publicitario Gastronomía Nutrición Psicología Cd. Obregón, Son. Ciencias de la comunicación Ciencias de la educación Contaduría Criminología Derecho Gastronomía Nutrición Psicología Cd. Victoria, Tamps. Admón. de empresas Arquitectura Ciencias de la educación Contaduría Criminología Derecho Gastronomía Psicología Chetumal, Q. Roo. Arquitectura Ciencias de la educación Contaduría Criminología Derecho Gastronomía Nutrición Psicología Colima, Col. Admón. de empresas Arquitectura Ciencias de la comunicación Ciencias de la educación Contaduría pública Criminología Derecho Diseño gráfico publicitario Psicología Ensenada, B. C. Ciencias de la educación Contaduría Criminología Derecho Gastronomía Nutrición Psicología Guaymas, Son. Arquitectura Contaduría Criminología Derecho Educación Gastronomía Psicología Lázaro Cárdenas, Mich. Arquitectura Ciencias de la educación Contaduría Criminología Derecho Psicología Manzanillo, Col. Admón. de empresas Arquitectura Comercio internacional y aduanas Contador público CriminologÍa Derecho Educación Psicología Mexicali, B.C. Administración de empresas Arquitectura Contaduría pública Criminología Derecho Diseño de modas Educación Gastronomía Nutrición Psicología Monclova, Coah. Admón. de empresas Arquitectura Comercio internacional y aduanas Contaduría pública Criminología Derecho Educación Psicología Piedras Negras, Coah. Admón. de empresas Arquitectura Comercio internacional y aduanas Contador público Criminología Derecho Diseño gráfico Educación Gastronomía Nutrición Psicología Puerto Vallarta, Jal. Administración de empresas Arquitectura Ciencias de la Educación Contaduría Criminología Derecho Gastronomía Psicología Saltillo, Coah. Admón. de empresas Arquitectura Comercio internacional y aduanas Contador público Criminología Derecho Diseño gráfico Educación Gastronomía Nutrición Psicología Tepic, Nay. Admón. de empresas Admón. de empresas turísticas Arquitectura C. y T. de la comunicación Comercio internacional Contador público Criminología Derecho Diseño gráfico Diseño de modas Educación Fisioterapia Gastronomía Nutrición Psicología Uruapan, Mich. Arquitectura Contaduría Criminología Derecho Educación Psicología Nutrición Posgrados Maestrías Administración portuaria Alta dirección Comercio internacional Criminología Derecho constitucional y amparo Derecho fiscal y corporativo Desarrollo Urbano Educación Psicología clínica Especialidades Ciencias criminológicas Negocios Doctorados Derecho Links Contextos Transeunte Inegi RICIT Informes Ir al Colegio Vizcaya D.R. ©  Universidad Vizcaya de las Américas, México. 2011",
+  "structure": [
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "span",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "STEPCAROUSEL"
+    },
+    {
+      "tag": "#text",
+      "text": "STEPCAROUSEL"
+    },
+    {
+      "tag": "#text",
+      "text": "onLoad=\"$.prettyPhoto.open(api_images,api_titles,api_descriptions);\""
+    },
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "<script type=\"text/javascript\">\n\nvar agreewin=dhtmlmodal.open(\"agreebox\", \"iframe\", \"popupfiles/popup5.html\", \"Congreso Intervizcaya 2013\", \"width=500px,height=550px,center=1,resize=0,scrolling=0\", \"recal\")\n\nagreewin.onclose=function(){ //Define custom code to run when window is closed\n\tvar theform=this.contentDoc.getElementById(\"eula\") //Access form with id=\"eula\" inside iframe\n\tvar yesbox=theform.eulabox[0] //Access the first radio button within form\n\tvar nobox=theform.eulabox[1] //Access the second radio button within form\n\tif (yesbox.checked==true)\n\t\talert(\"You agreed to the terms\")\n\telse if (nobox.checked==true)\n\t\talert(\"You didn't agree to the terms\")\n\treturn true //Allow closing of window in both cases\n}\n\n</script>"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "table",
+          "children": [
+            {
+              "tag": "tbody",
+              "children": [
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "Sistema UVA Encuesta Alumnos 2014 Cd. Delicias, Chih. Cd. Obregón, Son. Cd. Victoria, Tamps. Chetumal, Q.Roo. Colima, Col. Ensenada, B.C. Guaymas, Son. Lázaro Cárdenas, Mich. Manzanillo, Col. Mexicali, B.C. Monclova, Coah. Piedras Negras, Coah. Puerto Vallarta, Jal. Tepic, Nay. Uruapan, Mich. Elige un Campus Cd. Delicias, Chih. Cd. Obregón, Son. Cd. Victoria, Tamps. Chetumal, Q.Roo. Colima, Col. Ensenada, B.C. Guaymas, Son. Lázaro Cárdenas, Mich. Manzanillo, Col. Mexicali, B.C. Monclova, Coah. Piedras Negras, Coah. Puerto Vallarta, Jal. Saltillo, Coah. Tepic, Nay. Uruapan, Mich. Licenciaturas Cd. Delicias, Chih. Admón. de empresas Arquitectura Ciencias de la educación Comercio Internacional y aduanas Contaduría Criminología Derecho Diseño gráfico publicitario Gastronomía Nutrición Psicología Cd. Obregón, Son. Ciencias de la comunicación Ciencias de la educación Contaduría Criminología Derecho Gastronomía Nutrición Psicología Cd. Victoria, Tamps. Admón. de empresas Arquitectura Ciencias de la educación Contaduría Criminología Derecho Gastronomía Psicología Chetumal, Q. Roo. Arquitectura Ciencias de la educación Contaduría Criminología Derecho Gastronomía Nutrición Psicología Colima, Col. Admón. de empresas Arquitectura Ciencias de la comunicación Ciencias de la educación Contaduría pública Criminología Derecho Diseño gráfico publicitario Psicología Ensenada, B. C. Ciencias de la educación Contaduría Criminología Derecho Gastronomía Nutrición Psicología Guaymas, Son. Arquitectura Contaduría Criminología Derecho Educación Gastronomía Psicología Lázaro Cárdenas, Mich. Arquitectura Ciencias de la educación Contaduría Criminología Derecho Psicología Manzanillo, Col. Admón. de empresas Arquitectura Comercio internacional y aduanas Contador público CriminologÍa Derecho Educación Psicología Mexicali, B.C. Administración de empresas Arquitectura Contaduría pública Criminología Derecho Diseño de modas Educación Gastronomía Nutrición Psicología Monclova, Coah. Admón. de empresas Arquitectura Comercio internacional y aduanas Contaduría pública Criminología Derecho Educación Psicología Piedras Negras, Coah. Admón. de empresas Arquitectura Comercio internacional y aduanas Contador público Criminología Derecho Diseño gráfico Educación Gastronomía Nutrición Psicología Puerto Vallarta, Jal. Administración de empresas Arquitectura Ciencias de la Educación Contaduría Criminología Derecho Gastronomía Psicología Saltillo, Coah. Admón. de empresas Arquitectura Comercio internacional y aduanas Contador público Criminología Derecho Diseño gráfico Educación Gastronomía Nutrición Psicología Tepic, Nay. Admón. de empresas Admón. de empresas turísticas Arquitectura C. y T. de la comunicación Comercio internacional Contador público Criminología Derecho Diseño gráfico Diseño de modas Educación Fisioterapia Gastronomía Nutrición Psicología Uruapan, Mich. Arquitectura Contaduría Criminología Derecho Educación Psicología Nutrición Posgrados Maestrías Administración portuaria Alta dirección Comercio internacional Criminología Derecho constitucional y amparo Derecho fiscal y corporativo Desarrollo Urbano Educación Psicología clínica Especialidades Ciencias criminológicas Negocios Doctorados Derecho Links Contextos Transeunte Inegi RICIT Informes Ir al Colegio Vizcaya D.R. ©  Universidad Vizcaya de las Américas, México. 2011"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Sistema UVA",
+      "href": "uva/"
+    },
+    {
+      "text": "Cd. Delicias, Chih.",
+      "href": "https://docs.google.com/forms/d/1RLZmoD9WrdR-vT2zTbPO5oFVFRdFhEqAw-MVthVDa4Y/viewform"
+    },
+    {
+      "text": "Cd. Obregón, Son.",
+      "href": "https://docs.google.com/forms/d/18Mfc6oaFAaNKDyyxnXRvD5BwmRloCRzWjNo2FILPIc4/viewform"
+    },
+    {
+      "text": "Cd. Victoria, Tamps.",
+      "href": "https://docs.google.com/forms/d/1zoLFezxTHWOBquWTcunqb5lU_Qbe8lclrInXXOxp_wQ/viewform"
+    },
+    {
+      "text": "Chetumal, Q.Roo.",
+      "href": "https://docs.google.com/forms/d/1CAe5hLu_CYXi4UGP5AWJaZz-czga4fIkqnPmjIy6UZ8/viewform"
+    },
+    {
+      "text": "Colima, Col.",
+      "href": "https://docs.google.com/forms/d/1Ee_fQ2vwM-UK4_d9I7kkUUbHVOGMcNz61bbnsPkDmmI/viewform"
+    },
+    {
+      "text": "Ensenada, B.C.",
+      "href": "https://docs.google.com/forms/d/1UAFYbsnMwaUpU-2mcEgdMguzN-k-Pf25Oci8wQvQNxc/viewform"
+    },
+    {
+      "text": "Guaymas, Son.",
+      "href": "https://docs.google.com/forms/d/1XjWFBiz_a4fWhrMh1pmQkafl2GE_FnMWpDtSQxOKinc/viewform"
+    },
+    {
+      "text": "Lázaro Cárdenas, Mich.",
+      "href": "https://docs.google.com/forms/d/1Xm8gJ07f6oPLwResQvE1i0ERviJwtE_zkAiJBs6bt6s/viewform"
+    },
+    {
+      "text": "Manzanillo, Col.",
+      "href": "https://docs.google.com/forms/d/1aLxnGoZTMdrXg3cAZIA7tPBIAmuE1g-hkZ2MxkQqPW8/viewform"
+    },
+    {
+      "text": "Mexicali, B.C.",
+      "href": "https://docs.google.com/forms/d/1mgl_lNfOvKDgSUuvGAedk3htmoLOJbbvYoQAFbah84s/viewform"
+    },
+    {
+      "text": "Monclova, Coah.",
+      "href": "https://docs.google.com/forms/d/1nkE8osd6APv70ebsQiwlnjVUCtjXHXDed6aDBOhyl9g/viewform"
+    },
+    {
+      "text": "Piedras Negras, Coah.",
+      "href": "https://docs.google.com/forms/d/1tp3H6DKksg9Y3erh51PGgOvPjF0NNNsyvdPTUMYFuyA/viewform"
+    },
+    {
+      "text": "Puerto Vallarta, Jal.",
+      "href": "https://docs.google.com/forms/d/1um7CXI_z71gFqOmCIq4Cu_zNxptKSyqHWLQvB-y2sBU/viewform"
+    },
+    {
+      "text": "Tepic, Nay.",
+      "href": "https://docs.google.com/forms/d/1lZd4WuYwNUvjvjpryqHRD7leXwZEdzoUHAQn4fD2VwU/viewform"
+    },
+    {
+      "text": "Uruapan, Mich.",
+      "href": "https://docs.google.com/forms/d/1zg6RFlCA8cagxaq2PEFOWGhwOj5f5a8NjDdWcQeC_M8/viewform"
+    },
+    {
+      "text": "Cd. Delicias, Chih.",
+      "href": "delicias/"
+    },
+    {
+      "text": "Cd. Obregón, Son.",
+      "href": "obregon/"
+    },
+    {
+      "text": "Cd. Victoria, Tamps.",
+      "href": "victoria/"
+    },
+    {
+      "text": "Chetumal, Q.Roo.",
+      "href": "chetumal/"
+    },
+    {
+      "text": "Colima, Col.",
+      "href": "colima/"
+    },
+    {
+      "text": "Ensenada, B.C.",
+      "href": "ensenada/"
+    },
+    {
+      "text": "Guaymas, Son.",
+      "href": "guaymas/"
+    },
+    {
+      "text": "Lázaro Cárdenas, Mich.",
+      "href": "lazarocardenas/"
+    },
+    {
+      "text": "Manzanillo, Col.",
+      "href": "manzanillo/"
+    },
+    {
+      "text": "Mexicali, B.C.",
+      "href": "mexicali/"
+    },
+    {
+      "text": "Monclova, Coah.",
+      "href": "monclova/"
+    },
+    {
+      "text": "Piedras Negras, Coah.",
+      "href": "piedrasnegras/"
+    },
+    {
+      "text": "Puerto Vallarta, Jal.",
+      "href": "puertovallarta/"
+    },
+    {
+      "text": "Saltillo, Coah.",
+      "href": "saltillo/"
+    },
+    {
+      "text": "Tepic, Nay.",
+      "href": "tepic/"
+    },
+    {
+      "text": "Uruapan, Mich.",
+      "href": "uruapan/"
+    },
+    {
+      "text": "Admón. de empresas",
+      "href": "http://www.uva.edu.mx/delicias/licenciaturas/default.asp#section1"
+    },
+    {
+      "text": "Arquitectura",
+      "href": "http://www.uva.edu.mx/delicias/licenciaturas/default.asp#section2"
+    },
+    {
+      "text": "Ciencias de la educación",
+      "href": "http://www.uva.edu.mx/delicias/licenciaturas/default.asp#section3"
+    },
+    {
+      "text": "Comercio Internacional y aduanas",
+      "href": "http://www.uva.edu.mx/delicias/licenciaturas/default.asp#section4"
+    },
+    {
+      "text": "Contaduría",
+      "href": "http://www.uva.edu.mx/delicias/licenciaturas/default.asp#section5"
+    },
+    {
+      "text": "Criminología",
+      "href": "http://www.uva.edu.mx/delicias/licenciaturas/default.asp#section6"
+    },
+    {
+      "text": "Derecho",
+      "href": "http://www.uva.edu.mx/delicias/licenciaturas/default.asp#section7"
+    },
+    {
+      "text": "Diseño gráfico publicitario",
+      "href": "http://www.uva.edu.mx/delicias/licenciaturas/default.asp#section8"
+    },
+    {
+      "text": "Gastronomía",
+      "href": "http://www.uva.edu.mx/delicias/licenciaturas/default.asp#section9"
+    },
+    {
+      "text": "Nutrición",
+      "href": "http://www.uva.edu.mx/delicias/licenciaturas/default.asp#section10"
+    },
+    {
+      "text": "Psicología",
+      "href": "http://www.uva.edu.mx/delicias/licenciaturas/default.asp#section11"
+    },
+    {
+      "text": "Ciencias de la comunicación",
+      "href": "http://www.uva.edu.mx/obregon/licenciaturas/default.asp#section1"
+    },
+    {
+      "text": "Ciencias de la educación",
+      "href": "http://www.uva.edu.mx/obregon/licenciaturas/default.asp#section2"
+    },
+    {
+      "text": "Contaduría",
+      "href": "http://www.uva.edu.mx/obregon/licenciaturas/default.asp#section3"
+    },
+    {
+      "text": "Criminología",
+      "href": "http://www.uva.edu.mx/obregon/licenciaturas/default.asp#section4"
+    },
+    {
+      "text": "Derecho",
+      "href": "http://www.uva.edu.mx/obregon/licenciaturas/default.asp#section5"
+    },
+    {
+      "text": "Gastronomía",
+      "href": "http://www.uva.edu.mx/obregon/licenciaturas/default.asp#section6"
+    },
+    {
+      "text": "Nutrición",
+      "href": "http://www.uva.edu.mx/obregon/licenciaturas/default.asp#section7"
+    },
+    {
+      "text": "Psicología",
+      "href": "http://www.uva.edu.mx/obregon/licenciaturas/default.asp#section8"
+    },
+    {
+      "text": "Admón. de empresas",
+      "href": "http://www.uva.edu.mx/victoria/licenciaturas/default.asp#section1"
+    },
+    {
+      "text": "Arquitectura",
+      "href": "http://www.uva.edu.mx/victoria/licenciaturas/default.asp#section2"
+    },
+    {
+      "text": "Ciencias de la educación",
+      "href": "http://www.uva.edu.mx/victoria/licenciaturas/default.asp#section3"
+    },
+    {
+      "text": "Contaduría",
+      "href": "http://www.uva.edu.mx/victoria/licenciaturas/default.asp#section4"
+    },
+    {
+      "text": "Criminología",
+      "href": "http://www.uva.edu.mx/victoria/licenciaturas/default.asp#section5"
+    },
+    {
+      "text": "Derecho",
+      "href": "http://www.uva.edu.mx/victoria/licenciaturas/default.asp#section6"
+    },
+    {
+      "text": "Gastronomía",
+      "href": "http://www.uva.edu.mx/victoria/licenciaturas/default.asp#section7"
+    },
+    {
+      "text": "Psicología",
+      "href": "http://www.uva.edu.mx/victoria/licenciaturas/default.asp#section8"
+    },
+    {
+      "text": "Arquitectura",
+      "href": "http://www.uva.edu.mx/chetumal/licenciaturas/default.asp#section1"
+    },
+    {
+      "text": "Ciencias de la educación",
+      "href": "http://www.uva.edu.mx/chetumal/licenciaturas/default.asp#section2"
+    },
+    {
+      "text": "Contaduría",
+      "href": "http://www.uva.edu.mx/chetumal/licenciaturas/default.asp#section3"
+    },
+    {
+      "text": "Criminología",
+      "href": "http://www.uva.edu.mx/chetumal/licenciaturas/default.asp#section4"
+    },
+    {
+      "text": "Derecho",
+      "href": "http://www.uva.edu.mx/chetumal/licenciaturas/default.asp#section5"
+    },
+    {
+      "text": "Gastronomía",
+      "href": "http://www.uva.edu.mx/chetumal/licenciaturas/default.asp#section6"
+    },
+    {
+      "text": "Nutrición",
+      "href": "http://www.uva.edu.mx/chetumal/licenciaturas/default.asp#section7"
+    },
+    {
+      "text": "Psicología",
+      "href": "http://www.uva.edu.mx/chetumal/licenciaturas/default.asp#section8"
+    },
+    {
+      "text": "Admón. de empresas",
+      "href": "http://www.uva.edu.mx/colima/licenciaturas/default.asp#section1"
+    },
+    {
+      "text": "Arquitectura",
+      "href": "http://www.uva.edu.mx/colima/licenciaturas/default.asp#section2"
+    },
+    {
+      "text": "Ciencias de la comunicación",
+      "href": "http://www.uva.edu.mx/colima/licenciaturas/default.asp#section3"
+    },
+    {
+      "text": "Ciencias de la educación",
+      "href": "http://www.uva.edu.mx/colima/licenciaturas/default.asp#section4"
+    },
+    {
+      "text": "Contaduría pública",
+      "href": "http://www.uva.edu.mx/colima/licenciaturas/default.asp#section5"
+    },
+    {
+      "text": "Criminología",
+      "href": "http://www.uva.edu.mx/colima/licenciaturas/default.asp#section6"
+    },
+    {
+      "text": "Derecho",
+      "href": "http://www.uva.edu.mx/colima/licenciaturas/default.asp#section7"
+    },
+    {
+      "text": "Diseño gráfico publicitario",
+      "href": "http://www.uva.edu.mx/colima/licenciaturas/default.asp#section8"
+    },
+    {
+      "text": "Psicología",
+      "href": "http://www.uva.edu.mx/colima/licenciaturas/default.asp#section9"
+    },
+    {
+      "text": "Ciencias de la educación",
+      "href": "http://www.uva.edu.mx/ensenada/licenciaturas/default.asp#section1"
+    },
+    {
+      "text": "Contaduría",
+      "href": "http://www.uva.edu.mx/ensenada/licenciaturas/default.asp#section2"
+    },
+    {
+      "text": "Criminología",
+      "href": "http://www.uva.edu.mx/ensenada/licenciaturas/default.asp#section3"
+    },
+    {
+      "text": "Derecho",
+      "href": "http://www.uva.edu.mx/ensenada/licenciaturas/default.asp#section4"
+    },
+    {
+      "text": "Gastronomía",
+      "href": "http://www.uva.edu.mx/ensenada/licenciaturas/default.asp#section5"
+    },
+    {
+      "text": "Nutrición",
+      "href": "http://www.uva.edu.mx/ensenada/licenciaturas/default.asp#section6"
+    },
+    {
+      "text": "Psicología",
+      "href": "http://www.uva.edu.mx/ensenada/licenciaturas/default.asp#section7"
+    },
+    {
+      "text": "Arquitectura",
+      "href": "http://www.uva.edu.mx/guaymas/licenciaturas/default.asp#section1"
+    },
+    {
+      "text": "Contaduría",
+      "href": "http://www.uva.edu.mx/guaymas/licenciaturas/default.asp#section2"
+    },
+    {
+      "text": "Criminología",
+      "href": "http://www.uva.edu.mx/guaymas/licenciaturas/default.asp#section3"
+    },
+    {
+      "text": "Derecho",
+      "href": "http://www.uva.edu.mx/guaymas/licenciaturas/default.asp#section4"
+    },
+    {
+      "text": "Educación",
+      "href": "http://www.uva.edu.mx/guaymas/licenciaturas/default.asp#section5"
+    },
+    {
+      "text": "Gastronomía",
+      "href": "http://www.uva.edu.mx/guaymas/licenciaturas/default.asp#section6"
+    },
+    {
+      "text": "Psicología",
+      "href": "http://www.uva.edu.mx/guaymas/licenciaturas/default.asp#section7"
+    },
+    {
+      "text": "Arquitectura",
+      "href": "http://www.uva.edu.mx/lazarocardenas/licenciaturas/default.asp#section1"
+    },
+    {
+      "text": "Ciencias de la educación",
+      "href": "http://www.uva.edu.mx/lazarocardenas/licenciaturas/default.asp#section2"
+    },
+    {
+      "text": "Contaduría",
+      "href": "http://www.uva.edu.mx/lazarocardenas/licenciaturas/default.asp#section3"
+    },
+    {
+      "text": "Criminología",
+      "href": "http://www.uva.edu.mx/lazarocardenas/licenciaturas/default.asp#section4"
+    },
+    {
+      "text": "Derecho",
+      "href": "http://www.uva.edu.mx/lazarocardenas/licenciaturas/default.asp#section5"
+    },
+    {
+      "text": "Psicología",
+      "href": "http://www.uva.edu.mx/lazarocardenas/licenciaturas/default.asp#section6"
+    },
+    {
+      "text": "Admón. de empresas",
+      "href": "http://www.uva.edu.mx/manzanillo/licenciaturas/default.asp#section1"
+    },
+    {
+      "text": "Arquitectura",
+      "href": "http://www.uva.edu.mx/manzanillo/licenciaturas/default.asp#section2"
+    },
+    {
+      "text": "Comercio internacional y aduanas",
+      "href": "http://www.uva.edu.mx/manzanillo/licenciaturas/default.asp#section3"
+    },
+    {
+      "text": "Contador público",
+      "href": "http://www.uva.edu.mx/manzanillo/licenciaturas/default.asp#section4"
+    },
+    {
+      "text": "CriminologÍa",
+      "href": "http://www.uva.edu.mx/manzanillo/licenciaturas/default.asp#section5"
+    },
+    {
+      "text": "Derecho",
+      "href": "http://www.uva.edu.mx/manzanillo/licenciaturas/default.asp#section6"
+    },
+    {
+      "text": "Educación",
+      "href": "http://www.uva.edu.mx/manzanillo/licenciaturas/default.asp#section7"
+    },
+    {
+      "text": "Psicología",
+      "href": "http://www.uva.edu.mx/manzanillo/licenciaturas/default.asp#section8"
+    },
+    {
+      "text": "Administración de empresas",
+      "href": "http://www.uva.edu.mx/mexicali/licenciaturas/default.asp#section1"
+    },
+    {
+      "text": "Arquitectura",
+      "href": "http://www.uva.edu.mx/mexicali/licenciaturas/default.asp#section2"
+    },
+    {
+      "text": "Contaduría pública",
+      "href": "http://www.uva.edu.mx/mexicali/licenciaturas/default.asp#section3"
+    },
+    {
+      "text": "Criminología",
+      "href": "http://www.uva.edu.mx/mexicali/licenciaturas/default.asp#section4"
+    },
+    {
+      "text": "Derecho",
+      "href": "http://www.uva.edu.mx/mexicali/licenciaturas/default.asp#section5"
+    },
+    {
+      "text": "Diseño de modas",
+      "href": "http://www.uva.edu.mx/mexicali/licenciaturas/default.asp#section6"
+    },
+    {
+      "text": "Educación",
+      "href": "http://www.uva.edu.mx/mexicali/licenciaturas/default.asp#section7"
+    },
+    {
+      "text": "Gastronomía",
+      "href": "http://www.uva.edu.mx/mexicali/licenciaturas/default.asp#section8"
+    },
+    {
+      "text": "Nutrición",
+      "href": "http://www.uva.edu.mx/mexicali/licenciaturas/default.asp#section9"
+    },
+    {
+      "text": "Psicología",
+      "href": "http://www.uva.edu.mx/mexicali/licenciaturas/default.asp#section10"
+    },
+    {
+      "text": "Admón. de empresas",
+      "href": "http://www.uva.edu.mx/monclova/licenciaturas/default.asp#section1"
+    },
+    {
+      "text": "Arquitectura",
+      "href": "http://www.uva.edu.mx/monclova/licenciaturas/default.asp#section2"
+    },
+    {
+      "text": "Comercio internacional y aduanas",
+      "href": "http://www.uva.edu.mx/monclova/licenciaturas/default.asp#section3"
+    },
+    {
+      "text": "Contaduría pública",
+      "href": "http://www.uva.edu.mx/monclova/licenciaturas/default.asp#section4"
+    },
+    {
+      "text": "Criminología",
+      "href": "http://www.uva.edu.mx/monclova/licenciaturas/default.asp#section5"
+    },
+    {
+      "text": "Derecho",
+      "href": "http://www.uva.edu.mx/monclova/licenciaturas/default.asp#section6"
+    },
+    {
+      "text": "Educación",
+      "href": "http://www.uva.edu.mx/monclova/licenciaturas/default.asp#section7"
+    },
+    {
+      "text": "Psicología",
+      "href": "http://www.uva.edu.mx/monclova/licenciaturas/default.asp#section8"
+    },
+    {
+      "text": "Admón. de empresas",
+      "href": "http://www.uva.edu.mx/piedrasnegras/licenciaturas/default.asp#section1"
+    },
+    {
+      "text": "Arquitectura",
+      "href": "http://www.uva.edu.mx/piedrasnegras/licenciaturas/default.asp#section2"
+    },
+    {
+      "text": "Comercio internacional y aduanas",
+      "href": "http://www.uva.edu.mx/piedrasnegras/licenciaturas/default.asp#section3"
+    },
+    {
+      "text": "Contador público",
+      "href": "http://www.uva.edu.mx/piedrasnegras/licenciaturas/default.asp#section4"
+    },
+    {
+      "text": "Criminología",
+      "href": "http://www.uva.edu.mx/piedrasnegras/licenciaturas/default.asp#section5"
+    },
+    {
+      "text": "Derecho",
+      "href": "http://www.uva.edu.mx/piedrasnegras/licenciaturas/default.asp#section6"
+    },
+    {
+      "text": "Diseño gráfico",
+      "href": "http://www.uva.edu.mx/piedrasnegras/licenciaturas/default.asp#section7"
+    },
+    {
+      "text": "Educación",
+      "href": "http://www.uva.edu.mx/piedrasnegras/licenciaturas/default.asp#section8"
+    },
+    {
+      "text": "Gastronomía",
+      "href": "http://www.uva.edu.mx/piedrasnegras/licenciaturas/default.asp#section9"
+    },
+    {
+      "text": "Nutrición",
+      "href": "http://www.uva.edu.mx/piedrasnegras/licenciaturas/default.asp#section10"
+    },
+    {
+      "text": "Psicología",
+      "href": "http://www.uva.edu.mx/piedrasnegras/licenciaturas/default.asp#section11"
+    },
+    {
+      "text": "Administración de empresas",
+      "href": "http://www.uva.edu.mx/puertovallarta/licenciaturas/default.asp#section1"
+    },
+    {
+      "text": "Arquitectura",
+      "href": "http://www.uva.edu.mx/puertovallarta/licenciaturas/default.asp#section2"
+    },
+    {
+      "text": "Ciencias de la Educación",
+      "href": "http://www.uva.edu.mx/puertovallarta/licenciaturas/default.asp#section3"
+    },
+    {
+      "text": "Contaduría",
+      "href": "http://www.uva.edu.mx/puertovallarta/licenciaturas/default.asp#section4"
+    },
+    {
+      "text": "Criminología",
+      "href": "http://www.uva.edu.mx/puertovallarta/licenciaturas/default.asp#section5"
+    },
+    {
+      "text": "Derecho",
+      "href": "http://www.uva.edu.mx/puertovallarta/licenciaturas/default.asp#section6"
+    },
+    {
+      "text": "Gastronomía",
+      "href": "http://www.uva.edu.mx/puertovallarta/licenciaturas/default.asp#section7"
+    },
+    {
+      "text": "Psicología",
+      "href": "http://www.uva.edu.mx/puertovallarta/licenciaturas/default.asp#section8"
+    },
+    {
+      "text": "Admón. de empresas",
+      "href": "http://www.uva.edu.mx/saltillo/licenciaturas/default.asp#section1"
+    },
+    {
+      "text": "Arquitectura",
+      "href": "http://www.uva.edu.mx/saltillo/licenciaturas/default.asp#section2"
+    },
+    {
+      "text": "Comercio internacional y aduanas",
+      "href": "http://www.uva.edu.mx/saltillo/licenciaturas/default.asp#section3"
+    },
+    {
+      "text": "Contador público",
+      "href": "http://www.uva.edu.mx/saltillo/licenciaturas/default.asp#section4"
+    },
+    {
+      "text": "Criminología",
+      "href": "http://www.uva.edu.mx/saltillo/licenciaturas/default.asp#section5"
+    },
+    {
+      "text": "Derecho",
+      "href": "http://www.uva.edu.mx/saltillo/licenciaturas/default.asp#section6"
+    },
+    {
+      "text": "Diseño gráfico",
+      "href": "http://www.uva.edu.mx/saltillo/licenciaturas/default.asp#section7"
+    },
+    {
+      "text": "Educación",
+      "href": "http://www.uva.edu.mx/saltillo/licenciaturas/default.asp#section8"
+    },
+    {
+      "text": "Gastronomía",
+      "href": "http://www.uva.edu.mx/saltillo/licenciaturas/default.asp#section9"
+    },
+    {
+      "text": "Nutrición",
+      "href": "http://www.uva.edu.mx/saltillo/licenciaturas/default.asp#section10"
+    },
+    {
+      "text": "Psicología",
+      "href": "http://www.uva.edu.mx/saltillo/licenciaturas/default.asp#section11"
+    },
+    {
+      "text": "Admón. de empresas",
+      "href": "http://www.uva.edu.mx/tepic/licenciaturas/default.asp#section1"
+    },
+    {
+      "text": "Admón. de empresas turísticas",
+      "href": "http://www.uva.edu.mx/tepic/licenciaturas/default.asp#section2"
+    },
+    {
+      "text": "Arquitectura",
+      "href": "http://www.uva.edu.mx/tepic/licenciaturas/default.asp#section3"
+    },
+    {
+      "text": "C. y T. de la comunicación",
+      "href": "http://www.uva.edu.mx/tepic/licenciaturas/default.asp#section4"
+    },
+    {
+      "text": "Comercio internacional",
+      "href": "http://www.uva.edu.mx/tepic/licenciaturas/default.asp#section5"
+    },
+    {
+      "text": "Contador público",
+      "href": "http://www.uva.edu.mx/tepic/licenciaturas/default.asp#section6"
+    },
+    {
+      "text": "Criminología",
+      "href": "http://www.uva.edu.mx/tepic/licenciaturas/default.asp#section7"
+    },
+    {
+      "text": "Derecho",
+      "href": "http://www.uva.edu.mx/tepic/licenciaturas/default.asp#section8"
+    },
+    {
+      "text": "Diseño gráfico",
+      "href": "http://www.uva.edu.mx/tepic/licenciaturas/default.asp#section9"
+    },
+    {
+      "text": "Diseño de modas",
+      "href": "http://www.uva.edu.mx/tepic/licenciaturas/default.asp#section10"
+    },
+    {
+      "text": "Educación",
+      "href": "http://www.uva.edu.mx/tepic/licenciaturas/default.asp#section11"
+    },
+    {
+      "text": "Fisioterapia",
+      "href": "http://www.uva.edu.mx/tepic/licenciaturas/default.asp#section12"
+    },
+    {
+      "text": "Gastronomía",
+      "href": "http://www.uva.edu.mx/tepic/licenciaturas/default.asp#section13"
+    },
+    {
+      "text": "Nutrición",
+      "href": "http://www.uva.edu.mx/tepic/licenciaturas/default.asp#section14"
+    },
+    {
+      "text": "Psicología",
+      "href": "http://www.uva.edu.mx/tepic/licenciaturas/default.asp#section15"
+    },
+    {
+      "text": "Arquitectura",
+      "href": "http://www.uva.edu.mx/uruapan/licenciaturas/default.asp#section1"
+    },
+    {
+      "text": "Contaduría",
+      "href": "http://www.uva.edu.mx/uruapan/licenciaturas/default.asp#section2"
+    },
+    {
+      "text": "Criminología",
+      "href": "http://www.uva.edu.mx/uruapan/licenciaturas/default.asp#section3"
+    },
+    {
+      "text": "Derecho",
+      "href": "http://www.uva.edu.mx/uruapan/licenciaturas/default.asp#section4"
+    },
+    {
+      "text": "Educación",
+      "href": "http://www.uva.edu.mx/uruapan/licenciaturas/default.asp#section5"
+    },
+    {
+      "text": "Psicología",
+      "href": "http://www.uva.edu.mx/uruapan/licenciaturas/default.asp#section6"
+    },
+    {
+      "text": "Nutrición",
+      "href": "http://www.uva.edu.mx/uruapan/licenciaturas/default.asp#section7"
+    },
+    {
+      "text": "Administración portuaria",
+      "href": "posgrados/default.asp#section1"
+    },
+    {
+      "text": "Alta dirección",
+      "href": "posgrados/default.asp#section2"
+    },
+    {
+      "text": "Comercio internacional",
+      "href": "posgrados/default.asp#section3"
+    },
+    {
+      "text": "Criminología",
+      "href": "posgrados/default.asp#section4"
+    },
+    {
+      "text": "Derecho constitucional y amparo",
+      "href": "http://www.uva.edu.mx/posgrados/default.asp#section5"
+    },
+    {
+      "text": "Derecho fiscal y corporativo",
+      "href": "http://www.uva.edu.mx/posgrados/default.asp#section6"
+    },
+    {
+      "text": "Desarrollo Urbano",
+      "href": "posgrados/default.asp#section7"
+    },
+    {
+      "text": "Educación",
+      "href": "posgrados/default.asp#section8"
+    },
+    {
+      "text": "Psicología clínica",
+      "href": "posgrados/default.asp#section9"
+    },
+    {
+      "text": "Ciencias criminológicas",
+      "href": "posgrados/default.asp#section10"
+    },
+    {
+      "text": "Negocios",
+      "href": "posgrados/default.asp#section11"
+    },
+    {
+      "text": "Derecho",
+      "href": "posgrados/default.asp#section12"
+    },
+    {
+      "text": "Contextos",
+      "href": "contextos/"
+    },
+    {
+      "text": "Transeunte",
+      "href": "transeunte/"
+    },
+    {
+      "text": "Inegi",
+      "href": "http://www.inegi.org.mx/"
+    },
+    {
+      "text": "RICIT",
+      "href": "http://www.ricit.sectur.gob.mx/"
+    },
+    {
+      "text": "Informes",
+      "href": "informes.php"
+    },
+    {
+      "text": "Ir al Colegio Vizcaya",
+      "href": "http://colegio.uva.edu.mx/"
+    }
+  ],
+  "task_id": "universidad-vizcaya-de-las-americas-campus-merida__main__2014",
+  "university": "UNIVERSIDAD VIZCAYA DE LAS AMÉRICAS - CAMPUS MÉRIDA",
+  "site_type": "main",
+  "year": 2014,
+  "source_url": "https://web.archive.org/web/20140917042252/http://www.uva.edu.mx/"
+}

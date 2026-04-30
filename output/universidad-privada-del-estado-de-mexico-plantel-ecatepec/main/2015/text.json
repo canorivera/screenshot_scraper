@@ -1,0 +1,45 @@
+{
+  "page_title": "UNIVERSIDAD PRIVADA DEL ESTADO DE MÉXICO",
+  "meta_description": "",
+  "full_text": "Tweet",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "a",
+              "text": "Tweet",
+              "href": "http://twitter.com/share"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "Start of StatCounter Code for Default Guide"
+    },
+    {
+      "tag": "#text",
+      "text": "End of StatCounter Code for Default Guide"
+    }
+  ],
+  "links": [
+    {
+      "text": "Tweet",
+      "href": "http://twitter.com/share"
+    }
+  ],
+  "task_id": "universidad-privada-del-estado-de-mexico-plantel-ecatepec__main__2015",
+  "university": "UNIVERSIDAD PRIVADA DEL ESTADO DE MÉXICO - PLANTEL ECATEPEC",
+  "site_type": "main",
+  "year": 2015,
+  "source_url": "https://web.archive.org/web/20151029040255/http://www.upemex.edu.mx:80/"
+}

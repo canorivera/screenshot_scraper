@@ -1,0 +1,45 @@
+{
+  "page_title": "FIME | Bienvenidos",
+  "meta_description": "",
+  "full_text": "saltar intro",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "saltar intro"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "saltar intro",
+      "href": "inicio.htm"
+    }
+  ],
+  "task_id": "facultad-de-ingenieria-mecanica-y-electrica-uanl__main__2006",
+  "university": "FACULTAD DE INGENIERIA MECANICA Y ELECTRICA U.A.N.L.",
+  "site_type": "main",
+  "year": 2006,
+  "source_url": "https://web.archive.org/web/20061108152742/http://www.fime.uanl.mx:80/"
+}

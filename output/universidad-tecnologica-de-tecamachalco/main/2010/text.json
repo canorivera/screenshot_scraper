@@ -1,0 +1,30 @@
+{
+  "page_title": "UTTECAM",
+  "meta_description": "",
+  "full_text": "SALTAR INTRO",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "p",
+      "text": "SALTAR INTRO"
+    }
+  ],
+  "links": [
+    {
+      "text": "SALTAR INTRO",
+      "href": "index2.html"
+    }
+  ],
+  "task_id": "universidad-tecnologica-de-tecamachalco__main__2010",
+  "university": "UNIVERSIDAD TECNOLÓGICA DE TECAMACHALCO",
+  "site_type": "main",
+  "year": 2010,
+  "source_url": "https://web.archive.org/web/20100309210754/http://www.uttecam.edu.mx:80/"
+}

@@ -1,0 +1,71 @@
+{
+  "page_title": "Instituto Superior de Computación",
+  "meta_description": "",
+  "full_text": "Instituto Superior de \n    Computación, S.C. Estamos rediseñando \n    nuestro sitio Web para ti..... Espéralo INSUCO INSUCO Envía tus opiniones y sugerencias a: desarrollo@insuco.edu.mx",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Instituto Superior de \n    Computación, S.C."
+                },
+                {
+                  "tag": "td",
+                  "text": "Estamos rediseñando \n    nuestro sitio Web para ti..... Espéralo"
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "INSUCO"
+                },
+                {
+                  "tag": "td",
+                  "text": "INSUCO"
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Envía tus opiniones y sugerencias a: desarrollo@insuco.edu.mx"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "desarrollo@insuco.edu.mx",
+      "href": "http://mailto:desarrollo@insuco.edu.mx"
+    }
+  ],
+  "task_id": "universidad-insuco__main__2006",
+  "university": "UNIVERSIDAD INSUCO",
+  "site_type": "main",
+  "year": 2006,
+  "source_url": "https://web.archive.org/web/20061109214851/http://www.insuco.edu.mx:80/"
+}

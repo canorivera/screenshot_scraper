@@ -1,0 +1,165 @@
+{
+  "page_title": "ITSON - Instituto Tecnológico de Sonora",
+  "meta_description": "",
+  "full_text": "English Ayuda / Directorio / Mapa del Sitio / Contacto ASPIRANTES ALUMNOS EMPLEADOS EGRESADOS COMUNIDAD EMPRESAS",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "form",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "text": "English",
+                          "href": "http://www.itson.mx/eng"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "table",
+                          "children": [
+                            {
+                              "tag": "tbody",
+                              "children": [
+                                {
+                                  "tag": "tr",
+                                  "children": [
+                                    {
+                                      "tag": "td",
+                                      "text": "Ayuda / Directorio / Mapa del Sitio / Contacto"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "text": "ASPIRANTES",
+                          "href": "http://www.itson.mx/aspirantes/Paginas/aspirantes.aspx"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "ALUMNOS",
+                          "href": "http://www.itson.mx/Alumnos/Paginas/alumnos.aspx"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "EMPLEADOS",
+                          "href": "http://www.itson.mx/empleados/Paginas/empleado.aspx"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "EGRESADOS",
+                          "href": "http://www.itson.mx/Egresados/Paginas/egresados.aspx"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "COMUNIDAD",
+                          "href": "http://www.itson.mx/Comunidad/Paginas/comunidad.aspx"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "EMPRESAS",
+                          "href": "http://www.itson.mx/Empresas/Paginas/empresas.aspx"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "English",
+      "href": "http://www.itson.mx/eng"
+    },
+    {
+      "text": "Ayuda",
+      "href": "http://www.itson.mx/Paginas/ayuda.aspx"
+    },
+    {
+      "text": "Directorio",
+      "href": "http://www.itson.mx/Paginas/directoriotelefonico.aspx"
+    },
+    {
+      "text": "Mapa del Sitio",
+      "href": "http://www.itson.mx/Paginas/mapadelsitio.aspx"
+    },
+    {
+      "text": "Contacto",
+      "href": "http://www.itson.mx/Paginas/contacto.aspx"
+    },
+    {
+      "text": "ASPIRANTES",
+      "href": "http://www.itson.mx/aspirantes/Paginas/aspirantes.aspx"
+    },
+    {
+      "text": "ALUMNOS",
+      "href": "http://www.itson.mx/Alumnos/Paginas/alumnos.aspx"
+    },
+    {
+      "text": "EMPLEADOS",
+      "href": "http://www.itson.mx/empleados/Paginas/empleado.aspx"
+    },
+    {
+      "text": "EGRESADOS",
+      "href": "http://www.itson.mx/Egresados/Paginas/egresados.aspx"
+    },
+    {
+      "text": "COMUNIDAD",
+      "href": "http://www.itson.mx/Comunidad/Paginas/comunidad.aspx"
+    },
+    {
+      "text": "EMPRESAS",
+      "href": "http://www.itson.mx/Empresas/Paginas/empresas.aspx"
+    }
+  ],
+  "task_id": "depto-de-contaduria-y-finanzas-itson__main__2016",
+  "university": "DEPTO DE CONTADURIA Y FINANZAS ITSON",
+  "site_type": "main",
+  "year": 2016,
+  "source_url": "https://web.archive.org/web/20161106101612/http://www.itson.mx/"
+}

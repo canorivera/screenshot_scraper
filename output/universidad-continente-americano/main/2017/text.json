@@ -1,0 +1,188 @@
+{
+  "page_title": "Universidad Continente Americano",
+  "meta_description": "Universidad Continente Americano",
+  "full_text": "CON PRESENCIA EN LOS MUNICIPIOS DE: ABASOLO ACÁMBARO CELAYA CORTAZAR IRAPUATO LEÓN SAN LUIS DE LA PAZ SAN MIGUEL DE ALLENDE YURIRIA INSTITUTO AMERICANO Tel. (461) 6088173",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "#######################################################################################################"
+    },
+    {
+      "tag": "center",
+      "text": "CON PRESENCIA EN LOS MUNICIPIOS DE:"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "table",
+          "children": [
+            {
+              "tag": "tbody",
+              "children": [
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "#text",
+                      "text": "<td width=\"219\" rowspan=\"9\" ><div align=\"center\"><img src=\"images/logo/uca1.png\" width=\"148\" height=\"182\" /></div></td>"
+                    },
+                    {
+                      "tag": "td",
+                      "text": "ABASOLO"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "ACÁMBARO"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "CELAYA"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "CORTAZAR"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "IRAPUATO"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "LEÓN"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "SAN LUIS DE LA PAZ"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "SAN MIGUEL DE ALLENDE"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "YURIRIA"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "INSTITUTO AMERICANO"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "p",
+          "text": "Tel. (461) 6088173"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "ABASOLO",
+      "href": "planteles/abasolo.html"
+    },
+    {
+      "text": "ACÁMBARO",
+      "href": "planteles/acambaro.html"
+    },
+    {
+      "text": "CELAYA",
+      "href": "planteles/celaya.html"
+    },
+    {
+      "text": "CORTAZAR",
+      "href": "planteles/cortazar.html"
+    },
+    {
+      "text": "IRAPUATO",
+      "href": "planteles/irapuato.html"
+    },
+    {
+      "text": "LEÓN",
+      "href": "planteles/leon.html"
+    },
+    {
+      "text": "SAN LUIS DE LA PAZ",
+      "href": "planteles/slp.html"
+    },
+    {
+      "text": "SAN MIGUEL DE ALLENDE",
+      "href": "planteles/sma.html"
+    },
+    {
+      "text": "YURIRIA",
+      "href": "planteles/yuriria.html"
+    },
+    {
+      "text": "INSTITUTO AMERICANO",
+      "href": "http://www.instituto-americano.edu.mx/"
+    }
+  ],
+  "task_id": "universidad-continente-americano__main__2017",
+  "university": "UNIVERSIDAD CONTINENTE AMÉRICANO",
+  "site_type": "main",
+  "year": 2017,
+  "source_url": "https://web.archive.org/web/20170919025903/http://uca.edu.mx/"
+}

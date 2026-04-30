@@ -1,0 +1,40 @@
+{
+  "page_title": "Sistema de Mensajería UPAEP",
+  "meta_description": "",
+  "full_text": "Usuario Contraseña Tips de Seguridad: Te damos la bienvenida al nuevo sistema de coreo electrónico UPAEP, una nueva forma de comunicarte...",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Usuario Contraseña Tips de Seguridad: Te damos la bienvenida al nuevo sistema de coreo electrónico UPAEP, una nueva forma de comunicarte..."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [],
+  "task_id": "universidad-popular-autonoma-del-estado-de-puebla__main__2005",
+  "university": "UNIVERSIDAD POPULAR AUTONOMA DEL ESTADO DE PUEBLA",
+  "site_type": "main",
+  "year": 2005,
+  "source_url": "https://web.archive.org/web/20051101093853/http://upaep.mx:80/"
+}

@@ -1,0 +1,149 @@
+{
+  "page_title": "UNITEC",
+  "meta_description": "",
+  "full_text": "Inicio Inicio > aviso Aviso: Servicio no disponible Descripción: El servidor donde se encuentra alojada la página Web no puede responder debido a que se encuentra en mantenimiento. Para visitar los siguientes servicios haga click en la liga respectiva: Aspirantes Apoyo financiero Excelencia académica Preparatoria Digital Alumnos Servicios en línea Recursos didácticos CADE Asignaturas en red Portal IQOM Consulta de saldos Bolsa de trabajo Exalumnos Bolsa de trabajo Empresas Sistema de pago a proveedores Universidad Tecnológica de México Copyright 2004 UNITEC",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "table",
+          "children": [
+            {
+              "tag": "tbody",
+              "children": [
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "Inicio"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Inicio > aviso"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Aviso: Servicio no disponible Descripción: El servidor donde se encuentra alojada la página Web no puede responder debido a que se encuentra en mantenimiento. Para visitar los siguientes servicios haga click en la liga respectiva: Aspirantes Apoyo financiero Excelencia académica Preparatoria Digital Alumnos Servicios en línea Recursos didácticos CADE Asignaturas en red Portal IQOM Consulta de saldos Bolsa de trabajo Exalumnos Bolsa de trabajo Empresas Sistema de pago a proveedores"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "p",
+          "text": "Universidad Tecnológica de México Copyright 2004 UNITEC"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Inicio",
+      "href": "http://www.unitec.mx/"
+    },
+    {
+      "text": "Inicio",
+      "href": "http://www.unitec.mx/"
+    },
+    {
+      "text": "Apoyo financiero",
+      "href": "http://unisa.unitec.mx/afe/index.jsp"
+    },
+    {
+      "text": "Excelencia académica",
+      "href": "http://www.excelenciacademica.com.mx/index.php?site=exc&bannerid=180&"
+    },
+    {
+      "text": "Preparatoria Digital",
+      "href": "http://www.prepadigital.com.mx/index.php?site=prepa&bannerid=181&"
+    },
+    {
+      "text": "Servicios en línea",
+      "href": "http://uniser.unitec.mx/ssel/login.jsp"
+    },
+    {
+      "text": "Recursos didácticos",
+      "href": "http://www.eva.com.mx/"
+    },
+    {
+      "text": "CADE",
+      "href": "http://www.exitoacademico-unitec.com.mx/"
+    },
+    {
+      "text": "Asignaturas en red",
+      "href": "http://www.asignaturasred.com.mx/site/"
+    },
+    {
+      "text": "Portal IQOM",
+      "href": "http://www.asignaturasred.com.mx/site/index.html"
+    },
+    {
+      "text": "Consulta de saldos",
+      "href": "http://vinculo.unitec.mx/saldos/"
+    },
+    {
+      "text": "Bolsa de trabajo",
+      "href": "http://vinculo.unitec.mx/sivu/loginAlumno.jsp"
+    },
+    {
+      "text": "Bolsa de trabajo",
+      "href": "http://vinculo.unitec.mx/sivu/loginAlumno.jsp"
+    },
+    {
+      "text": "Sistema de pago a proveedores",
+      "href": "http://unisa.unitec.mx/vut/index.html"
+    }
+  ],
+  "task_id": "universidad-tecnologica-de-mexico__main__2006",
+  "university": "UNIVERSIDAD TECNOLOGICA DE MEXICO",
+  "site_type": "main",
+  "year": 2006,
+  "source_url": "https://web.archive.org/web/20061109165347/http://www.unitec.mx:80/"
+}

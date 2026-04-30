@@ -1,0 +1,53 @@
+{
+  "page_title": "Universidad Tecnológica de Tecamachalco",
+  "meta_description": "",
+  "full_text": "Sábado, 17 de Noviembre de 2007 Realización y Diseño: Lic. Roxana Guerrero Papaqui. Lic. Maria de los Angeles Villafañe Ríos. Lic. Erick E. Arias Arau.",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "#text",
+          "text": "DWLayoutTable"
+        },
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Sábado, 17 de Noviembre de 2007"
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Realización y Diseño: Lic. Roxana Guerrero Papaqui. Lic. Maria de los Angeles Villafañe Ríos. Lic. Erick E. Arias Arau."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [],
+  "task_id": "universidad-tecnologica-de-tecamachalco__main__2007",
+  "university": "UNIVERSIDAD TECNOLÓGICA DE TECAMACHALCO",
+  "site_type": "main",
+  "year": 2007,
+  "source_url": "https://web.archive.org/web/20071117210443/http://www.uttecam.edu.mx:80/"
+}

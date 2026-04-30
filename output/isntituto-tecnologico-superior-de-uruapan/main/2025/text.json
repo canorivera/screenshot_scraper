@@ -1,0 +1,40 @@
+{
+  "page_title": "One moment, please...",
+  "meta_description": "",
+  "full_text": "Please wait while your request is being verified...",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "#text",
+                  "text": "Please wait while your request is being verified..."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [],
+  "task_id": "isntituto-tecnologico-superior-de-uruapan__main__2025",
+  "university": "ISNTITUTO TECNOLÓGICO SUPERIOR DE URUAPAN",
+  "site_type": "main",
+  "year": 2025,
+  "source_url": "https://web.archive.org/web/20251111165917/https://tecuruapan.edu.mx/"
+}

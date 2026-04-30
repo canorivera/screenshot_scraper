@@ -1,0 +1,49 @@
+{
+  "page_title": "Páginas en Construccion. Disculpen las molestias.",
+  "meta_description": "",
+  "full_text": "Miércoles 9 de Febrero de 2005 Página en construcción LAMENTAMOS LAS MOLESTIAS, EN ESTOS \n        MOMENTOS ESTAMOS ACTUALIZANDO NUESTRA WEB, CON EL OBJETIVO DE DARLES UN MEJOR \n        SERVICIO. - Todos los derechos\n            reservados.",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Miércoles 9 de Febrero de 2005"
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Página en construcción LAMENTAMOS LAS MOLESTIAS, EN ESTOS \n        MOMENTOS ESTAMOS ACTUALIZANDO NUESTRA WEB, CON EL OBJETIVO DE DARLES UN MEJOR \n        SERVICIO. - Todos los derechos\n            reservados."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [],
+  "task_id": "instituto-tecnologico-superior-de-coatzacoalcos__main__2005",
+  "university": "INSTITUTO TECNOLOGICO SUPERIOR DE COATZACOALCOS",
+  "site_type": "main",
+  "year": 2005,
+  "source_url": "https://web.archive.org/web/20050209234336/http://www.itesco.edu.mx:80/"
+}

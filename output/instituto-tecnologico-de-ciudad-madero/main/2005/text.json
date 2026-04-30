@@ -1,0 +1,144 @@
+{
+  "page_title": "Instituto Tecnológico de Ciudad Madero - TecNoticias",
+  "meta_description": "XOOPS is a dynamic Object Oriented based open source portal script written in PHP.",
+  "full_text": "INICIO TecNoticias Google TECNOLÓGICO Antecedentes Misión, Visión y Objetivo Directorio Transparencia y Rendición de Cuentas Instalaciones POSGRADO Maestria en Ciencias de la Computación Maestria en Gestión Administrativa LICENCIATURAS Ingeniería Eléctrica Ing. Electrónica Ing. en Geociencias Ing. en Sistemas Computacionales Ing. Industrial Ing.  Mecánica Ing. Química Lic. en Informática SERVICIOS",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "#text",
+          "text": "Inicio de Encabezado"
+        },
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "#text",
+              "text": "Fin de Encabezado"
+            },
+            {
+              "tag": "#text",
+              "text": "Inicio de Barra de Encabezado"
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "INICIO"
+                },
+                {
+                  "tag": "td",
+                  "text": "TecNoticias Google"
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "Fin de Barra de Encabezado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "Inicio del Cuerpo del Sitio"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "TECNOLÓGICO Antecedentes Misión, Visión y Objetivo Directorio Transparencia y Rendición de Cuentas Instalaciones POSGRADO Maestria en Ciencias de la Computación Maestria en Gestión Administrativa LICENCIATURAS Ingeniería Eléctrica Ing. Electrónica Ing. en Geociencias Ing. en Sistemas Computacionales Ing. Industrial Ing.  Mecánica Ing. Química Lic. en Informática SERVICIOS"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "INICIO",
+      "href": "http://gg-zafiro.itcm.edu.mx/"
+    },
+    {
+      "text": "Antecedentes",
+      "href": "http://gg-zafiro.itcm.edu.mx/bloques/tecnologico/antecedentes.php"
+    },
+    {
+      "text": "Misión, Visión y Objetivo",
+      "href": "http://gg-zafiro.itcm.edu.mx/bloques/tecnologico/mision_vision_objetivo.php"
+    },
+    {
+      "text": "Directorio",
+      "href": "http://gg-zafiro.itcm.edu.mx/bloques/tecnologico/directorio.php"
+    },
+    {
+      "text": "Instalaciones",
+      "href": "http://gg-zafiro.itcm.edu.mx/bloques/tecnologico/instalaciones.php"
+    },
+    {
+      "text": "Maestria en Ciencias de la Computación",
+      "href": "http://itcmsite.itcm.edu.mx/mccc/oficial/html/modules/news/index.php"
+    },
+    {
+      "text": "Maestria en Gestión Administrativa",
+      "href": "http://gg-zafiro.itcm.edu.mx/bloques/carreras/licenciaturas/pag_mga.php"
+    },
+    {
+      "text": "Ingeniería Eléctrica",
+      "href": "http://gg-zafiro.itcm.edu.mx/bloques/carreras/licenciaturas/ing_electrica.php"
+    },
+    {
+      "text": "Ing. Electrónica",
+      "href": "http://gg-zafiro.itcm.edu.mx/bloques/carreras/licenciaturas/ing_electronica.php"
+    },
+    {
+      "text": "Ing. en Geociencias",
+      "href": "http://gg-zafiro.itcm.edu.mx/bloques/carreras/licenciaturas/ing_geociencias.php"
+    },
+    {
+      "text": "Ing. en Sistemas Computacionales",
+      "href": "http://gg-zafiro.itcm.edu.mx/bloques/carreras/licenciaturas/ing_sist_comp04.php"
+    },
+    {
+      "text": "Ing. Industrial",
+      "href": "http://gg-zafiro.itcm.edu.mx/bloques/carreras/licenciaturas/ing_industrial.php"
+    },
+    {
+      "text": "Ing.  Mecánica",
+      "href": "http://gg-zafiro.itcm.edu.mx/bloques/carreras/licenciaturas/ing_mecanica.php"
+    },
+    {
+      "text": "Ing. Química",
+      "href": "http://gg-zafiro.itcm.edu.mx/bloques/carreras/licenciaturas/ing_quimica.php"
+    },
+    {
+      "text": "Lic. en Informática",
+      "href": "http://gg-zafiro.itcm.edu.mx/bloques/carreras/licenciaturas/lic_informatica.php"
+    }
+  ],
+  "task_id": "instituto-tecnologico-de-ciudad-madero__main__2005",
+  "university": "INSTITUTO TECNOLOGICO DE CIUDAD MADERO",
+  "site_type": "main",
+  "year": 2005,
+  "source_url": "https://web.archive.org/web/20051025030634/http://www.itcm.edu.mx:80/"
+}

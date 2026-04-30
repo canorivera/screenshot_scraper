@@ -1,0 +1,65 @@
+{
+  "page_title": ".: Universidad del Valle de Atemajac :.",
+  "meta_description": "",
+  "full_text": "Universidad del Valle de Atemajac, Av. Tepeyac #4800, Prados Tepeyac, Zapopan, Jalisco, México. Teléfono Conmutador 31.34.08.00 www.univa.mx © Derechos Reservados 2007 . Condiciones Generales | Mapa del Sitio | Crédito | Derechos Reservados",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "#text",
+          "text": "DWLayoutTable"
+        },
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Universidad del Valle de Atemajac, Av. Tepeyac #4800, Prados Tepeyac, Zapopan, Jalisco, México. Teléfono Conmutador 31.34.08.00 www.univa.mx © Derechos Reservados 2007 . Condiciones Generales | Mapa del Sitio | Crédito | Derechos Reservados"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "www.univa.mx",
+      "href": "http://www.univa.mx/"
+    },
+    {
+      "text": "Condiciones Generales",
+      "href": "http://www.univa.mx/Criterios/Condiciones.html"
+    },
+    {
+      "text": "Mapa del Sitio",
+      "href": "http://www.univa.mx/Criterios/MapaWeb.html"
+    },
+    {
+      "text": "Crédito",
+      "href": "http://www.univa.mx/Criterios/Creditos.html"
+    },
+    {
+      "text": "Derechos Reservados",
+      "href": "http://www.univa.mx/Criterios/DerechosReservados.html"
+    }
+  ],
+  "task_id": "universidad-del-valle-de-atemajac-plantel-zamora__main__2007",
+  "university": "UNIVERSIDAD DEL VALLE DE ATEMAJAC PLANTEL ZAMORA",
+  "site_type": "main",
+  "year": 2007,
+  "source_url": "https://web.archive.org/web/20071102203207/http://www.univa.mx:80/"
+}

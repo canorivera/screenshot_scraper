@@ -1,0 +1,828 @@
+{
+  "page_title": "Educación Virtual",
+  "meta_description": "La Universidad Autónoma Indígena de México es una institución de \neducación superior en Mochicahui, Municipio de El Fuerte, Sinaloa. Opera\n en Mochicahui, Los Mochis y Choix, así como en cuatro centros de \nextensión",
+  "full_text": "Saltar al contenido principal Búsqueda de curso Cerrar Alternar entrada de búsqueda Ingresar Educación Virtual Búsqueda de curso Cerrar Alternar entrada de búsqueda Anuncios No hay anuncios para mostrar No hay anuncios para mostrar Omitir cursos disponibles Cursos disponibles Herramientas para la Búsqueda y Manejo de la Introducción copia 1 Curso Redacción de Textos Académicos Profesor: MC. Mariela Delgado Alejo Curso Investigación Acción Participativa Profesor: Miguel Hernando Valenzuela Hernández Curso Arquitectura de Computadoras Profesor: José Luis Barraza Valenzuela Curso Física General Profesor: Ramón Miguel Cota Camacho Curso Cálculo Diferencia Profesor: Ramón Miguel Cota Camacho Curso La Comunidad Yoreme, una Dinámica de Vida. Profesor: Fausto Yocupicio Leyva Curso Redes de Computadoras Profesor: Miguel Hernando Valenzuela Hernández Curso Algoritmos y Estructura de Datos Profesor: Ramón Miguel Cota Camacho Curso Todos los cursos Omitir Navegación Navegación Inicio Mis cursos Mis cursos Cursos Universidad Autónoma Indígena de México © 2022 Resumen de conservación de datos",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "a",
+          "text": "Saltar al contenido principal",
+          "href": "#maincontent"
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "header",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "nav",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "ul",
+                                  "children": [
+                                    {
+                                      "tag": "li",
+                                      "text": "Búsqueda de curso Cerrar Alternar entrada de búsqueda"
+                                    },
+                                    {
+                                      "tag": "li",
+                                      "text": "Ingresar"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "h1",
+                                      "text": "Educación Virtual"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "form",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "label",
+                                                  "text": "Búsqueda de curso"
+                                                },
+                                                {
+                                                  "tag": "a",
+                                                  "text": "Cerrar",
+                                                  "href": "#searchform-navbar"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "a",
+                                      "text": "Alternar entrada de búsqueda",
+                                      "href": "#searchform-navbar"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "#text",
+                      "text": "Anuncios"
+                    }
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": "No hay anuncios para mostrar"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "#text",
+                              "text": "No hay anuncios para mostrar"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "section",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "text": "Omitir cursos disponibles",
+                              "href": "#skipavailablecourses"
+                            },
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "h2",
+                                  "text": "Cursos disponibles"
+                                },
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "a",
+                                                  "text": "Herramientas para la Búsqueda y Manejo de la Introducción copia 1",
+                                                  "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=1001"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "a",
+                                              "text": "Curso",
+                                              "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=1001"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "a",
+                                                  "text": "Redacción de Textos Académicos",
+                                                  "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=334"
+                                                },
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "ul",
+                                                      "children": [
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Profesor: MC. Mariela Delgado Alejo"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "a",
+                                              "text": "Curso",
+                                              "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=334"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "a",
+                                                  "text": "Investigación Acción Participativa",
+                                                  "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=333"
+                                                },
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "ul",
+                                                      "children": [
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Profesor: Miguel Hernando Valenzuela Hernández"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "a",
+                                              "text": "Curso",
+                                              "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=333"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "a",
+                                                  "text": "Arquitectura de Computadoras",
+                                                  "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=332"
+                                                },
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "ul",
+                                                      "children": [
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Profesor: José Luis Barraza Valenzuela"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "a",
+                                              "text": "Curso",
+                                              "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=332"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "a",
+                                                  "text": "Física General",
+                                                  "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=331"
+                                                },
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "ul",
+                                                      "children": [
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Profesor: Ramón Miguel Cota Camacho"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "a",
+                                              "text": "Curso",
+                                              "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=331"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "a",
+                                                  "text": "Cálculo Diferencia",
+                                                  "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=330"
+                                                },
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "ul",
+                                                      "children": [
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Profesor: Ramón Miguel Cota Camacho"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "a",
+                                              "text": "Curso",
+                                              "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=330"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "a",
+                                                  "text": "La Comunidad Yoreme, una Dinámica de Vida.",
+                                                  "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=329"
+                                                },
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "ul",
+                                                      "children": [
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Profesor: Fausto Yocupicio Leyva"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "a",
+                                              "text": "Curso",
+                                              "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=329"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "a",
+                                                  "text": "Redes de Computadoras",
+                                                  "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=328"
+                                                },
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "ul",
+                                                      "children": [
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Profesor: Miguel Hernando Valenzuela Hernández"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "a",
+                                              "text": "Curso",
+                                              "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=328"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "a",
+                                                  "text": "Algoritmos y Estructura de Datos",
+                                                  "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=320"
+                                                },
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "ul",
+                                                      "children": [
+                                                        {
+                                                          "tag": "li",
+                                                          "text": "Profesor: Ramón Miguel Cota Camacho"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "a",
+                                              "text": "Curso",
+                                              "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=320"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "text": "Todos los cursos",
+                                          "href": "https://aulavirtual.uaim.edu.mx/course/index.php"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "aside",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "text": "Omitir Navegación",
+                          "href": "#sb-1"
+                        },
+                        {
+                          "tag": "section",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "h2",
+                                      "text": "Navegación"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "ul",
+                                  "children": [
+                                    {
+                                      "tag": "li",
+                                      "text": "Inicio Mis cursos Mis cursos Cursos"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "footer",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "#text",
+                                  "text": "Universidad Autónoma Indígena de México © 2022"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "text": "Resumen de conservación de datos",
+                                      "href": "https://aulavirtual.uaim.edu.mx/admin/tool/dataprivacy/summary.php"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Saltar al contenido principal",
+      "href": "#maincontent"
+    },
+    {
+      "text": "Cerrar",
+      "href": "#searchform-navbar"
+    },
+    {
+      "text": "Alternar entrada de búsqueda",
+      "href": "#searchform-navbar"
+    },
+    {
+      "text": "Ingresar",
+      "href": "https://aulavirtual.uaim.edu.mx/login/index.php"
+    },
+    {
+      "text": "Cerrar",
+      "href": "#searchform-navbar"
+    },
+    {
+      "text": "Alternar entrada de búsqueda",
+      "href": "#searchform-navbar"
+    },
+    {
+      "text": "Omitir cursos disponibles",
+      "href": "#skipavailablecourses"
+    },
+    {
+      "text": "Herramientas para la Búsqueda y Manejo de la Introducción copia 1",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=1001"
+    },
+    {
+      "text": "Curso",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=1001"
+    },
+    {
+      "text": "Redacción de Textos Académicos",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=334"
+    },
+    {
+      "text": "Profesor: MC. Mariela Delgado Alejo",
+      "href": "https://aulavirtual.uaim.edu.mx/user/view.php?id=22&course=334"
+    },
+    {
+      "text": "Curso",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=334"
+    },
+    {
+      "text": "Investigación Acción Participativa",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=333"
+    },
+    {
+      "text": "Profesor: Miguel Hernando Valenzuela Hernández",
+      "href": "https://aulavirtual.uaim.edu.mx/user/view.php?id=12&course=333"
+    },
+    {
+      "text": "Curso",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=333"
+    },
+    {
+      "text": "Arquitectura de Computadoras",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=332"
+    },
+    {
+      "text": "Profesor: José Luis Barraza Valenzuela",
+      "href": "https://aulavirtual.uaim.edu.mx/user/view.php?id=10&course=332"
+    },
+    {
+      "text": "Curso",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=332"
+    },
+    {
+      "text": "Física General",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=331"
+    },
+    {
+      "text": "Profesor: Ramón Miguel Cota Camacho",
+      "href": "https://aulavirtual.uaim.edu.mx/user/view.php?id=11&course=331"
+    },
+    {
+      "text": "Curso",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=331"
+    },
+    {
+      "text": "Cálculo Diferencia",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=330"
+    },
+    {
+      "text": "Profesor: Ramón Miguel Cota Camacho",
+      "href": "https://aulavirtual.uaim.edu.mx/user/view.php?id=11&course=330"
+    },
+    {
+      "text": "Curso",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=330"
+    },
+    {
+      "text": "La Comunidad Yoreme, una Dinámica de Vida.",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=329"
+    },
+    {
+      "text": "Profesor: Fausto Yocupicio Leyva",
+      "href": "https://aulavirtual.uaim.edu.mx/user/view.php?id=25&course=329"
+    },
+    {
+      "text": "Curso",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=329"
+    },
+    {
+      "text": "Redes de Computadoras",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=328"
+    },
+    {
+      "text": "Profesor: Miguel Hernando Valenzuela Hernández",
+      "href": "https://aulavirtual.uaim.edu.mx/user/view.php?id=12&course=328"
+    },
+    {
+      "text": "Curso",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=328"
+    },
+    {
+      "text": "Algoritmos y Estructura de Datos",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=320"
+    },
+    {
+      "text": "Profesor: Ramón Miguel Cota Camacho",
+      "href": "https://aulavirtual.uaim.edu.mx/user/view.php?id=11&course=320"
+    },
+    {
+      "text": "Curso",
+      "href": "https://aulavirtual.uaim.edu.mx/course/view.php?id=320"
+    },
+    {
+      "text": "Todos los cursos",
+      "href": "https://aulavirtual.uaim.edu.mx/course/index.php"
+    },
+    {
+      "text": "Omitir Navegación",
+      "href": "#sb-1"
+    },
+    {
+      "text": "Inicio",
+      "href": "https://aulavirtual.uaim.edu.mx/"
+    },
+    {
+      "text": "Mis cursos",
+      "href": "https://aulavirtual.uaim.edu.mx/my/courses.php"
+    },
+    {
+      "text": "Mis cursos",
+      "href": "https://aulavirtual.uaim.edu.mx/my/courses.php"
+    },
+    {
+      "text": "Cursos",
+      "href": "https://aulavirtual.uaim.edu.mx/course/index.php"
+    },
+    {
+      "text": "Resumen de conservación de datos",
+      "href": "https://aulavirtual.uaim.edu.mx/admin/tool/dataprivacy/summary.php"
+    }
+  ],
+  "task_id": "uaim-unidad-de-atencion-virtual__main__2023",
+  "university": "UAIM UNIDAD DE ATENCION VIRTUAL",
+  "site_type": "main",
+  "year": 2023,
+  "source_url": "https://web.archive.org/web/20230403120715/http://aulavirtual.uaim.edu.mx/"
+}

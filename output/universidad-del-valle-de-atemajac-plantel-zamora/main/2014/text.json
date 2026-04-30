@@ -1,0 +1,1845 @@
+{
+  "page_title": "Bienvenido a la UNIVA",
+  "meta_description": "Universidad del Valle de Atemajac (UNIVA), en  Zapopan, Jalisco, México.  La Universidad Católica con educación desde Preparatoria, Licenciaturas en programas escolarizados, semiescolarizados (IMPULSO) y a distancia (UNADIS) hasta Posgrados y Educación continua. Formación integral de nuestros alumnos",
+  "full_text": "Saber más, para ser más. Telefono:(33) 3134 0800 | informacion.univa@univa.mx LA UNIVERSIDAD Sedes Instalaciones Rector Directorio Organigrama Historia Filosofía Modelo educativo Convenios y acreditaciones Datos estadísticos Padres de familia Investigación OFERTA ACADÉMICA ALUMNOS SERVICIOS TRÁMITES ALUMNI (EGRESADOS) QUÉ ESTÁ PASANDO EN LA UNIVA El Festival Internacional de Cine Tercer Milenio presenta en la UNIVA su décima propuesta de cine con valores ver más Mensaje del Rector ver más La UNIVA reconoció el talento de sus alumnos en el evento “Honor al Mérito 2013-2014” ver más La UNIVA Guadalajara expone su talento musical ver más BACHILLERATO Sesión informativa 18 de marzo 3 programas nuevos Sesión informativa 18 de marzo LICENCIATURA 3 programas nuevos LICENCIATURA SEMIESCOLARIZADA IMPULSO UNIVERSIDAD A DISTANCIA DIPLOMADOS, TALLERES, CERTIFICACIONES Y CURSOS 3 programas nuevos ESPECIALIDADES, MAESTRÍAS Y DOCTORADOS Lo que está pasando en la UNIVA Todas las sedes Expo Posgrados ver más FIC ver más Referentes Posgrados ver más Congreso Psicología ver más Congreso Nutrición ver más Respira Libre ver más Servicios de la universidad BOLSA DE TRABAJO AVISOS DE OCASIÓN IDIOMAS INCUBADORA DE EMPRESAS PASTORAL RH Ver todos los servicios Ver mas noticias, eventos y publicaciones Manténte informado, regístrate para recibir los eventos que te interesan a tu e-mail: Error, intenta de nuevo o asegurate de escribir un correo valido. REGISTRARME ﻿ Elige una sede: X Guadalajara Tepic Zamora Uruapan Colima Lagos de Moreno San Luis Potosí La Piedad Querétaro León Puerto Vallarta Tabasco Aguascalientes ¿Quieres que el sitio web recuerde tu elección? SI QUE NO ME VUELVA A PREGUNTAR SOLICITA MÁS INFORMACIÓN LA UNIVERSIDAD Sedes Instalaciones Rector Directorio Organigrama Historia Filosofía Modelo educativo Convenios y acreditaciones Datos estadísticos Padres de familia Investigación OFERTA ACADÉMICA Bachillerato Licenciatura Licenciatura semiescolarizada IMPULSO Universidad a distancia Diplomados talleres y cursos Posgrados ALUMNOS Portal de Alumnos Correo Intercambios Bolsa de trabajo Calendario académico Credencial universitaria inteligente International students SERVICIOS Anuncios clasificados Biblioteca Cultura Deportes Formación integral Seguridad e Higiene Pastoral Psicopedagógico Servicio médico Ceneval TRÁMITES Bachillerato Licenciatura Licenciatura semiescolarizada IMPULSO Universidad a distancia Diplomados talleres y cursos Posgrados EGRESADOS Actualización de datos Credencial de alumni Empresas de alumnos Asociación de alumnos Bolsa de trabajo titulación licenciatura titulación maestría QUE ESTÁ PASANDO EN LA UNIVA Noticias Avisos a la comunidad Publicaciones Convocatoria UNIVA en los medios Radio UNIVA Mantente informado Guadalajara (0133) 3134 0800 informacion.univa@ univa.mx La Piedad (0135) 2126-5800 mercadotecnia.lp@ univa.mx Tepic (0131) 1210-3615 tepic.univa@ univa.mx Querétaro (01 442) 234 - 6644 queretaro.univa@ univa.mx Zamora (351) 515 37 67 univa.zamora@ univa.mx León (0147) 7788-7500 promocion.leon@ univa.mx Uruapan 01(452) 503-1261 promocion.uruapan@ univa.mx Puerto Vallarta (322) 226-1212 campus.vallarta@ univa.mx Colima (312) 136-1300 univa.colima@ univa.mx Tabasco (993) 312-1410 univa.tabasco@ univa.mx Lagos de Moreno (474) 741-2000 promocion.lagos@ univa.mx Aguascalientes (449) 912-0338 promocion.aguascalientes@ univa.mx San Luis Potosí (444) 812-6647 informacion.sanluis@ univa.mx",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "General wrapper"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "#text",
+          "text": "Header"
+        },
+        {
+          "tag": "header",
+          "children": [
+            {
+              "tag": "#text",
+              "text": "Header content"
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "#text",
+                          "text": "Saber más, para ser más."
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "#text",
+                                  "text": "Telefono:(33) 3134 0800 | informacion.univa@univa.mx"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "End header content"
+            },
+            {
+              "tag": "#text",
+              "text": "Menu"
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "nav",
+                  "children": [
+                    {
+                      "tag": "ul",
+                      "children": [
+                        {
+                          "tag": "li",
+                          "text": "LA UNIVERSIDAD Sedes Instalaciones Rector Directorio Organigrama Historia Filosofía Modelo educativo Convenios y acreditaciones Datos estadísticos Padres de familia Investigación"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "OFERTA ACADÉMICA"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "ALUMNOS"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "SERVICIOS"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "TRÁMITES"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "ALUMNI (EGRESADOS)"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "QUÉ ESTÁ PASANDO EN LA UNIVA"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "End menu"
+            }
+          ]
+        },
+        {
+          "tag": "#text",
+          "text": "End header"
+        },
+        {
+          "tag": "#text",
+          "text": "Content"
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "#text",
+              "text": "Home"
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "#text",
+                      "text": "Top home"
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "#text",
+                              "text": "News slider"
+                            },
+                            {
+                              "tag": "section",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "h2",
+                                              "text": "El Festival Internacional de Cine Tercer Milenio presenta en la UNIVA su décima propuesta de cine con valores"
+                                            },
+                                            {
+                                              "tag": "p",
+                                              "text": "ver más"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "h2",
+                                              "text": "Mensaje del Rector"
+                                            },
+                                            {
+                                              "tag": "p",
+                                              "text": "ver más"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "h2",
+                                              "text": "La UNIVA reconoció el talento de sus alumnos en el evento “Honor al Mérito 2013-2014”"
+                                            },
+                                            {
+                                              "tag": "p",
+                                              "text": "ver más"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "h2",
+                                              "text": "La UNIVA Guadalajara expone su talento musical"
+                                            },
+                                            {
+                                              "tag": "p",
+                                              "text": "ver más"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "#text",
+                              "text": "End news slider"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "#text",
+                      "text": "End top home"
+                    },
+                    {
+                      "tag": "#text",
+                      "text": "Info sessions"
+                    },
+                    {
+                      "tag": "section",
+                      "children": [
+                        {
+                          "tag": "ul",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "text": "BACHILLERATO Sesión informativa 18 de marzo 3 programas nuevos Sesión informativa 18 de marzo"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "LICENCIATURA 3 programas nuevos"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "LICENCIATURA SEMIESCOLARIZADA IMPULSO"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "UNIVERSIDAD A DISTANCIA"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "DIPLOMADOS, TALLERES, CERTIFICACIONES Y CURSOS 3 programas nuevos"
+                            },
+                            {
+                              "tag": "li",
+                              "text": "ESPECIALIDADES, MAESTRÍAS Y DOCTORADOS"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "#text",
+                      "text": "End info sessions"
+                    },
+                    {
+                      "tag": "#text",
+                      "text": "School events"
+                    },
+                    {
+                      "tag": "section",
+                      "children": [
+                        {
+                          "tag": "#text",
+                          "text": "Row school events"
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "h2",
+                                          "text": "Lo que está pasando en la UNIVA"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "select",
+                                          "text": "Todas las sedes"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "#text",
+                                  "text": "Last events"
+                                },
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "ul",
+                                      "children": [
+                                        {
+                                          "tag": "li",
+                                          "text": "Expo Posgrados ver más"
+                                        },
+                                        {
+                                          "tag": "li",
+                                          "text": "FIC ver más"
+                                        },
+                                        {
+                                          "tag": "li",
+                                          "text": "Referentes Posgrados ver más"
+                                        },
+                                        {
+                                          "tag": "li",
+                                          "text": "Congreso Psicología ver más"
+                                        },
+                                        {
+                                          "tag": "li",
+                                          "text": "Congreso Nutrición ver más"
+                                        },
+                                        {
+                                          "tag": "li",
+                                          "text": "Respira Libre ver más"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "#text",
+                                  "text": "End last events"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "#text",
+                                  "text": "School services"
+                                },
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "h2",
+                                              "text": "Servicios de la universidad"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "nav",
+                                      "children": [
+                                        {
+                                          "tag": "ul",
+                                          "children": [
+                                            {
+                                              "tag": "li",
+                                              "text": "BOLSA DE TRABAJO"
+                                            },
+                                            {
+                                              "tag": "li",
+                                              "text": "AVISOS DE OCASIÓN"
+                                            },
+                                            {
+                                              "tag": "li",
+                                              "text": "IDIOMAS"
+                                            },
+                                            {
+                                              "tag": "li",
+                                              "text": "INCUBADORA DE EMPRESAS"
+                                            },
+                                            {
+                                              "tag": "li",
+                                              "text": "PASTORAL"
+                                            },
+                                            {
+                                              "tag": "li",
+                                              "text": "RH"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "a",
+                                      "text": "Ver todos los servicios",
+                                      "href": "servicios.php"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "#text",
+                                  "text": "End school_services"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "#text",
+                          "text": "End row school events"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "#text",
+                      "text": "End school events"
+                    },
+                    {
+                      "tag": "#text",
+                      "text": "Contact events"
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "text": "Ver mas noticias, eventos y publicaciones",
+                                      "href": "pasando-en-la-univa.php"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "children": [
+                                            {
+                                              "tag": "strong",
+                                              "text": "Manténte informado,"
+                                            },
+                                            {
+                                              "tag": "span",
+                                              "text": "regístrate para recibir los eventos que te interesan a tu e-mail:"
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "children": [
+                                                {
+                                                  "tag": "#text",
+                                                  "text": "Error, intenta de nuevo o asegurate de escribir un correo valido."
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "form",
+                                              "children": [
+                                                {
+                                                  "tag": "div",
+                                                  "children": [
+                                                    {
+                                                      "tag": "div",
+                                                      "children": [
+                                                        {
+                                                          "tag": "div",
+                                                          "children": [
+                                                            {
+                                                              "tag": "a",
+                                                              "text": "REGISTRARME",
+                                                              "href": "javascript:void(0);"
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "#text",
+                      "text": "End Contact events"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "End home"
+            }
+          ]
+        },
+        {
+          "tag": "#text",
+          "text": "End content"
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "End general wrapper"
+    },
+    {
+      "tag": "#text",
+      "text": "Footer"
+    },
+    {
+      "tag": "#text",
+      "text": "﻿"
+    },
+    {
+      "tag": "#text",
+      "text": "Choose campus"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "#text",
+              "text": "Lightbox info"
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "text": "Elige una sede:"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "X",
+                      "href": "javascript:void(0);"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "#text",
+                      "text": "Dropdown campus"
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "form",
+                          "children": [
+                            {
+                              "tag": "select",
+                              "text": "Guadalajara Tepic Zamora Uruapan Colima Lagos de Moreno San Luis Potosí La Piedad Querétaro León Puerto Vallarta Tabasco Aguascalientes"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "#text",
+                      "text": "End dropdown campus"
+                    },
+                    {
+                      "tag": "#text",
+                      "text": "Remember choice"
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": "¿Quieres que el sitio web recuerde tu elección?"
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "text": "SI QUE NO ME VUELVA A PREGUNTAR",
+                                  "href": "javascript:void(0);"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "#text",
+                      "text": "End remember choice"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "End lightbox info"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "End choose campus"
+    },
+    {
+      "tag": "footer",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "#text",
+              "text": "Footer opts"
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "text": "SOLICITA MÁS INFORMACIÓN",
+                          "href": "http://www.univa.mx/site/general_request_info.php"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "End footer opts"
+            },
+            {
+              "tag": "#text",
+              "text": "Footer sitemap"
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": "LA UNIVERSIDAD"
+                    },
+                    {
+                      "tag": "ul",
+                      "children": [
+                        {
+                          "tag": "li",
+                          "text": "Sedes"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Instalaciones"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Rector"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Directorio"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Organigrama"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Historia"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Filosofía"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Modelo educativo"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Convenios y acreditaciones"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Datos estadísticos"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Padres de familia"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Investigación"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": "OFERTA ACADÉMICA"
+                    },
+                    {
+                      "tag": "ul",
+                      "children": [
+                        {
+                          "tag": "li",
+                          "text": "Bachillerato"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Licenciatura"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Licenciatura semiescolarizada IMPULSO"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Universidad a distancia"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Diplomados talleres y cursos"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Posgrados"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": "ALUMNOS"
+                    },
+                    {
+                      "tag": "ul",
+                      "children": [
+                        {
+                          "tag": "li",
+                          "text": "Portal de Alumnos"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Correo"
+                        },
+                        {
+                          "tag": "#text",
+                          "text": "<li><a href=\"javascript:void(0);\">Eventos</a></li>\n                    <li><a href=\"javascript:void(0);\">Sociedad de alumnos</a></li>"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Intercambios"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Bolsa de trabajo"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Calendario académico"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Credencial universitaria inteligente"
+                        },
+                        {
+                          "tag": "#text",
+                          "text": "<li><a href=\"javascript:void(0);\">UM Digital</a></li>"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "International students"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": "SERVICIOS"
+                    },
+                    {
+                      "tag": "ul",
+                      "children": [
+                        {
+                          "tag": "li",
+                          "text": "Anuncios clasificados"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Biblioteca"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Cultura"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Deportes"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Formación integral"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Seguridad e Higiene"
+                        },
+                        {
+                          "tag": "#text",
+                          "text": "<li><a href=\"javascript:void(0);\">Idiomas</a></li>\n                    <li><a href=\"javascript:void(0);\">Incubadora de empresas</a></li>"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Pastoral"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Psicopedagógico"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Servicio médico"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Ceneval"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": "TRÁMITES"
+                    },
+                    {
+                      "tag": "ul",
+                      "children": [
+                        {
+                          "tag": "li",
+                          "text": "Bachillerato"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Licenciatura"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Licenciatura semiescolarizada IMPULSO"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Universidad a distancia"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Diplomados talleres y cursos"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Posgrados"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": "EGRESADOS"
+                    },
+                    {
+                      "tag": "ul",
+                      "children": [
+                        {
+                          "tag": "li",
+                          "text": "Actualización de datos"
+                        },
+                        {
+                          "tag": "#text",
+                          "text": "<li><a href=\"javascript:void(0);\">Eventos</a></li>"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Credencial de alumni"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Empresas de alumnos"
+                        },
+                        {
+                          "tag": "#text",
+                          "text": "<li><a href=\"javascript:void(0);\">Reconocimientos</a></li>\n                    <li><a href=\"javascript:void(0);\">Boletín</a></li>"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Asociación de alumnos"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Bolsa de trabajo"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "titulación licenciatura"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "titulación maestría"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "text": "QUE ESTÁ PASANDO EN LA UNIVA"
+                    },
+                    {
+                      "tag": "ul",
+                      "children": [
+                        {
+                          "tag": "li",
+                          "text": "Noticias"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Avisos a la comunidad"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Publicaciones"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Convocatoria"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "UNIVA en los medios"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Radio UNIVA"
+                        },
+                        {
+                          "tag": "li",
+                          "text": "Mantente informado"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "End footer sitemap"
+            },
+            {
+              "tag": "#text",
+              "text": "School system"
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": "Guadalajara (0133) 3134 0800"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "informacion.univa@ univa.mx",
+                          "href": "http://mailto:informacion.univa@univa.mx"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": "La Piedad (0135) 2126-5800"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "mercadotecnia.lp@ univa.mx",
+                          "href": "http://mailto:mercadotecnia.lp@univa.mx"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": "Tepic (0131) 1210-3615"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "tepic.univa@ univa.mx",
+                          "href": "http://mailto:tepic.univa@univa.mx"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": "Querétaro (01 442) 234 - 6644"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "queretaro.univa@ univa.mx",
+                          "href": "http://mailto:queretaro.univa@univa.mx"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": "Zamora (351) 515 37 67"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "univa.zamora@ univa.mx",
+                          "href": "http://mailto:univa.zamora@univa.mx"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": "León (0147) 7788-7500"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "promocion.leon@ univa.mx",
+                          "href": "http://mailto:promocion.leon@univa.mx"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": "Uruapan 01(452) 503-1261"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "promocion.uruapan@ univa.mx",
+                          "href": "http://mailto:promocion.uruapan@univa.mx"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": "Puerto Vallarta (322) 226-1212"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "campus.vallarta@ univa.mx",
+                          "href": "http://mailto:campus.vallarta@univa.mx"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": "Colima (312) 136-1300"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "univa.colima@ univa.mx",
+                          "href": "http://mailto:univa.colima@univa.mx"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": "Tabasco (993) 312-1410"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "univa.tabasco@ univa.mx",
+                          "href": "http://mailto:univa.tabasco@univa.mx"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": "Lagos de Moreno (474) 741-2000"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "promocion.lagos@ univa.mx",
+                          "href": "http://mailto: promocion.lagos@univa.mx                                       "
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": "Aguascalientes (449) 912-0338"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "promocion.aguascalientes@ univa.mx",
+                          "href": "http://mailto:promocion.aguascalientes@univa.mx"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "text": "San Luis Potosí (444) 812-6647"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "informacion.sanluis@ univa.mx",
+                          "href": "http://mailto:informacion.sanluis@univa.mx"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "End school system"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "End footer"
+    },
+    {
+      "tag": "#text",
+      "text": "JS"
+    }
+  ],
+  "links": [
+    {
+      "text": "LA UNIVERSIDAD",
+      "href": "javascript:void(0)"
+    },
+    {
+      "text": "Sedes",
+      "href": "http://www.univa.mx/site/university_campus.php"
+    },
+    {
+      "text": "Instalaciones",
+      "href": "http://www.univa.mx/site/university_facilities.php"
+    },
+    {
+      "text": "Rector",
+      "href": "http://www.univa.mx/site/university_rector.php"
+    },
+    {
+      "text": "Directorio",
+      "href": "http://www.univa.mx/site/university_directory.php"
+    },
+    {
+      "text": "Organigrama",
+      "href": "http://www.univa.mx/site/university_organization.php"
+    },
+    {
+      "text": "Historia",
+      "href": "http://www.univa.mx/site/historia.php"
+    },
+    {
+      "text": "Filosofía",
+      "href": "http://www.univa.mx/site/filosofia.php"
+    },
+    {
+      "text": "Modelo educativo",
+      "href": "http://www.univa.mx/site/modelo-educativo.php"
+    },
+    {
+      "text": "Convenios y acreditaciones",
+      "href": "http://www.univa.mx/site/convenios-y-acreditaciones.php"
+    },
+    {
+      "text": "Datos estadísticos",
+      "href": "http://www.univa.mx/site/datos-estadisticos.php"
+    },
+    {
+      "text": "Padres de familia",
+      "href": "http://www.univa.mx/site/padres-de-familia.php"
+    },
+    {
+      "text": "Investigación",
+      "href": "http://www.univa.mx/site/coordinacion-de-investigacion-institucional.php"
+    },
+    {
+      "text": "OFERTA ACADÉMICA",
+      "href": "http://www.univa.mx/site/oferta-academica.php"
+    },
+    {
+      "text": "ALUMNOS",
+      "href": "http://www.univa.mx/site/alumnos.php"
+    },
+    {
+      "text": "SERVICIOS",
+      "href": "http://www.univa.mx/site/services.php"
+    },
+    {
+      "text": "TRÁMITES",
+      "href": "http://www.univa.mx/site/tramites.php"
+    },
+    {
+      "text": "ALUMNI (EGRESADOS)",
+      "href": "http://www.univa.mx/site/alumni-egresados.php"
+    },
+    {
+      "text": "QUÉ ESTÁ PASANDO EN LA UNIVA",
+      "href": "http://www.univa.mx/site/pasando-en-la-univa.php"
+    },
+    {
+      "text": "El Festival Internacional de Cine Tercer Milenio presenta en la UNIVA su décima propuesta de cine con valores",
+      "href": "noticias-univa?id=655"
+    },
+    {
+      "text": "ver más",
+      "href": "noticias-univa?id=655"
+    },
+    {
+      "text": "Mensaje del Rector",
+      "href": "noticias-univa?id=624"
+    },
+    {
+      "text": "ver más",
+      "href": "noticias-univa?id=624"
+    },
+    {
+      "text": "La UNIVA reconoció el talento de sus alumnos en el evento “Honor al Mérito 2013-2014”",
+      "href": "noticias-univa?id=644"
+    },
+    {
+      "text": "ver más",
+      "href": "noticias-univa?id=644"
+    },
+    {
+      "text": "La UNIVA Guadalajara expone su talento musical",
+      "href": "noticias-univa?id=641"
+    },
+    {
+      "text": "ver más",
+      "href": "noticias-univa?id=641"
+    },
+    {
+      "text": "BACHILLERATO",
+      "href": "bachillerato.php"
+    },
+    {
+      "text": "Sesión informativa18 de marzo",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "3 programas nuevos",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "Sesión informativa18 de marzo",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "LICENCIATURA",
+      "href": "licenciaturas.php"
+    },
+    {
+      "text": "3 programas nuevos",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "LICENCIATURA SEMIESCOLARIZADA IMPULSO",
+      "href": "licenciaturas-impulso.php"
+    },
+    {
+      "text": "UNIVERSIDAD A DISTANCIA",
+      "href": "universidad-a-distancia.php"
+    },
+    {
+      "text": "DIPLOMADOS, TALLERES, CERTIFICACIONES Y CURSOS",
+      "href": "educacion-continua.php"
+    },
+    {
+      "text": "3 programas nuevos",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "ESPECIALIDADES, MAESTRÍAS Y DOCTORADOS",
+      "href": "posgrados.php"
+    },
+    {
+      "text": "Expo Posgrados",
+      "href": "noticias-univa?id=658"
+    },
+    {
+      "text": "ver más",
+      "href": "noticias-univa?id=658"
+    },
+    {
+      "text": "FIC",
+      "href": "noticias-univa?id=657"
+    },
+    {
+      "text": "ver más",
+      "href": "noticias-univa?id=657"
+    },
+    {
+      "text": "Referentes Posgrados",
+      "href": "noticias-univa?id=650"
+    },
+    {
+      "text": "ver más",
+      "href": "noticias-univa?id=650"
+    },
+    {
+      "text": "Congreso Psicología",
+      "href": "noticias-univa?id=619"
+    },
+    {
+      "text": "ver más",
+      "href": "noticias-univa?id=619"
+    },
+    {
+      "text": "Congreso Nutrición",
+      "href": "noticias-univa?id=618"
+    },
+    {
+      "text": "ver más",
+      "href": "noticias-univa?id=618"
+    },
+    {
+      "text": "Respira Libre",
+      "href": "noticias-univa?id=506"
+    },
+    {
+      "text": "ver más",
+      "href": "noticias-univa?id=506"
+    },
+    {
+      "text": "BOLSA DETRABAJO",
+      "href": "bolsa-de-trabajo-guadalajara.php "
+    },
+    {
+      "text": "AVISOS DEOCASIÓN",
+      "href": "http://anuncios.univa.mx/index.php?option=com_adsmanager&Itemid=57"
+    },
+    {
+      "text": "IDIOMAS",
+      "href": "cele.php"
+    },
+    {
+      "text": "INCUBADORA DE EMPRESAS",
+      "href": "cevigem.php"
+    },
+    {
+      "text": "PASTORAL",
+      "href": "services_pastoral_university.php"
+    },
+    {
+      "text": "RH",
+      "href": "http://www.univa.mx/rrhh/index.php?option=com_content&view=article&id=76&Itemid=120"
+    },
+    {
+      "text": "Ver todos los servicios",
+      "href": "servicios.php"
+    },
+    {
+      "text": "Ver mas noticias, eventosy publicaciones",
+      "href": "pasando-en-la-univa.php"
+    },
+    {
+      "text": "REGISTRARME",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "X",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "SIQUE NO ME VUELVAA PREGUNTAR",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "SOLICITA MÁS INFORMACIÓN",
+      "href": "http://www.univa.mx/site/general_request_info.php"
+    },
+    {
+      "text": "LA UNIVERSIDAD",
+      "href": "http://www.univa.mx/site/university.php"
+    },
+    {
+      "text": "Sedes",
+      "href": "http://www.univa.mx/site/university_campus.php"
+    },
+    {
+      "text": "Instalaciones",
+      "href": "http://www.univa.mx/site/university_facilities.php"
+    },
+    {
+      "text": "Rector",
+      "href": "http://www.univa.mx/site/university_rector.php"
+    },
+    {
+      "text": "Directorio",
+      "href": "http://www.univa.mx/site/university_directory.php"
+    },
+    {
+      "text": "Organigrama",
+      "href": "http://www.univa.mx/site/university_organization.php"
+    },
+    {
+      "text": "Historia",
+      "href": "http://www.univa.mx/site/historia.php"
+    },
+    {
+      "text": "Filosofía",
+      "href": "http://www.univa.mx/site/filosofia.php"
+    },
+    {
+      "text": "Modelo educativo",
+      "href": "http://www.univa.mx/site/modelo-educativo.php"
+    },
+    {
+      "text": "Convenios y acreditaciones",
+      "href": "http://www.univa.mx/site/convenios-y-acreditaciones.php"
+    },
+    {
+      "text": "Datos estadísticos",
+      "href": "http://www.univa.mx/site/datos-estadisticos.php"
+    },
+    {
+      "text": "Padres de familia",
+      "href": "http://www.univa.mx/site/padres-de-familia.php"
+    },
+    {
+      "text": "Investigación",
+      "href": "http://www.univa.mx/site/coordinacion-de-investigacion-institucional.php"
+    },
+    {
+      "text": "OFERTA ACADÉMICA",
+      "href": "http://www.univa.mx/site/offer.php"
+    },
+    {
+      "text": "Bachillerato",
+      "href": "http://www.univa.mx/site/bachillerato.php"
+    },
+    {
+      "text": "Licenciatura",
+      "href": "http://www.univa.mx/site/licenciaturas.php"
+    },
+    {
+      "text": "Licenciatura semiescolarizada IMPULSO",
+      "href": "http://www.univa.mx/site/licenciaturas-impulso.php"
+    },
+    {
+      "text": "Universidad a distancia",
+      "href": "http://www.univa.mx/site/universidad-a-distancia.php"
+    },
+    {
+      "text": "Diplomados talleres y cursos",
+      "href": "http://www.univa.mx/site/educacion-continua.php"
+    },
+    {
+      "text": "Posgrados",
+      "href": "http://www.univa.mx/site/posgrados.php"
+    },
+    {
+      "text": "ALUMNOS",
+      "href": "http://www.univa.mx/site/students.php"
+    },
+    {
+      "text": "Portal de Alumnos",
+      "href": "http://alumnos.univa.mx/"
+    },
+    {
+      "text": "Correo",
+      "href": "http://mail.univa.mx/"
+    },
+    {
+      "text": "Intercambios",
+      "href": "http://www.univa.mx/site/students_exchanges.php"
+    },
+    {
+      "text": "Bolsa de trabajo",
+      "href": "http://www.univa.mx/site/bolsa-de-trabajo.php"
+    },
+    {
+      "text": "Calendario académico",
+      "href": "http://www.univa.mx/site/students_calendar.php"
+    },
+    {
+      "text": "Credencial universitaria inteligente",
+      "href": "http://portalalumnos.univa.mx/autenticacion.aspx?ReturnUrl=%2fDefault.aspx"
+    },
+    {
+      "text": "International students",
+      "href": "http://www.univa.mx/site/students_international.php"
+    },
+    {
+      "text": "SERVICIOS",
+      "href": "http://www.univa.mx/site/servicios.php"
+    },
+    {
+      "text": "Anuncios clasificados",
+      "href": "http://anuncios.univa.mx/"
+    },
+    {
+      "text": "Biblioteca",
+      "href": "http://biblioteca.univa.mx/"
+    },
+    {
+      "text": "Cultura",
+      "href": "http://www.univa.mx/site/services_culture_curricular.php"
+    },
+    {
+      "text": "Deportes",
+      "href": "http://www.univa.mx/site/deportes.php"
+    },
+    {
+      "text": "Formación integral",
+      "href": "http://www.univa.mx/site/formacion-integral.php"
+    },
+    {
+      "text": "Seguridad e Higiene",
+      "href": "http://www.univa.mx/site/seguridad-e-higiene.php"
+    },
+    {
+      "text": "Pastoral",
+      "href": "http://www.univa.mx/site/services_pastoral_university.php"
+    },
+    {
+      "text": "Psicopedagógico",
+      "href": "http://www.univa.mx/site/psicopedagogico.php"
+    },
+    {
+      "text": "Servicio médico",
+      "href": "http://www.univa.mx/site/services_doctors.php"
+    },
+    {
+      "text": "Ceneval",
+      "href": "http://www.univa.mx/site/ceneval.php"
+    },
+    {
+      "text": "TRÁMITES",
+      "href": "http://www.univa.mx/site/formalities.php"
+    },
+    {
+      "text": "Bachillerato",
+      "href": "http://www.univa.mx/site/tramites-bachillerato.php"
+    },
+    {
+      "text": "Licenciatura",
+      "href": "http://www.univa.mx/site/tramites-licenciaturas.php"
+    },
+    {
+      "text": "Licenciatura semiescolarizada IMPULSO",
+      "href": "http://www.univa.mx/site/tramites-licenciaturas.php"
+    },
+    {
+      "text": "Universidad a distancia",
+      "href": "http://www.univa.mx/site/tramites-licenciaturas.php"
+    },
+    {
+      "text": "Diplomados talleres y cursos",
+      "href": "http://www.univa.mx/site/educacion-continua-tramites.php"
+    },
+    {
+      "text": "Posgrados",
+      "href": "http://www.univa.mx/site/posgrados-tramites.php"
+    },
+    {
+      "text": "EGRESADOS",
+      "href": "http://www.univa.mx/site/graduates.php"
+    },
+    {
+      "text": "Actualización de datos",
+      "href": "http://www.univa.mx/site/graduates_update.php"
+    },
+    {
+      "text": "Credencial de alumni",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "Empresas de alumnos",
+      "href": "http://www.univa.mx/site/graduates_companies.php"
+    },
+    {
+      "text": "Asociación de alumnos",
+      "href": "http://www.univa.mx/site/graduates_association.php"
+    },
+    {
+      "text": "Bolsa de trabajo",
+      "href": "http://www.univa.mx/site/bolsa-de-trabajo.php"
+    },
+    {
+      "text": "titulación licenciatura",
+      "href": "http://www.univa.mx/site/alumni-titulacion-licenciatura.php"
+    },
+    {
+      "text": "titulación maestría",
+      "href": "http://www.univa.mx/site/alumni-titulacion-maestria.php"
+    },
+    {
+      "text": "QUE ESTÁ PASANDO EN LA UNIVA",
+      "href": "http://www.univa.mx/site/inside.php"
+    },
+    {
+      "text": "Noticias",
+      "href": "http://www.univa.mx/site/inside_news.php"
+    },
+    {
+      "text": "Avisos a la comunidad",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "Publicaciones",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "Convocatoria",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "UNIVA en los medios",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "Radio UNIVA",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "Mantente informado",
+      "href": "http://www.univa.mx/site/inside_stay_informed.php"
+    },
+    {
+      "text": "informacion.univa@univa.mx",
+      "href": "http://mailto:informacion.univa@univa.mx"
+    },
+    {
+      "text": "mercadotecnia.lp@univa.mx",
+      "href": "http://mailto:mercadotecnia.lp@univa.mx"
+    },
+    {
+      "text": "tepic.univa@univa.mx",
+      "href": "http://mailto:tepic.univa@univa.mx"
+    },
+    {
+      "text": "queretaro.univa@univa.mx",
+      "href": "http://mailto:queretaro.univa@univa.mx"
+    },
+    {
+      "text": "univa.zamora@univa.mx",
+      "href": "http://mailto:univa.zamora@univa.mx"
+    },
+    {
+      "text": "promocion.leon@univa.mx",
+      "href": "http://mailto:promocion.leon@univa.mx"
+    },
+    {
+      "text": "promocion.uruapan@univa.mx",
+      "href": "http://mailto:promocion.uruapan@univa.mx"
+    },
+    {
+      "text": "campus.vallarta@univa.mx",
+      "href": "http://mailto:campus.vallarta@univa.mx"
+    },
+    {
+      "text": "univa.colima@univa.mx",
+      "href": "http://mailto:univa.colima@univa.mx"
+    },
+    {
+      "text": "univa.tabasco@univa.mx",
+      "href": "http://mailto:univa.tabasco@univa.mx"
+    },
+    {
+      "text": "promocion.lagos@univa.mx",
+      "href": "http://mailto: promocion.lagos@univa.mx                                       "
+    },
+    {
+      "text": "promocion.aguascalientes@univa.mx",
+      "href": "http://mailto:promocion.aguascalientes@univa.mx"
+    },
+    {
+      "text": "informacion.sanluis@univa.mx",
+      "href": "http://mailto:informacion.sanluis@univa.mx"
+    }
+  ],
+  "task_id": "universidad-del-valle-de-atemajac-plantel-zamora__main__2014",
+  "university": "UNIVERSIDAD DEL VALLE DE ATEMAJAC PLANTEL ZAMORA",
+  "site_type": "main",
+  "year": 2014,
+  "source_url": "https://web.archive.org/web/20141110094239/http://www.univa.mx/"
+}

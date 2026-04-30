@@ -1,0 +1,607 @@
+{
+  "page_title": "ITG | Instituto Tecnológico de Guaymas",
+  "meta_description": "",
+  "full_text": "Inicio Institución Dirección Logo, Lema, Mascota Misión, Visión, Valores Política de calidad Política de igualdad Laboral Correo Electrónico Oferta Académica Licenciado en Administración Ingeniero en Acuicultura Ingeniero en Administración Ingeniero en Pesqueriás Ingeniero Civil Ingeniero Industrial Maestria en Ciencias en Manejo de Zona Costera Alumnos Manual Selección Materias de MindBox Actividades complementarias Becas Nuevo Ingreso Nuevo Ingreso Posgrado Reinscripciones Residencas Profesionales Servicio social Titulación Servicios Escolares Calendario Oficial Guía Moodle Estudiantes Moodle Curso Propedeutico Lic. En Administración Ing. en Administración Ing. En Acuicultura Ing. Civil Ingeniería Industrial Maestría Servicios Egresados Vinculación con ITG Docentes Guía Moodle Docentes Procesos internos Calendario Interno Calificaciones Solicitar Servicio a Centro de Cómputo Referencias Ing. en Acuicultura Ing. en Administración Ing. Civil Ing. Industrial Lic. en Adminitración Listas 2021 | Mapa del Sitio | MindBox | Correo Institucional TECNM - Campus Guaymas En este plantel se apoya y fomenta la pluriculturalidad de los pueblos indígenas priorizando el respeto a sus usos y costumbres para la construcción de un México incluyente contenida en la Ley General de Cultura y Derechos Culturales Siguenos en facebook! Página Oficial Previous Next Nuevo Ingreso Reinscripción Titulación Egresados Avisos Últimas Publicaciones Tecnológico Nacional de México Instituto Tecnológico de Guaymas Aviso de Privacidad / Admin Visitas: 385 Av. Tecnológico km. 4 Sector Las Playitas, C.P. 85480 Guaymas, Sonora. Tel. (622) 221 53 67",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "Header"
+    },
+    {
+      "tag": "#text",
+      "text": "<script>\n\t\tvar opciones=\"toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=no,resizable=yes,width=300,height=300,top=85,left=140\";\n        window.open('https://www.youtube.com/watch?v=Tz3lo8X_3tI&feature=youtu.be', 'popup', 'left=390, top=200, width=475, height=375, toolbar=0, resizable=1');\n    </script>"
+    },
+    {
+      "tag": "#text",
+      "text": "<script>\n\t\tvar opciones=\"toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=no,resizable=yes,width=300,height=300,top=85,left=140\";\n        window.open('uploads/InfoITG2021.php', 'popup', 'left=660, top=260, width=475, height=375, toolbar=0, resizable=1');\n    </script>"
+    },
+    {
+      "tag": "header",
+      "children": [
+        {
+          "tag": "nav",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "ul",
+                  "children": [
+                    {
+                      "tag": "li",
+                      "text": "Inicio"
+                    },
+                    {
+                      "tag": "li",
+                      "text": "Institución Dirección Logo, Lema, Mascota Misión, Visión, Valores Política de calidad Política de igualdad Laboral Correo Electrónico"
+                    },
+                    {
+                      "tag": "li",
+                      "text": "Oferta Académica Licenciado en Administración Ingeniero en Acuicultura Ingeniero en Administración Ingeniero en Pesqueriás Ingeniero Civil Ingeniero Industrial Maestria en Ciencias en Manejo de Zona Costera"
+                    },
+                    {
+                      "tag": "#text",
+                      "text": "<li class=\"nav-item dropdown\">\n            <a class=\"nav-link dropdown-toggle\" href=\"#\" id=\"navbarDropdownMenuLink\" role=\"button\" data-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\">\n                Organigrama\n            </a>\n            <div class=\"dropdown-menu\" aria-labelledby=\"navbarDropdownMenuLink\">\n                <a class=\"dropdown-item\" href=\"#\">Dirección</a>\n            </div>\n        </li>"
+                    },
+                    {
+                      "tag": "li",
+                      "text": "Alumnos Manual Selección Materias de MindBox Actividades complementarias Becas Nuevo Ingreso Nuevo Ingreso Posgrado Reinscripciones Residencas Profesionales Servicio social Titulación Servicios Escolares Calendario Oficial Guía Moodle Estudiantes"
+                    },
+                    {
+                      "tag": "li",
+                      "text": "Moodle Curso Propedeutico Lic. En Administración Ing. en Administración Ing. En Acuicultura Ing. Civil Ingeniería Industrial Maestría"
+                    },
+                    {
+                      "tag": "li",
+                      "text": "Servicios Egresados Vinculación con ITG Docentes Guía Moodle Docentes Procesos internos Calendario Interno Calificaciones Solicitar Servicio a Centro de Cómputo"
+                    },
+                    {
+                      "tag": "li",
+                      "text": "Referencias Ing. en Acuicultura Ing. en Administración Ing. Civil Ing. Industrial Lic. en Adminitración"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "nav",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "a",
+                  "text": "Listas 2021",
+                  "href": "https://itguaymas.edu.mx/uploads/listas2021.pdf"
+                },
+                {
+                  "tag": "p",
+                  "text": "|"
+                },
+                {
+                  "tag": "a",
+                  "text": "Mapa del Sitio",
+                  "href": "ayuda/mapa.php"
+                },
+                {
+                  "tag": "p",
+                  "text": "|"
+                },
+                {
+                  "tag": "a",
+                  "text": "MindBox",
+                  "href": "http://itguaymas.mindbox.app/"
+                },
+                {
+                  "tag": "p",
+                  "text": "|"
+                },
+                {
+                  "tag": "a",
+                  "text": "Correo Institucional",
+                  "href": "http://outlook.office.com/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "Content"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "h5",
+                          "text": "TECNM - Campus Guaymas"
+                        },
+                        {
+                          "tag": "p",
+                          "text": "En este plantel se apoya y fomenta la pluriculturalidad de los pueblos indígenas priorizando el respeto a sus usos y costumbres para la construcción de un México incluyente contenida en la Ley General de Cultura y Derechos Culturales"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "h5",
+                          "text": "Siguenos en facebook!"
+                        },
+                        {
+                          "tag": "a",
+                          "text": "Página Oficial",
+                          "href": "https://www.facebook.com/Tecnol%C3%B3gico-Nacional-de-M%C3%A9xico-Instituto-Tecnol%C3%B3gico-de-Guaymas-201510236554878/"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "a",
+              "text": "Previous",
+              "href": "#carouselExampleIndicators"
+            },
+            {
+              "tag": "a",
+              "text": "Next",
+              "href": "#carouselExampleIndicators"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "blockquote",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "Nuevo Ingreso",
+                      "href": "alumnos/nuevoingreso.php"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "blockquote",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "Reinscripción",
+                      "href": "alumnos/reinscripciones.php"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "blockquote",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "Titulación",
+                      "href": "alumnos/titulacion.php"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "blockquote",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "Egresados",
+                      "href": "servicios/egresados.php"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "h1",
+                  "text": "Avisos"
+                },
+                {
+                  "tag": "h1",
+                  "text": "Últimas Publicaciones"
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "blockquote",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "text": "Tecnológico Nacional de México Instituto Tecnológico de Guaymas",
+                          "href": "https://www.facebook.com/Tecnol%C3%B3gico-Nacional-de-M%C3%A9xico-Instituto-Tecnol%C3%B3gico-de-Guaymas-201510236554878"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "Footer"
+    },
+    {
+      "tag": "footer",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "Aviso de Privacidad",
+                      "href": "#"
+                    },
+                    {
+                      "tag": "p",
+                      "text": "/"
+                    },
+                    {
+                      "tag": "a",
+                      "text": "Admin",
+                      "href": "login.php"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "text": "Visitas: 385"
+                },
+                {
+                  "tag": "p",
+                  "text": "Av. Tecnológico km. 4 Sector Las Playitas, C.P. 85480 Guaymas, Sonora. Tel. (622) 221 53 67"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Inicio",
+      "href": "index.php"
+    },
+    {
+      "text": "Institución",
+      "href": "#"
+    },
+    {
+      "text": "Dirección",
+      "href": "institucion/direccion.php"
+    },
+    {
+      "text": "Logo, Lema, Mascota",
+      "href": "institucion/identidad.php"
+    },
+    {
+      "text": "Misión, Visión, Valores",
+      "href": "institucion/mvm.php"
+    },
+    {
+      "text": "Política de calidad",
+      "href": "institucion/politicadecalidad.php"
+    },
+    {
+      "text": "Política de igualdad Laboral",
+      "href": "institucion/politicadeigualdad.php"
+    },
+    {
+      "text": "Correo Electrónico",
+      "href": "http://portal.office.com/"
+    },
+    {
+      "text": "Oferta Académica",
+      "href": "#"
+    },
+    {
+      "text": "Licenciado en Administración",
+      "href": "oferta/la.php"
+    },
+    {
+      "text": "Ingeniero en Acuicultura",
+      "href": "oferta/iacu.php"
+    },
+    {
+      "text": "Ingeniero en Administración",
+      "href": "oferta/iamd.php"
+    },
+    {
+      "text": "Ingeniero en Pesqueriás",
+      "href": "oferta/ipes.php"
+    },
+    {
+      "text": "Ingeniero Civil",
+      "href": "oferta/iciv.php"
+    },
+    {
+      "text": "Ingeniero Industrial",
+      "href": "oferta/iind.php"
+    },
+    {
+      "text": "Maestria en Ciencias en Manejo de Zona Costera",
+      "href": "oferta/mmzc.php"
+    },
+    {
+      "text": "Alumnos",
+      "href": "#"
+    },
+    {
+      "text": "Manual Selección Materias de MindBox",
+      "href": "uploads/PROCESO DE SELECCION DE MATERIAS 2021-1.pdf"
+    },
+    {
+      "text": "Actividades complementarias",
+      "href": "alumnos/actividades.php"
+    },
+    {
+      "text": "Becas",
+      "href": "alumnos/becas.php"
+    },
+    {
+      "text": "Nuevo Ingreso",
+      "href": "alumnos/nuevoingreso.php"
+    },
+    {
+      "text": "Nuevo Ingreso Posgrado",
+      "href": "alumnos/nuevoingresoposgrado.php"
+    },
+    {
+      "text": "Reinscripciones",
+      "href": "alumnos/reinscripciones.php"
+    },
+    {
+      "text": "Residencas Profesionales",
+      "href": "alumnos/residencias.php"
+    },
+    {
+      "text": "Servicio social",
+      "href": "alumnos/serviciosocial.php"
+    },
+    {
+      "text": "Titulación",
+      "href": "alumnos/titulacion.php"
+    },
+    {
+      "text": "Servicios Escolares",
+      "href": "alumnos/serviciosescolares.php"
+    },
+    {
+      "text": "Calendario Oficial",
+      "href": "uploads/Calendario_Academico_Ciclo_Escolar_2020-2021.pdf"
+    },
+    {
+      "text": "Guía Moodle Estudiantes",
+      "href": "alumnos/moodleestudiantes.php"
+    },
+    {
+      "text": "Moodle",
+      "href": "#"
+    },
+    {
+      "text": "Curso Propedeutico",
+      "href": "http://187.243.249.26:2000/moodle/user/index.php?id=88"
+    },
+    {
+      "text": "Lic. En Administración",
+      "href": "http://187.243.249.26:2000/moodle/login/index.php"
+    },
+    {
+      "text": "Ing. en Administración",
+      "href": "http://187.243.249.26:2000/moodle/login/index.php"
+    },
+    {
+      "text": "Ing. En Acuicultura",
+      "href": "http://187.243.249.26:2001/moodle/login/index.php"
+    },
+    {
+      "text": "Ing. Civil",
+      "href": "http://187.243.249.26:2000/moodle/login/index.php"
+    },
+    {
+      "text": "Ingeniería Industrial",
+      "href": "http://187.243.249.26:2001/moodle/login/index.php"
+    },
+    {
+      "text": "Maestría",
+      "href": "http://187.243.249.26:2001/moodle/login/index.php"
+    },
+    {
+      "text": "Servicios",
+      "href": "#"
+    },
+    {
+      "text": "Egresados",
+      "href": "servicios/egresados.php"
+    },
+    {
+      "text": "Vinculación con ITG",
+      "href": "#"
+    },
+    {
+      "text": "Docentes",
+      "href": "#"
+    },
+    {
+      "text": "Guía Moodle Docentes",
+      "href": "servicios/moodledocentes.php"
+    },
+    {
+      "text": "Procesos internos",
+      "href": "#"
+    },
+    {
+      "text": "Calendario Interno",
+      "href": "uploads/TecNM Campus Guaymas - CALENDARIO 2020-2[2225].pdf"
+    },
+    {
+      "text": "Calificaciones",
+      "href": "http://itguaymas.edu.mx/calificaciones/loginCal.php"
+    },
+    {
+      "text": "Solicitar Servicio a Centro de Cómputo",
+      "href": "https://forms.office.com/Pages/ResponsePage.aspx?id=1nPLeT_4pkq9UYiWgdJuqw8RHzDk80JHkdaGZfjCBqlURUVZRTY0Q0pUTVRENERSOE5FOEVEQVpCNS4u"
+    },
+    {
+      "text": "Referencias",
+      "href": "#"
+    },
+    {
+      "text": "Ing. en Acuicultura",
+      "href": "uploads/REFERENCIAS_ING_ACUICULTURA.pdf"
+    },
+    {
+      "text": "Ing. en Administración",
+      "href": "uploads/REFERENCIAS_ING_ADMINISTRACION.pdf"
+    },
+    {
+      "text": "Ing. Civil",
+      "href": "uploads/REFERENCIAS_ING_CIVIL.pdf"
+    },
+    {
+      "text": "Ing. Industrial",
+      "href": "uploads/REFERENCIAS_ING_INDUSTRIAL.pdf"
+    },
+    {
+      "text": "Lic. en Adminitración",
+      "href": "uploads/REFERENCIAS_LIC_ADMINISTRACION.pdf"
+    },
+    {
+      "text": "Listas 2021",
+      "href": "https://itguaymas.edu.mx/uploads/listas2021.pdf"
+    },
+    {
+      "text": "Mapa del Sitio",
+      "href": "ayuda/mapa.php"
+    },
+    {
+      "text": "MindBox",
+      "href": "http://itguaymas.mindbox.app/"
+    },
+    {
+      "text": "Correo Institucional",
+      "href": "http://outlook.office.com/"
+    },
+    {
+      "text": "Página Oficial",
+      "href": "https://www.facebook.com/Tecnol%C3%B3gico-Nacional-de-M%C3%A9xico-Instituto-Tecnol%C3%B3gico-de-Guaymas-201510236554878/"
+    },
+    {
+      "text": "Previous",
+      "href": "#carouselExampleIndicators"
+    },
+    {
+      "text": "Next",
+      "href": "#carouselExampleIndicators"
+    },
+    {
+      "text": "Nuevo Ingreso",
+      "href": "alumnos/nuevoingreso.php"
+    },
+    {
+      "text": "Reinscripción",
+      "href": "alumnos/reinscripciones.php"
+    },
+    {
+      "text": "Titulación",
+      "href": "alumnos/titulacion.php"
+    },
+    {
+      "text": "Egresados",
+      "href": "servicios/egresados.php"
+    },
+    {
+      "text": "Tecnológico Nacional de México Instituto Tecnológico de Guaymas",
+      "href": "https://www.facebook.com/Tecnol%C3%B3gico-Nacional-de-M%C3%A9xico-Instituto-Tecnol%C3%B3gico-de-Guaymas-201510236554878"
+    },
+    {
+      "text": "Aviso de Privacidad",
+      "href": "#"
+    },
+    {
+      "text": "Admin",
+      "href": "login.php"
+    }
+  ],
+  "task_id": "instituto-tecnologico-de-sonora-unidad-guaymas__main__2021",
+  "university": "INSTITUTO TECNOLÓGICO DE SONORA UNIDAD GUAYMAS",
+  "site_type": "main",
+  "year": 2021,
+  "source_url": "https://web.archive.org/web/20211024083636/http://itguaymas.edu.mx/"
+}

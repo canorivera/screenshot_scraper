@@ -1,0 +1,21 @@
+{
+  "page_title": "",
+  "meta_description": "",
+  "full_text": "503 Service Unavailable No server is available to handle this request.",
+  "structure": [
+    {
+      "tag": "h1",
+      "text": "503 Service Unavailable"
+    },
+    {
+      "tag": "#text",
+      "text": "No server is available to handle this request."
+    }
+  ],
+  "links": [],
+  "task_id": "facultad-de-contaduria-y-administracion-extension-delicias-uach__main__2016",
+  "university": "FACULTAD DE CONTADURIA Y ADMINISTRACION EXTENSION DELICIAS UACH",
+  "site_type": "main",
+  "year": 2016,
+  "source_url": "https://web.archive.org/web/20161104200406/http://www.uach.mx:80/"
+}

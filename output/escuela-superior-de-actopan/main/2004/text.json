@@ -1,0 +1,59 @@
+{
+  "page_title": "Universidad Autónoma del Estado de Hidalgo",
+  "meta_description": "",
+  "full_text": "Universidad \n        Autónoma del Estado de Hidalgo. Teléfono (01771) 7172000. \n        Pachuca, Hidalgo, México. Derechos Reservados 2002 - 2003. Para \n      visualizar correctamente el sitio necesita descargar el player de flash. Se recomienda utilizar una área de pantalla de 800 x 600 pixeles.",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Universidad \n        Autónoma del Estado de Hidalgo. Teléfono (01771) 7172000. \n        Pachuca, Hidalgo, México. Derechos Reservados 2002 - 2003."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Para \n      visualizar correctamente el sitio necesita descargar el player de flash. Se recomienda utilizar una área de pantalla de 800 x 600 pixeles."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [],
+  "task_id": "escuela-superior-de-actopan__main__2004",
+  "university": "ESCUELA SUPERIOR DE ACTOPAN",
+  "site_type": "main",
+  "year": 2004,
+  "source_url": "https://web.archive.org/web/20041118121837/http://uaeh.edu.mx:80/"
+}

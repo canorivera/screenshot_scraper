@@ -1,0 +1,852 @@
+{
+  "page_title": "Preparatoria en Querétaro",
+  "meta_description": "Preparatoria líder en educación en Querétaro y reconocida como una institución de excelencia.",
+  "full_text": "Cargando la experiencia UCO Prepa... English CONTACTO NOTICIAS ATRACCIÓN DE TALENTO ADMISIONES PREPA UCO MODELO EDUCATIVO PLAN DE ESTUDIOS NOSOTROS MENSAJE DE BIENVENIDA GALERÍA USUARIOS HOME MENU HOME ADMISIONES USUARIOS ATRACCIÓN DE TALENTO PREPA UCO > MODELO EDUCATIVO > PLAN DE ESTUDIOS > NOSOTROS > MENSAJE DE BIENVENIDA > GALERÍA NOTICIAS SERVICIOS CAPE BIBLIOTECA SOPORTE TÉCNICO CALENDARIO / CRONOGRAMA DIRECTORIO En este portal encontrarás información de importancia para ti (avisos, cronograma, reglamento del estudiante…), podrás descargar tus recibos y consultar califiaciones. CALIFICACIONES, PAGOS Y CIRCULARES PAGO ONLINE UCO MAIL HOME ESTUDIANTES Y  PADRES A PHP Error was encountered Severity: Warning Message:  Invalid argument supplied for foreach() Filename: secciones/home.php Line Number: 210 ESTUDIANTES Y  PADRES UCO MAIL SERVICIOS CAPE SOPORTE TÉCNICO CALENDARIO / CRONOGRAMA DIRECTORIO CALIFICACIONES, PAGOS Y CIRCULARES PAGO ONLINE Docentes COMUNIDAD ACADÉMICA CALIFICACIONES, PAGOS Y CIRCULARES DOCENTES HOME COMUNIDAD ACADÉMICA CALIFICACIONES, PAGOS Y CIRCULARES A PHP Error was encountered Severity: Warning Message:  Invalid argument supplied for foreach() Filename: secciones/home.php Line Number: 373 A PHP Error was encountered Severity: Warning Message:  Invalid argument supplied for foreach() Filename: secciones/home.php Line Number: 385 A PHP Error was encountered Severity: Warning Message:  Invalid argument supplied for foreach() Filename: secciones/home.php Line Number: 398 A PHP Error was encountered Severity: Warning Message:  Invalid argument supplied for foreach() Filename: secciones/home.php Line Number: 412 UCO Prepa © 2014 Desarrollado por +Simple / Aviso de privacidad",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "p",
+          "text": "Cargando la experiencia UCO Prepa..."
+        }
+      ]
+    },
+    {
+      "tag": "nav",
+      "children": [
+        {
+          "tag": "section",
+          "children": [
+            {
+              "tag": "span",
+              "text": "English"
+            },
+            {
+              "tag": "a",
+              "text": "CONTACTO",
+              "href": "./contacto-preparatoria"
+            }
+          ]
+        },
+        {
+          "tag": "section",
+          "children": [
+            {
+              "tag": "ul",
+              "children": [
+                {
+                  "tag": "li",
+                  "text": "NOTICIAS"
+                },
+                {
+                  "tag": "li",
+                  "text": "ATRACCIÓN DE TALENTO"
+                },
+                {
+                  "tag": "li",
+                  "text": "ADMISIONES"
+                },
+                {
+                  "tag": "li",
+                  "text": "PREPA UCO MODELO EDUCATIVO PLAN DE ESTUDIOS NOSOTROS MENSAJE DE BIENVENIDA GALERÍA"
+                },
+                {
+                  "tag": "li",
+                  "text": "USUARIOS"
+                },
+                {
+                  "tag": "li",
+                  "text": "HOME"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "a",
+          "text": "MENU",
+          "href": "#"
+        },
+        {
+          "tag": "ul",
+          "children": [
+            {
+              "tag": "li",
+              "text": "HOME"
+            },
+            {
+              "tag": "li",
+              "text": "ADMISIONES"
+            },
+            {
+              "tag": "li",
+              "text": "USUARIOS"
+            },
+            {
+              "tag": "li",
+              "text": "ATRACCIÓN DE TALENTO"
+            },
+            {
+              "tag": "li",
+              "text": "PREPA UCO > MODELO EDUCATIVO > PLAN DE ESTUDIOS > NOSOTROS > MENSAJE DE BIENVENIDA > GALERÍA"
+            },
+            {
+              "tag": "li",
+              "text": "NOTICIAS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "ul",
+                      "children": [
+                        {
+                          "tag": "li",
+                          "text": "SERVICIOS CAPE BIBLIOTECA SOPORTE TÉCNICO"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "CALENDARIO / CRONOGRAMA",
+                      "href": "http://www.prepacontemporanea.edu.mx/prepa/calendario"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "DIRECTORIO",
+                      "href": "http://www.prepacontemporanea.edu.mx/directorio"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "En este portal encontrarás información de importancia para ti (avisos, cronograma, reglamento del estudiante…), podrás descargar tus recibos y consultar califiaciones.",
+                      "href": "http://148.244.224.14/uco_academico/web/controlescolar_test.php/"
+                    },
+                    {
+                      "tag": "span",
+                      "text": "CALIFICACIONES, PAGOS Y CIRCULARES"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "PAGO ONLINE",
+                      "href": "https://www.pagalaescuela.santander.com.mx/pagalaescuela/jsp/inicio.jsp"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "UCO MAIL",
+                      "href": "http://correo.prepauco.edu.mx/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "#text",
+                              "text": "HOME"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "#text",
+                              "text": "ESTUDIANTES Y  PADRES"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "h4",
+                              "text": "A PHP Error was encountered"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Severity: Warning"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Message:  Invalid argument supplied for foreach()"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Filename: secciones/home.php"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Line Number: 210"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "****************** estudiantes y docentes"
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "text": "ESTUDIANTES Y  PADRES"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "text": "UCO MAIL",
+                          "href": "http://correo.prepauco.edu.mx/"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "ul",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "text": "SERVICIOS CAPE SOPORTE TÉCNICO"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "text": "CALENDARIO / CRONOGRAMA",
+                          "href": "http://www.prepacontemporanea.edu.mx//prepa/calendario"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "text": "DIRECTORIO",
+                          "href": "http://www.prepacontemporanea.edu.mx/directorio"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "text": "CALIFICACIONES, PAGOS Y CIRCULARES",
+                          "href": "http://148.244.224.14/uco_academico/web/controlescolar_test.php/"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "text": "PAGO ONLINE",
+                          "href": "https://www.pagalaescuela.santander.com.mx/pagalaescuela/jsp/inicio.jsp"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "text": "Docentes"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "text": "COMUNIDAD ACADÉMICA",
+                          "href": "http://148.244.224.14/uco_academico/web/controlescolar_test.php/"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "text": "CALIFICACIONES, PAGOS Y CIRCULARES",
+                          "href": "http://148.244.224.14/uco_academico/web/controlescolar_test.php/"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "#text",
+              "text": "******************termina estudiantes"
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "#text",
+                              "text": "DOCENTES"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "#text",
+                              "text": "HOME"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "COMUNIDAD ACADÉMICA",
+                      "href": "http://www.prepacontemporanea.edu.mx/comunidadacademica/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "CALIFICACIONES, PAGOS Y CIRCULARES",
+                      "href": "http://148.244.224.14/uco_academico/web/controlescolar_test.php/"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "h4",
+                              "text": "A PHP Error was encountered"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Severity: Warning"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Message:  Invalid argument supplied for foreach()"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Filename: secciones/home.php"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Line Number: 373"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "h4",
+                              "text": "A PHP Error was encountered"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Severity: Warning"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Message:  Invalid argument supplied for foreach()"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Filename: secciones/home.php"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Line Number: 385"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "h4",
+                              "text": "A PHP Error was encountered"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Severity: Warning"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Message:  Invalid argument supplied for foreach()"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Filename: secciones/home.php"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Line Number: 398"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "h4",
+                              "text": "A PHP Error was encountered"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Severity: Warning"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Message:  Invalid argument supplied for foreach()"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Filename: secciones/home.php"
+                            },
+                            {
+                              "tag": "p",
+                              "text": "Line Number: 412"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "text": "UCO Prepa © 2014 Desarrollado por +Simple / Aviso de privacidad"
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "<div id=\"popup3\" style=\"display: none;\">\n                <div class=\"contpop\" style=\"width:120px; left:0px; top:110px; position:fixed;z-index:100;height:inherit; padding:0px;\">\n                    <div class=\"close3\" style=\"text-align:right; position:absolute; top15px; right:5px;\"><a href=\"#\" id=\"close3\"><img alt=\"\" src=\"http://www.prepacontemporanea.edu.mx/img/close.png\"/></a></div>\n                    <a target=\"_blank\" href=\"http://www.ihmexico.com\" class=\"imgpop\">\n                       <img alt=\"\" src=\"img/Banner-2.png\">\n                    </a>\n                    <div style=\"clear\"></div>\n                </div>\n</div>"
+    }
+  ],
+  "links": [
+    {
+      "text": "English",
+      "href": "http://www.prepacontemporanea.edu.mx/idioma/change/english/http:%7C%7Cwww.prepacontemporanea.edu.mx%7C "
+    },
+    {
+      "text": "CONTACTO",
+      "href": "./contacto-preparatoria"
+    },
+    {
+      "text": "NOTICIAS",
+      "href": "http://www.prepacontemporanea.edu.mx/noticias-prepa"
+    },
+    {
+      "text": "ATRACCIÓN DE TALENTO",
+      "href": "http://www.prepacontemporanea.edu.mx/atraccion-de-talento"
+    },
+    {
+      "text": "ADMISIONES",
+      "href": "http://www.prepacontemporanea.edu.mx/admision-prepa"
+    },
+    {
+      "text": "PREPA UCO",
+      "href": "#"
+    },
+    {
+      "text": "MODELO EDUCATIVO",
+      "href": "http://www.prepacontemporanea.edu.mx/preparatoria-queretaro"
+    },
+    {
+      "text": "PLAN DE ESTUDIOS",
+      "href": "http://www.prepacontemporanea.edu.mx/preparatoria-bilingue"
+    },
+    {
+      "text": "NOSOTROS",
+      "href": "http://www.prepacontemporanea.edu.mx/prepa-uco"
+    },
+    {
+      "text": "MENSAJE DE BIENVENIDA",
+      "href": "http://www.prepacontemporanea.edu.mx/mensaje"
+    },
+    {
+      "text": "GALERÍA",
+      "href": "http://www.prepacontemporanea.edu.mx/instalaciones-prepa"
+    },
+    {
+      "text": "HOME",
+      "href": "http://www.prepacontemporanea.edu.mx/"
+    },
+    {
+      "text": "MENU",
+      "href": "#"
+    },
+    {
+      "text": "HOME",
+      "href": "http://www.prepacontemporanea.edu.mx/"
+    },
+    {
+      "text": "ADMISIONES",
+      "href": "http://www.prepacontemporanea.edu.mx/admision-prepa"
+    },
+    {
+      "text": "USUARIOS",
+      "href": "http://www.prepacontemporanea.edu.mx/?usuarios=true"
+    },
+    {
+      "text": "ATRACCIÓN DE TALENTO",
+      "href": "http://www.prepacontemporanea.edu.mx/atraccion-de-talento"
+    },
+    {
+      "text": "PREPA UCO",
+      "href": "#"
+    },
+    {
+      "text": "> MODELO EDUCATIVO",
+      "href": "http://www.prepacontemporanea.edu.mx/preparatoria-queretaro"
+    },
+    {
+      "text": "> PLAN DE ESTUDIOS",
+      "href": "http://www.prepacontemporanea.edu.mx/preparatoria-bilingue"
+    },
+    {
+      "text": "> NOSOTROS",
+      "href": "http://www.prepacontemporanea.edu.mx/prepa-uco"
+    },
+    {
+      "text": "> MENSAJE DE BIENVENIDA",
+      "href": "http://www.prepacontemporanea.edu.mx/mensaje"
+    },
+    {
+      "text": "> GALERÍA",
+      "href": "http://www.prepacontemporanea.edu.mx/instalaciones-prepa"
+    },
+    {
+      "text": "NOTICIAS",
+      "href": "./noticias-prepa"
+    },
+    {
+      "text": "SERVICIOS",
+      "href": "#servicios"
+    },
+    {
+      "text": "CAPE",
+      "href": "http://www.prepacontemporanea.edu.mx/cape"
+    },
+    {
+      "text": "BIBLIOTECA",
+      "href": "http://www.prepacontemporanea.edu.mx/biblioteca-uco"
+    },
+    {
+      "text": "SOPORTE TÉCNICO",
+      "href": "http://www.prepacontemporanea.edu.mx/soporte"
+    },
+    {
+      "text": "CALENDARIO / CRONOGRAMA",
+      "href": "http://www.prepacontemporanea.edu.mx/prepa/calendario"
+    },
+    {
+      "text": "DIRECTORIO",
+      "href": "http://www.prepacontemporanea.edu.mx/directorio"
+    },
+    {
+      "text": "En este portal encontrarás información de importancia para ti (avisos, cronograma, reglamento del estudiante…), podrás descargar tus recibos y consultar califiaciones.",
+      "href": "http://148.244.224.14/uco_academico/web/controlescolar_test.php/"
+    },
+    {
+      "text": "CALIFICACIONES, PAGOS Y CIRCULARES",
+      "href": "http://148.244.224.14/uco_academico/web/controlescolar_test.php/"
+    },
+    {
+      "text": "PAGOONLINE",
+      "href": "https://www.pagalaescuela.santander.com.mx/pagalaescuela/jsp/inicio.jsp"
+    },
+    {
+      "text": "UCOMAIL",
+      "href": "http://correo.prepauco.edu.mx/"
+    },
+    {
+      "text": "UCOMAIL",
+      "href": "http://correo.prepauco.edu.mx/"
+    },
+    {
+      "text": "SERVICIOS",
+      "href": "#servicios"
+    },
+    {
+      "text": "CAPE",
+      "href": "http://www.prepacontemporanea.edu.mx/cape"
+    },
+    {
+      "text": "SOPORTE TÉCNICO",
+      "href": "http://www.prepacontemporanea.edu.mx/soporte"
+    },
+    {
+      "text": "CALENDARIO / CRONOGRAMA",
+      "href": "http://www.prepacontemporanea.edu.mx//prepa/calendario"
+    },
+    {
+      "text": "DIRECTORIO",
+      "href": "http://www.prepacontemporanea.edu.mx/directorio"
+    },
+    {
+      "text": "CALIFICACIONES, PAGOS Y CIRCULARES",
+      "href": "http://148.244.224.14/uco_academico/web/controlescolar_test.php/"
+    },
+    {
+      "text": "PAGOONLINE",
+      "href": "https://www.pagalaescuela.santander.com.mx/pagalaescuela/jsp/inicio.jsp"
+    },
+    {
+      "text": "COMUNIDAD ACADÉMICA",
+      "href": "http://148.244.224.14/uco_academico/web/controlescolar_test.php/"
+    },
+    {
+      "text": "CALIFICACIONES, PAGOS Y CIRCULARES",
+      "href": "http://148.244.224.14/uco_academico/web/controlescolar_test.php/"
+    },
+    {
+      "text": "COMUNIDAD ACADÉMICA",
+      "href": "http://www.prepacontemporanea.edu.mx/comunidadacademica/"
+    },
+    {
+      "text": "CALIFICACIONES, PAGOS Y CIRCULARES",
+      "href": "http://148.244.224.14/uco_academico/web/controlescolar_test.php/"
+    },
+    {
+      "text": "+Simple",
+      "href": "http://www.massimple.mx/"
+    },
+    {
+      "text": "/ Aviso de privacidad",
+      "href": "http://www.prepacontemporanea.edu.mx/descargas/avisoprivacidad.pdf"
+    }
+  ],
+  "task_id": "universidad-contemporanea__main__2018",
+  "university": "UNIVERSIDAD CONTEMPORANEA",
+  "site_type": "main",
+  "year": 2018,
+  "source_url": "https://web.archive.org/web/20181224012221/http://prepacontemporanea.edu.mx/"
+}

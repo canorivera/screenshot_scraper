@@ -1,0 +1,19 @@
+# Scrape all universities, 2000-2026, 4 workers, patient mode, main_urls
+python main.py scrape --config universities_main_urls.json -o output -w 4 --main-only --patient
+
+python main.py scrape --config universities_main_urls_TEST.json -o output -w 4 --main-only --patient --image-wait 20 --page-timeout 120
+
+# Scrape specific universities
+python main.py scrape --config universities_main_urls.json --universities "UNAM" "ITESM"
+
+# Check progress
+python main.py status -o output
+
+# Export all results to JSON
+python main.py export -o output -f results.json
+
+# Re-run: automatically skips completed, retries failed
+python main.py scrape --config universities_main_urls.json -o output
+
+# Also retry URLs that had no Wayback snapshot last time
+python main.py scrape --config universities_main_urls.json -o output --retry-no-snapshot

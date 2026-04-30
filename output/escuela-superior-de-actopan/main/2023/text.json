@@ -1,0 +1,530 @@
+{
+  "page_title": "Universidad Autónoma del Estado de Hidalgo :: UAEH",
+  "meta_description": "La Universidad Autónoma del Estado de Hidalgo (UAEH) es una de las mejores universidades de México. Como Institución Pública tiene un compromiso con su entorno y con la familia humana de la sociedad global. Para nosotros la educación con calidad y excelencia es un derecho fundamental y un bien público que pertenece a todas las personas",
+  "full_text": "Noticias Ver más Conoce nuestra Oferta Educativa Convocatorias Ver más Eventos Ver más Avisos Ver más Institutos Centros de excelencia en investigación y formación\n\t\t\t\t\t\t\t\t\t\t\t\tespecializada en diversas disciplinas. Aquí, el\n\t\t\t\t\t\t\t\t\t\t\t\testudiantado tiene la oportunidad de desarrollar\n\t\t\t\t\t\t\t\t\t\t\t\thabilidades técnicas y profesionales de vanguardia, bajo\n\t\t\t\t\t\t\t\t\t\t\t\tla tutela de destacadas y destacados académicos e\n\t\t\t\t\t\t\t\t\t\t\t\tinvestigadores. Los institutos ofrecen programas\n\t\t\t\t\t\t\t\t\t\t\t\tacadémicos innovadores que se adaptan a las necesidades\n\t\t\t\t\t\t\t\t\t\t\t\tdel mercado laboral y fomentan el espíritu emprendedor. Institutos Escuelas Superiores Brindan una educación integral y de calidad en diversas\n\t\t\t\t\t\t\t\t\t\t\t\táreas del conocimiento. Las y los estudiantes adquieren\n\t\t\t\t\t\t\t\t\t\t\t\tuna formación académica sólida y multidisciplinaria,\n\t\t\t\t\t\t\t\t\t\t\t\tcomplementada con actividades culturales y deportivas\n\t\t\t\t\t\t\t\t\t\t\t\tque enriquecen su desarrollo personal. Las Escuelas\n\t\t\t\t\t\t\t\t\t\t\t\tSuperiores fomentan la interacción entre docentes y\n\t\t\t\t\t\t\t\t\t\t\t\talumnado, creando un ambiente propicio para el\n\t\t\t\t\t\t\t\t\t\t\t\taprendizaje y el crecimiento académico. Escuelas Superiores Preparatorias Ofrecen una educación de nivel medio superior enfocada\n\t\t\t\t\t\t\t\t\t\t\t\ten la formación integral de las y los estudiantes. Aquí,\n\t\t\t\t\t\t\t\t\t\t\t\tlos jóvenes se preparan para enfrentar los retos\n\t\t\t\t\t\t\t\t\t\t\t\tuniversitarios y profesionales, desarrollando\n\t\t\t\t\t\t\t\t\t\t\t\thabilidades críticas y analíticas. Las Preparatorias\n\t\t\t\t\t\t\t\t\t\t\t\tpromueven una cultura de respeto, inclusión y\n\t\t\t\t\t\t\t\t\t\t\t\tresponsabilidad social, para ser comprometidos y en la\n\t\t\t\t\t\t\t\t\t\t\t\tsociedad. Preparatorias Historias de Éxito VII edición del Concurso Nacional de Edificios de Palitos de Madera en Mesa Vibradora Aline Islas Hernández Movilidad Académica Internacional Valeria López Moctezuma Reunión Latinoamericana de Educación Matemática Irving Axel Rodríguez Márquez Ver más historias",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "#text",
+          "text": "MENU 1"
+        },
+        {
+          "tag": "#text",
+          "text": "FIN MENU 1"
+        },
+        {
+          "tag": "#text",
+          "text": "MENU 2"
+        },
+        {
+          "tag": "#text",
+          "text": "END MENU 2"
+        },
+        {
+          "tag": "#text",
+          "text": "SLIDER"
+        },
+        {
+          "tag": "#text",
+          "text": "END SLIDER"
+        },
+        {
+          "tag": "#text",
+          "text": "Noticias"
+        },
+        {
+          "tag": "section",
+          "children": [
+            {
+              "tag": "header",
+              "children": [
+                {
+                  "tag": "h2",
+                  "text": "Noticias"
+                }
+              ]
+            },
+            {
+              "tag": "a",
+              "text": "Ver más",
+              "href": "noticias/"
+            }
+          ]
+        },
+        {
+          "tag": "#text",
+          "text": "FIN Noticias"
+        },
+        {
+          "tag": "#text",
+          "text": "Discover UAEH"
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "h3",
+                  "text": "Conoce nuestra Oferta Educativa"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "#text",
+          "text": "FIN Discover UAEH"
+        },
+        {
+          "tag": "#text",
+          "text": "Avisos, Convocatorias, Eventos"
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "h2",
+                                  "text": "Convocatorias"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Ver más",
+                              "href": "https://web2.uaeh.edu.mx/convocatorias"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "h2",
+                                  "text": "Eventos"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Ver más",
+                              "href": "https://web2.uaeh.edu.mx/eventos"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "h2",
+                              "text": "Avisos"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "text": "Ver más",
+                              "href": "https://web2.uaeh.edu.mx/avisos"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "#text",
+          "text": "Campus"
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "header",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "h2",
+                                      "text": "Institutos"
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "p",
+                                          "text": "Centros de excelencia en investigación y formación\n\t\t\t\t\t\t\t\t\t\t\t\tespecializada en diversas disciplinas. Aquí, el\n\t\t\t\t\t\t\t\t\t\t\t\testudiantado tiene la oportunidad de desarrollar\n\t\t\t\t\t\t\t\t\t\t\t\thabilidades técnicas y profesionales de vanguardia, bajo\n\t\t\t\t\t\t\t\t\t\t\t\tla tutela de destacadas y destacados académicos e\n\t\t\t\t\t\t\t\t\t\t\t\tinvestigadores. Los institutos ofrecen programas\n\t\t\t\t\t\t\t\t\t\t\t\tacadémicos innovadores que se adaptan a las necesidades\n\t\t\t\t\t\t\t\t\t\t\t\tdel mercado laboral y fomentan el espíritu emprendedor."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "label",
+              "text": "Institutos"
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "header",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "h2",
+                                      "text": "Escuelas Superiores"
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "p",
+                                          "text": "Brindan una educación integral y de calidad en diversas\n\t\t\t\t\t\t\t\t\t\t\t\táreas del conocimiento. Las y los estudiantes adquieren\n\t\t\t\t\t\t\t\t\t\t\t\tuna formación académica sólida y multidisciplinaria,\n\t\t\t\t\t\t\t\t\t\t\t\tcomplementada con actividades culturales y deportivas\n\t\t\t\t\t\t\t\t\t\t\t\tque enriquecen su desarrollo personal. Las Escuelas\n\t\t\t\t\t\t\t\t\t\t\t\tSuperiores fomentan la interacción entre docentes y\n\t\t\t\t\t\t\t\t\t\t\t\talumnado, creando un ambiente propicio para el\n\t\t\t\t\t\t\t\t\t\t\t\taprendizaje y el crecimiento académico."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "label",
+              "text": "Escuelas Superiores"
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "header",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "children": [
+                                    {
+                                      "tag": "h2",
+                                      "text": "Preparatorias"
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "children": [
+                                        {
+                                          "tag": "p",
+                                          "text": "Ofrecen una educación de nivel medio superior enfocada\n\t\t\t\t\t\t\t\t\t\t\t\ten la formación integral de las y los estudiantes. Aquí,\n\t\t\t\t\t\t\t\t\t\t\t\tlos jóvenes se preparan para enfrentar los retos\n\t\t\t\t\t\t\t\t\t\t\t\tuniversitarios y profesionales, desarrollando\n\t\t\t\t\t\t\t\t\t\t\t\thabilidades críticas y analíticas. Las Preparatorias\n\t\t\t\t\t\t\t\t\t\t\t\tpromueven una cultura de respeto, inclusión y\n\t\t\t\t\t\t\t\t\t\t\t\tresponsabilidad social, para ser comprometidos y en la\n\t\t\t\t\t\t\t\t\t\t\t\tsociedad."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "label",
+              "text": "Preparatorias"
+            }
+          ]
+        },
+        {
+          "tag": "#text",
+          "text": "Historias, Exitos"
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "header",
+              "children": [
+                {
+                  "tag": "h2",
+                  "text": "Historias de Éxito"
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "#text",
+                  "text": "Historia - 1"
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "text": "VII edición del Concurso Nacional de Edificios de Palitos de Madera en Mesa Vibradora Aline Islas Hernández",
+                              "href": "https://youtu.be/NibDFbs-urg?loop=1"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "#text",
+                  "text": "Historia - 2"
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "text": "Movilidad Académica Internacional Valeria López Moctezuma",
+                              "href": "https://youtu.be/YvyB2Yj9XDI?loop=1"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "#text",
+                  "text": "Historia - 3"
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "text": "Reunión Latinoamericana de Educación Matemática Irving Axel Rodríguez Márquez",
+                              "href": "https://youtu.be/z2poRVuCtxU?loop=1"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "a",
+                  "text": "Ver más historias",
+                  "href": "https://web2.uaeh.edu.mx/historias_exito/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "#text",
+          "text": "FIN Historias, Exitos"
+        },
+        {
+          "tag": "#text",
+          "text": "Reconocimientos"
+        },
+        {
+          "tag": "#text",
+          "text": "<section id=\"reconocimientos\">\n\t\t\t\t<header class=\"major\">\n\t\t\t\t  <h2>Reconocimientos</h2>\n\t\t\t\t</header>\t\t\t\t\n\t\t\t\t<div class=\"\" id=\"slider-reconocimientos\"></div>\n\t\t\t</section>"
+        },
+        {
+          "tag": "#text",
+          "text": "---- video UAEH ---"
+        },
+        {
+          "tag": "#text",
+          "text": "---- FIN video UAEH ---"
+        },
+        {
+          "tag": "#text",
+          "text": "Logros"
+        },
+        {
+          "tag": "#text",
+          "text": "<div id=\"content-logros\"></div>"
+        },
+        {
+          "tag": "#text",
+          "text": "FIN Logros"
+        },
+        {
+          "tag": "#text",
+          "text": "Logros"
+        },
+        {
+          "tag": "#text",
+          "text": "FIN Logros"
+        },
+        {
+          "tag": "#text",
+          "text": "Social Media Flotante"
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "LOGROS"
+    },
+    {
+      "tag": "#text",
+      "text": "Font Awesome"
+    }
+  ],
+  "links": [
+    {
+      "text": "Ver más",
+      "href": "noticias/"
+    },
+    {
+      "text": "Ver más",
+      "href": "https://web2.uaeh.edu.mx/convocatorias"
+    },
+    {
+      "text": "Ver más",
+      "href": "https://web2.uaeh.edu.mx/eventos"
+    },
+    {
+      "text": "Ver más",
+      "href": "https://web2.uaeh.edu.mx/avisos"
+    },
+    {
+      "text": "VII edición del Concurso Nacional de Edificios de Palitos de Madera en Mesa VibradoraAline Islas Hernández",
+      "href": "https://youtu.be/NibDFbs-urg?loop=1"
+    },
+    {
+      "text": "Movilidad Académica InternacionalValeria López Moctezuma",
+      "href": "https://youtu.be/YvyB2Yj9XDI?loop=1"
+    },
+    {
+      "text": "Reunión Latinoamericana de Educación MatemáticaIrving Axel Rodríguez Márquez",
+      "href": "https://youtu.be/z2poRVuCtxU?loop=1"
+    },
+    {
+      "text": "Ver más historias",
+      "href": "https://web2.uaeh.edu.mx/historias_exito/"
+    }
+  ],
+  "task_id": "escuela-superior-de-actopan__main__2023",
+  "university": "ESCUELA SUPERIOR DE ACTOPAN",
+  "site_type": "main",
+  "year": 2023,
+  "source_url": "https://web.archive.org/web/20231102125847/http://uaeh.edu.mx/"
+}

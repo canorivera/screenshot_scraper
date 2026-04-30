@@ -1,0 +1,596 @@
+[
+  {
+    "name": "ESCUELA DE CIENCIAS SOCIALES UNIVERSIDAD KINO",
+    "estado": "SONORA",
+    "main_url": "https://site.unikino.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD DEL VALLE DE MÉXICO - CAMPUS UNO HERMOSILLO",
+    "estado": "SONORA",
+    "main_url": "https://uvm.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIDAD ACADÉMICA DE ODONTOLOGÍA",
+    "estado": "ZACATECAS",
+    "main_url": "https://odontologia.uaz.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD VASCO DE QUIROGA - CAMPUS SANTA MARÍA",
+    "estado": "MICHOACÁN",
+    "main_url": "https://www.uvaq.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD INSURGENTES PLANTEL LEON",
+    "estado": "GUANAJUATO",
+    "main_url": "https://universidadinsurgentes.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "CENTRO MARISTA DE ESTUDIOS SUPERIORES",
+    "estado": "YUCATÁN",
+    "main_url": "https://www.marista.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO DE CIENCIAS Y ESTUDIOS SUPERIORES DE TAMAULIPAS CAMPUS MATAMOROS 2001",
+    "estado": "TAMAULIPAS",
+    "main_url": "https://www.icest.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD INSUCO",
+    "estado": "NUEVO LEÓN",
+    "main_url": "https://www.insuco.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD DE EDUCACIÓN PRODUCTIVA S.C.",
+    "estado": "SAN LUIS POTOSÍ",
+    "main_url": "https://udep.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "CENTRO INTERNACIONAL DE ESTUDIOS SUPERIORES DE MORELOS",
+    "estado": "MORELOS",
+    "main_url": "https://ciesm.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "CENTRO UNIVERSITARIO GRUPO SOL, PLANTEL CUAUHTEMOC",
+    "estado": "CIUDAD DE MÉXICO",
+    "main_url": "https://www.ucugs.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "DIVISION DE CIENCIAS DE LA SALUD UDEM",
+    "estado": "NUEVO LEÓN",
+    "main_url": "https://www.udem.edu.mx/es",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD AUTÓNOMA DE DURANGO CAMPUS ZACATECAS",
+    "estado": "ZACATECAS",
+    "main_url": "https://uadlobos.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIDAD ACADEMICA MULTIDISCIPLINARIA ZONA MEDIA",
+    "estado": "SAN LUIS POTOSÍ",
+    "main_url": "https://zonamedia.uaslp.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD LA SALLE NOROESTE, A.C. CAMPUS OBREGON",
+    "estado": "SONORA",
+    "main_url": "https://www.lasallenoroeste.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD MESOAMERICANA - CAMPUS OAXACA",
+    "estado": "OAXACA",
+    "main_url": "https://lameso.edu.mx/oaxaca/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD TEC MILENIO LAGUNA",
+    "estado": "COAHUILA",
+    "main_url": "https://www.tecmilenio.mx/es",
+    "programs": []
+  },
+  {
+    "name": "FACULTAD DE HUMANIDADES CAMPUS VI",
+    "estado": "CHIAPAS",
+    "main_url": "https://www.humanidades.unach.mx/",
+    "programs": []
+  },
+  {
+    "name": "FACULTAD DE INGENIERÍA",
+    "estado": "CAMPECHE",
+    "main_url": "https://fi.uacam.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD PRIVADA DEL ESTADO DE MÉXICO - PLANTEL ECATEPEC",
+    "estado": "MÉXICO",
+    "main_url": "https://www.upemex.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD DE LA SALLE BAJIO",
+    "estado": "GUANAJUATO",
+    "main_url": "https://www.lasallebajio.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD INSURGENTES - PLANTEL VÍA MORELOS",
+    "estado": "MÉXICO",
+    "main_url": "https://universidadinsurgentes.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO TECNOLÓGICO DE CIUDAD ALTAMIRANO",
+    "estado": "GUERRERO",
+    "main_url": "http://sii.italtamirano.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO TECNOLÓGICO Y DE ESTUDIOS SUPERIORES DE MONTERREY - CAMPUS MONTERREY",
+    "estado": "NUEVO LEÓN",
+    "main_url": "https://tec.mx/es",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO TECNOLOGICO DE HUEJUTLA",
+    "estado": "HIDALGO",
+    "main_url": "https://huejutla.tecnm.mx/",
+    "programs": []
+  },
+  {
+    "name": "ESCUELA DE CIENCIAS SOCIALES Y HUMANIDADES",
+    "estado": "PUEBLA",
+    "main_url": "https://secihti.puebla.gob.mx/",
+    "programs": []
+  },
+  {
+    "name": "ISNTITUTO TECNOLÓGICO SUPERIOR DE URUAPAN",
+    "estado": "MICHOACÁN",
+    "main_url": "https://tecuruapan.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "FACULTAD DE DISEÑO",
+    "estado": "MORELOS",
+    "main_url": "https://diseno.uaem.mx/",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO TECNOLÓGICO AUTÓNOMO DE MÉXICO",
+    "estado": "CIUDAD DE MÉXICO",
+    "main_url": "https://www.itam.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD DEL VALLE DE ATEMAJAC PLANTEL ZAMORA",
+    "estado": "MICHOACÁN",
+    "main_url": "https://www.univa.mx/",
+    "programs": []
+  },
+  {
+    "name": "CENTRO UNIVERSITARIO DE TLAJOMULCO",
+    "estado": "JALISCO",
+    "main_url": "https://cutlajomulco.udg.mx/",
+    "programs": []
+  },
+  {
+    "name": "UAM IZTAPALAPA CIENCIAS BASICAS E INGENIERIA",
+    "estado": "CIUDAD DE MÉXICO",
+    "main_url": "https://www.iztapalapa.uam.mx/",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO TECNOLOGICO DE AGUA PRIETA",
+    "estado": "SONORA",
+    "main_url": "https://aguaprieta.tecnm.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD TEC MILENIO, PLANTEL LAS TORRES",
+    "estado": "NUEVO LEÓN",
+    "main_url": "https://www.tecmilenio.mx/es",
+    "programs": []
+  },
+  {
+    "name": "FACULTAD DE INGENIERIA INDUSTRIAL MECANICA ELECTRICA",
+    "estado": "TAMAULIPAS",
+    "main_url": "https://www.umavictoria.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD DE LA SALUD DEL ESTADO DE MÉXICO, S.C.",
+    "estado": "MÉXICO",
+    "main_url": "https://unsea.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD CONTEMPORANEA DE LAS AMÉRICAS",
+    "estado": "MICHOACÁN",
+    "main_url": "https://unicla.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD DEL VALLE DE MÉXICO - CAMPUS MÉRIDA",
+    "estado": "YUCATÁN",
+    "main_url": "https://uvm.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD PANAMERICANA CAMPUS GUADALAJARA",
+    "estado": "JALISCO",
+    "main_url": "https://mkt.up.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "FACULTAD DE ECONOMÍA INTERNACIONAL UACH",
+    "estado": "CHIHUAHUA",
+    "main_url": "http://www.eei.uach.mx/",
+    "programs": []
+  },
+  {
+    "name": "CENTRO UNIVERSITARIO UAEM VALLE DE MÉXICO",
+    "estado": "MÉXICO",
+    "main_url": "https://www.uaemex.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD AUTÓNOMA DE OCCIDENTE - UNIDAD MAZATLÁN",
+    "estado": "SINALOA",
+    "main_url": "https://uadeo.mx/mazatlan/",
+    "programs": []
+  },
+  {
+    "name": "UTM FACULTAD DE ADMINISTRACIÓN Y CIENCIAS SOCIALES",
+    "estado": "CIUDAD DE MÉXICO",
+    "main_url": "https://www.utmerida.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO DE ESTUDIOS SUPERIORES DE LA SIERRA, PLANTEL TEZIUTLÁN",
+    "estado": "PUEBLA",
+    "main_url": "https://ies.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD DE ECATEPEC PLANTEL VIA MORELOS",
+    "estado": "MÉXICO",
+    "main_url": "https://uecatepec.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "FACULTAD DE INGENIERIA MECANICA Y ELECTRICA U.A.N.L.",
+    "estado": "NUEVO LEÓN",
+    "main_url": "https://www.fime.uanl.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD DEL VALLE DE MEXICO PLANTEL LOMAS VERDES",
+    "estado": "MÉXICO",
+    "main_url": "https://uvm.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD DEL VALLE DE MÉXICO CAMPUS VILLAHERMOSA",
+    "estado": "TABASCO",
+    "main_url": "https://uvm.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD MUNDO MAYA - CAMPUS VILLAHERMOSA",
+    "estado": "TABASCO",
+    "main_url": "http://www.universidadmundomaya.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO TECNOLOGICO DE ESTUDIOS SUPERIORES DE MONTERREY CAMPUS SAN LUIS POTOSI",
+    "estado": "SAN LUIS POTOSÍ",
+    "main_url": "https://tec.mx/es",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD AUTONOMA DE DURANGO",
+    "estado": "SINALOA",
+    "main_url": "https://uadlobos.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD AUTÓNOMA DEL ESTADO DE QUINTANA ROO - CAMPUS PLAYA DEL CARMEN",
+    "estado": "QUINTANA ROO",
+    "main_url": "https://www.uqroo.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD AUTONOMA DE DURANGO EXTENSION GOMEZ PALACIO",
+    "estado": "DURANGO",
+    "main_url": "https://uadlobos.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD INSURGENTES PLANTEL TOLUCA",
+    "estado": "MÉXICO",
+    "main_url": "https://universidadinsurgentes.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "FACULTAD DE CONTADURIA Y ADMINISTRACION EXTENSION DELICIAS UACH",
+    "estado": "CHIHUAHUA",
+    "main_url": "https://uach.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD DEL VALLE DE MEXICO CAMPUS TOLUCA",
+    "estado": "MÉXICO",
+    "main_url": "https://uvm.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD DEL SUR",
+    "estado": "CHIAPAS",
+    "main_url": "https://universidaddelsur.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD TECNOLOGICA DE LA MIXTECA",
+    "estado": "OAXACA",
+    "main_url": "https://www.economia.gob.mx/datamexico/es/profile/institution/universidad-tecnologica-de-la-mixteca",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO TECNOLÓGICO DE SONORA UNIDAD GUAYMAS",
+    "estado": "SONORA",
+    "main_url": "https://itguaymas.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD AUTÓNOMA DE LA CIUDAD DE MÉXICO, PLANTEL SAN LORENZO TEZONCO",
+    "estado": "CIUDAD DE MÉXICO",
+    "main_url": "https://uacm.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD CUAUHTEMOC PLANTEL GUADALAJARA",
+    "estado": "JALISCO",
+    "main_url": "https://www.ucg.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD TECNOLÓGICA DE TECAMACHALCO",
+    "estado": "PUEBLA",
+    "main_url": "https://uttecam.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD FILADELFIA DE MEXICO",
+    "estado": "VERACRUZ",
+    "main_url": "https://universidadfiladelfia.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO TECOMENSE DE ESTUDIOS SUPERIORES LIC. BENITO JUÁREZ - TECOMÁN",
+    "estado": "COLIMA",
+    "main_url": "https://ibj.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD DE IXTLAHUACA CUI A. C.",
+    "estado": "MÉXICO",
+    "main_url": "https://www.uicui.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UAIM UNIDAD DE ATENCION VIRTUAL",
+    "estado": "SINALOA",
+    "main_url": "https://aulavirtual.uaim.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO TECNOLÓGICO DE SONORA UNIDAD NAVOJOA",
+    "estado": "SONORA",
+    "main_url": "https://www.itson.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIDAD ACADEMICA DE CIENCIAS ADMINISTRATIVAS CONTABLES",
+    "estado": "GUERRERO",
+    "main_url": "https://www.fca.uagro.mx/",
+    "programs": []
+  },
+  {
+    "name": "ESCUELA DE INGENIERÍA",
+    "estado": "PUEBLA",
+    "main_url": "http://www.iesi.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "DEPTO DE CONTADURIA Y FINANZAS ITSON",
+    "estado": "SONORA",
+    "main_url": "https://www.itson.mx/",
+    "programs": []
+  },
+  {
+    "name": "CENTRO EDUCATIVO JOSE DOLORES RODRIGUEZ TAMAYO",
+    "estado": "YUCATÁN",
+    "main_url": "https://merida.cert.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD MONTRER",
+    "estado": "MICHOACÁN",
+    "main_url": "https://unimontrer.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO TECNOLOGICO DE CIUDAD MADERO",
+    "estado": "TAMAULIPAS",
+    "main_url": "http://itcm.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "ESCUELA SUPERIOR DE MÚSICA",
+    "estado": "SINALOA",
+    "main_url": "https://retys.sinaloa.gob.mx/Portal/CatalogoTramites/Consulta?Tramite=MgAwADQAMwAzAA==",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO DE EDUCACIÓN MEDIA Y SUPERIOR MA ESTHER ZUNO DE ECHEVERRÍA",
+    "estado": "COAHUILA",
+    "main_url": "https://meze.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD ESTATAL DE SONORA UNIDAD ACADEMICA MAGDALENA",
+    "estado": "SONORA",
+    "main_url": "https://ues.sonora.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD DEL VALLE DE MEXICO CAMPUS VILLAHERMOSA",
+    "estado": "TABASCO",
+    "main_url": "https://uvm.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD CONTINENTE AMÉRICANO",
+    "estado": "GUANAJUATO",
+    "main_url": "https://www.uca.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD CUAUHTÉMOC, PLANTEL QUERÉTARO",
+    "estado": "QUERÉTARO",
+    "main_url": "https://uc.ucq.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIDAD ACADEMICA DE ECONOMIA",
+    "estado": "NAYARIT",
+    "main_url": "https://www.uan.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO UNIVERSITARIO DEL CENTRO DE MEXICO CAMPUS IRAPUATO",
+    "estado": "GUANAJUATO",
+    "main_url": "https://irapuato.tecnm.mx/",
+    "programs": []
+  },
+  {
+    "name": "DEPARTAMENTO DE NEGOCIOS",
+    "estado": "PUEBLA",
+    "main_url": "https://www.iberopuebla.mx/departamentos/negocios",
+    "programs": []
+  },
+  {
+    "name": "TECNOLÓGICO UNIVERSITARIO TUXTLA",
+    "estado": "CHIAPAS",
+    "main_url": "https://moodle.tutuxtla.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD DEL VALLE DE MEXICO",
+    "estado": "AGUASCALIENTES",
+    "main_url": "https://uvm.mx/",
+    "programs": []
+  },
+  {
+    "name": "CENTRO DIDÁCTICO DCM A.C.",
+    "estado": "DURANGO",
+    "main_url": "https://universidades.estudia.com.mx/u10205-centro-didactico-dcm.html",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD DE SOTAVENTO",
+    "estado": "TABASCO",
+    "main_url": "https://us.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO DE ESTUDIOS SUPERIORES DE CHIAPAS - PLANTEL TAPACHULA",
+    "estado": "CHIAPAS",
+    "main_url": "https://ieschtapachula.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD VIZCAYA DE LAS AMÉRICAS - CAMPUS MÉRIDA",
+    "estado": "YUCATÁN",
+    "main_url": "https://uva.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UPA ESCUELA DE INGENIERÍA",
+    "estado": "CIUDAD DE MÉXICO",
+    "main_url": "https://www.upapnl.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "ESCUELA SUPERIOR DE ACTOPAN",
+    "estado": "HIDALGO",
+    "main_url": "https://www.uaeh.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD POPULAR AUTONOMA DEL ESTADO DE PUEBLA",
+    "estado": "PUEBLA",
+    "main_url": "https://www.upaep.mx/",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD TECNOLOGICA DE MEXICO",
+    "estado": "JALISCO",
+    "main_url": "https://www.unitec.mx/",
+    "programs": []
+  },
+  {
+    "name": "UDEFA ESCUELA MILITAR DE INGENIEROS",
+    "estado": "CIUDAD DE MÉXICO",
+    "main_url": "https://www.gob.mx/defensa/acciones-y-programas/escuela-militar-de-ingenieros",
+    "programs": []
+  },
+  {
+    "name": "UNIVERSIDAD CONTEMPORANEA",
+    "estado": "QUERÉTARO",
+    "main_url": "https://www.prepacontemporanea.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO TECNOLOGICO SUPERIOR DE COATZACOALCOS",
+    "estado": "VERACRUZ",
+    "main_url": "https://itesco.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "CENTRO DE ESTUDIOS SUPERIORES FRANCÉS MEXICANO",
+    "estado": "CIUDAD DE MÉXICO",
+    "main_url": "https://www.lfm.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "CENTRO EDUCATIVO LA CONCORDIA",
+    "estado": "MÉXICO",
+    "main_url": "https://www.colegioconcordia.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "ISU INSTITUTO SUIZO",
+    "estado": "PUEBLA",
+    "main_url": "https://isu.edu.mx/",
+    "programs": []
+  },
+  {
+    "name": "INSTITUTO TECNOLÓGICO DE ESTUDIOS SUPERIORES DE LOS CABOS",
+    "estado": "BAJA CALIFORNIA SUR",
+    "main_url": "https://www.itesloscabos.edu.mx/inicio/",
+    "programs": []
+  }
+]

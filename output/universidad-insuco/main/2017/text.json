@@ -1,0 +1,926 @@
+{
+  "page_title": "INSUCO",
+  "meta_description": "",
+  "full_text": "Chat en Vivo Becas e Inscripciones Servicios al Alumno Contacto Insuco en Línea Licenciaturas Ingenierías Preparatorias Diplomados Becas e Inscripciones Facturación Servicios Escolares y Pagos Insuco en Linea Contacto Licenciaturas Administración de Empresas Administración y Sistemas Ciencias de la Comunicación Ciencias Jurídicas Comercio Internacional Contador Público e Informática Contador Público y Auditor Diseño Gráfico Licenciado en Educación Licenciado en Psicología Ingenierías Ingeniería Industrial Sistemas Computacionales Preparatoria Analista Programador Bachillerato General Mantenimiento y Reparacion de Computadoras Tecnico Analista Programador Técnico en Asistente Administrativo Técnico en Contabilidad Técnico en Mantenimiento y Reparacion Diplomados Asistente Administrativo Diseño Gráfico y Web Inglés Mantenimiento y Reparación de PCs Office Express 30 Años Formando Profesionistas Inscripciones Abiertas Informes Bienvenido Solicita tú beca ¡HOY! Informes Calidad Educativa Generación 2016 Ver Galeria Actividades Deportivas Ve las actividades estudiantiles Galeria INFORMES Tel: 11-33-22-00 Un plantel cerca de ti Apodaca T. (81)1352-9766/1352-9765 Centro T. (81)1477-1814/1477-1815 Cuauhtemoc T.(81)8114-8795/1344-1548 Escobedo T. (81)8901-2088/1367-3159 La Fe T. (81)1090-8040/1090-8045 Lincoln T. (81)8370-5308/1133-2300 Ruiz Cortines T. (81)1550-9850/1550-9851 San Nicolás T. (81)8383-1099/1160-1500 San Pedro T. (81)1477-1806/1477-1807 Vida estudiantil Actividades Deportivas Actividades Artísticas y Culturales Relaciones Empresariales Previous Next Contamos con bolsa de trabajo Regístrate en nuestra Bolsa de Trabajo y encuentra\nun empleo que te permita trabajar y estudiar ¡Regístrate aquí! Institución incorporada a la Secretaría de Educación Información general Licenciaturas Ingenierías Preparatorias Diplomados 224 Calle 5 de Mayo Poniente 64000 Monterrey, México (81) 1133-2200 informes@insuco.edu.mx Redes sociales Facebook Twitter Youtube Google+ Becas e Inscripciones Facturación Servicios Escolares y Pagos Insuco en Linea Contacto Licenciaturas Ingenierías Preparatorias Diplomados 224 Calle 5 de Mayo Poniente 64000 Monterrey, México (81) 1133-2200 informes@insuco.edu.mx 2016 Universidad INSUCO. Todos los derechos reservados.",
+  "structure": [
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "#text",
+                  "text": "Chat en Vivo"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "nav",
+      "children": [
+        {
+          "tag": "ul",
+          "children": [
+            {
+              "tag": "li",
+              "text": "Becas e Inscripciones"
+            },
+            {
+              "tag": "#text",
+              "text": "php print_insuco_contact_form_url();<li class=\"insuco-col-5\"><a href=\"http://insuco.edu.mx/facturacion/\">Facturación</a></li>\n    \t\t\t<li class=\"insuco-col-5\"><a href=\"http://insuco.edu.mx/servicios-escolares-y-pagos/\">Servicios Escolares</a></li>"
+            },
+            {
+              "tag": "li",
+              "text": "Servicios al Alumno"
+            },
+            {
+              "tag": "li",
+              "text": "Contacto"
+            },
+            {
+              "tag": "li",
+              "text": "Insuco en Línea"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "nav",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "ul",
+              "children": [
+                {
+                  "tag": "li",
+                  "text": "Licenciaturas"
+                },
+                {
+                  "tag": "li",
+                  "text": "Ingenierías"
+                },
+                {
+                  "tag": "li",
+                  "text": "Preparatorias"
+                },
+                {
+                  "tag": "li",
+                  "text": "Diplomados"
+                },
+                {
+                  "tag": "li",
+                  "text": "Becas e Inscripciones"
+                },
+                {
+                  "tag": "li",
+                  "text": "Facturación"
+                },
+                {
+                  "tag": "li",
+                  "text": "Servicios Escolares y Pagos"
+                },
+                {
+                  "tag": "li",
+                  "text": "Insuco en Linea"
+                },
+                {
+                  "tag": "li",
+                  "text": "Contacto"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "header",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "ul",
+              "children": [
+                {
+                  "tag": "li",
+                  "text": "Licenciaturas Administración de Empresas Administración y Sistemas Ciencias de la Comunicación Ciencias Jurídicas Comercio Internacional Contador Público e Informática Contador Público y Auditor Diseño Gráfico Licenciado en Educación Licenciado en Psicología"
+                },
+                {
+                  "tag": "li",
+                  "text": "Ingenierías Ingeniería Industrial Sistemas Computacionales"
+                },
+                {
+                  "tag": "li",
+                  "text": "Preparatoria Analista Programador Bachillerato General Mantenimiento y Reparacion de Computadoras Tecnico Analista Programador Técnico en Asistente Administrativo Técnico en Contabilidad Técnico en Mantenimiento y Reparacion"
+                },
+                {
+                  "tag": "li",
+                  "text": "Diplomados Asistente Administrativo Diseño Gráfico y Web Inglés Mantenimiento y Reparación de PCs Office Express"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h1",
+                      "text": "30 Años Formando Profesionistas"
+                    },
+                    {
+                      "tag": "h2",
+                      "text": "Inscripciones Abiertas"
+                    },
+                    {
+                      "tag": "p",
+                      "text": "Informes"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h1",
+                      "text": "Bienvenido"
+                    },
+                    {
+                      "tag": "h2",
+                      "text": "Solicita tú beca ¡HOY!"
+                    },
+                    {
+                      "tag": "p",
+                      "text": "Informes"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h1",
+                      "text": "Calidad Educativa"
+                    },
+                    {
+                      "tag": "h2",
+                      "text": "Generación 2016"
+                    },
+                    {
+                      "tag": "p",
+                      "text": "Ver Galeria"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h1",
+                      "text": "Actividades Deportivas"
+                    },
+                    {
+                      "tag": "h2",
+                      "text": "Ve las actividades estudiantiles"
+                    },
+                    {
+                      "tag": "p",
+                      "text": "Galeria"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "#text",
+              "text": "MJOD 2017-06-08"
+            },
+            {
+              "tag": "b",
+              "text": "INFORMES"
+            },
+            {
+              "tag": "b",
+              "text": "Tel: 11-33-22-00"
+            },
+            {
+              "tag": "h1",
+              "text": "Un plantel cerca de ti"
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": "Apodaca T. (81)1352-9766/1352-9765"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": "Centro T. (81)1477-1814/1477-1815"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": "Cuauhtemoc T.(81)8114-8795/1344-1548"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": "Escobedo T. (81)8901-2088/1367-3159"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": "La Fe T. (81)1090-8040/1090-8045"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": "Lincoln T. (81)8370-5308/1133-2300"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": "Ruiz Cortines T. (81)1550-9850/1550-9851"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": "San Nicolás T. (81)8383-1099/1160-1500"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "text": "San Pedro T. (81)1477-1806/1477-1807"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "h1",
+          "text": "Vida estudiantil"
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "p",
+                                  "text": "Actividades Deportivas"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "p",
+                                  "text": "Actividades Artísticas y Culturales"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "tag": "p",
+                                  "text": "Relaciones Empresariales"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "a",
+              "text": "Previous",
+              "href": "#life-carousel"
+            },
+            {
+              "tag": "a",
+              "text": "Next",
+              "href": "#life-carousel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "h1",
+                  "text": "Contamos con bolsa de trabajo"
+                },
+                {
+                  "tag": "h3",
+                  "text": "Regístrate en nuestra Bolsa de Trabajo y encuentra\nun empleo que te permita trabajar y estudiar"
+                },
+                {
+                  "tag": "p",
+                  "text": "¡Regístrate aquí!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "p",
+          "text": "Institución incorporada a la Secretaría de Educación"
+        }
+      ]
+    },
+    {
+      "tag": "footer",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "p",
+              "text": "Información general"
+            },
+            {
+              "tag": "ul",
+              "children": [
+                {
+                  "tag": "li",
+                  "text": "Licenciaturas"
+                },
+                {
+                  "tag": "li",
+                  "text": "Ingenierías"
+                },
+                {
+                  "tag": "li",
+                  "text": "Preparatorias"
+                },
+                {
+                  "tag": "li",
+                  "text": "Diplomados"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "address",
+              "children": [
+                {
+                  "tag": "#text",
+                  "text": "224 Calle 5 de Mayo Poniente 64000 Monterrey, México"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "text": "(81) 1133-2200"
+            },
+            {
+              "tag": "p",
+              "text": "informes@insuco.edu.mx"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "p",
+              "text": "Redes sociales"
+            },
+            {
+              "tag": "ul",
+              "children": [
+                {
+                  "tag": "li",
+                  "text": "Facebook"
+                },
+                {
+                  "tag": "li",
+                  "text": "Twitter"
+                },
+                {
+                  "tag": "li",
+                  "text": "Youtube"
+                },
+                {
+                  "tag": "li",
+                  "text": "Google+"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "footer",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "ul",
+              "children": [
+                {
+                  "tag": "li",
+                  "text": "Becas e Inscripciones"
+                },
+                {
+                  "tag": "li",
+                  "text": "Facturación"
+                },
+                {
+                  "tag": "li",
+                  "text": "Servicios Escolares y Pagos"
+                },
+                {
+                  "tag": "li",
+                  "text": "Insuco en Linea"
+                },
+                {
+                  "tag": "li",
+                  "text": "Contacto"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "ul",
+              "children": [
+                {
+                  "tag": "li",
+                  "text": "Licenciaturas"
+                },
+                {
+                  "tag": "li",
+                  "text": "Ingenierías"
+                },
+                {
+                  "tag": "li",
+                  "text": "Preparatorias"
+                },
+                {
+                  "tag": "li",
+                  "text": "Diplomados"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "address",
+          "children": [
+            {
+              "tag": "#text",
+              "text": "224 Calle 5 de Mayo Poniente 64000 Monterrey, México"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "text": "(81) 1133-2200"
+        },
+        {
+          "tag": "p",
+          "text": "informes@insuco.edu.mx"
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "p",
+          "text": "2016 Universidad INSUCO. Todos los derechos reservados."
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Becas e Inscripciones",
+      "href": "http://insucorectoria.pagedemo.co/"
+    },
+    {
+      "text": "Servicios al Alumno",
+      "href": "http://insuco.edu.mx/servicios-escolares-y-pagos/"
+    },
+    {
+      "text": "Contacto",
+      "href": "http://insuco.edu.mx/contacto/"
+    },
+    {
+      "text": "Insuco en Línea",
+      "href": "http://insuco.edu.mx/insucoenlinea.html"
+    },
+    {
+      "text": "Licenciaturas",
+      "href": "http://insuco.edu.mx/Bachelors/"
+    },
+    {
+      "text": "Ingenierías",
+      "href": "http://insuco.edu.mx/engineerings/"
+    },
+    {
+      "text": "Preparatorias",
+      "href": "http://insuco.edu.mx/preparatories/"
+    },
+    {
+      "text": "Diplomados",
+      "href": "http://insuco.edu.mx/certifications/"
+    },
+    {
+      "text": "Becas e Inscripciones",
+      "href": "http://insucorectoria.pagedemo.co/"
+    },
+    {
+      "text": "Facturación",
+      "href": "http://insuco.edu.mx/facturacion/"
+    },
+    {
+      "text": "Servicios Escolares y Pagos",
+      "href": "http://insuco.edu.mx/servicios-escolares-y-pagos/"
+    },
+    {
+      "text": "Insuco en Linea",
+      "href": "http://insuco.edu.mx/insucoenlinea.html"
+    },
+    {
+      "text": "Contacto",
+      "href": "http://insuco.edu.mx/contacto/"
+    },
+    {
+      "text": "Administración de Empresas",
+      "href": "http://insuco.edu.mx/bachelors/administracion-de-empresas/"
+    },
+    {
+      "text": "Administración y Sistemas",
+      "href": "http://insuco.edu.mx/bachelors/administracion-y-sistemas/"
+    },
+    {
+      "text": "Ciencias de la Comunicación",
+      "href": "http://insuco.edu.mx/bachelors/ciencias-de-la-comunicacion/"
+    },
+    {
+      "text": "Ciencias Jurídicas",
+      "href": "http://insuco.edu.mx/bachelors/ciencias-juridicas/"
+    },
+    {
+      "text": "Comercio Internacional",
+      "href": "http://insuco.edu.mx/bachelors/comercio-internacional/"
+    },
+    {
+      "text": "Contador Público e Informática",
+      "href": "http://insuco.edu.mx/bachelors/contador-publico-e-informatica/"
+    },
+    {
+      "text": "Contador Público y Auditor",
+      "href": "http://insuco.edu.mx/bachelors/contador-publico-y-auditor/"
+    },
+    {
+      "text": "Diseño Gráfico",
+      "href": "http://insuco.edu.mx/bachelors/diseno-grafico/"
+    },
+    {
+      "text": "Licenciado en Educación",
+      "href": "http://insuco.edu.mx/bachelors/educacion-y-administracion/"
+    },
+    {
+      "text": "Licenciado en Psicología",
+      "href": "http://insuco.edu.mx/bachelors/licenciatura-en-psicologia/"
+    },
+    {
+      "text": "Ingeniería Industrial",
+      "href": "http://insuco.edu.mx/engineerings/ingenieria-industrial/"
+    },
+    {
+      "text": "Sistemas Computacionales",
+      "href": "http://insuco.edu.mx/engineerings/sistemas-computacionales/"
+    },
+    {
+      "text": "Analista Programador",
+      "href": "http://insuco.edu.mx/preparatories/analista-programador/"
+    },
+    {
+      "text": "Bachillerato General",
+      "href": "http://insuco.edu.mx/preparatories/bachillerato-general/"
+    },
+    {
+      "text": "Mantenimiento y Reparacion de Computadoras",
+      "href": "http://insuco.edu.mx/preparatories/tecnico-en-mantenimiento-y-reparacion/"
+    },
+    {
+      "text": "Tecnico Analista Programador",
+      "href": "http://insuco.edu.mx/preparatories/tecnico-analista-programador/"
+    },
+    {
+      "text": "Técnico en Asistente Administrativo",
+      "href": "http://insuco.edu.mx/preparatories/tecnico-en-asistente-administrativo/"
+    },
+    {
+      "text": "Técnico en Contabilidad",
+      "href": "http://insuco.edu.mx/preparatories/tecnico-en-contabilidad/"
+    },
+    {
+      "text": "Técnico en Mantenimiento y Reparacion",
+      "href": "http://insuco.edu.mx/preparatories/mantenimiento-y-reparacion-de-computadoras/"
+    },
+    {
+      "text": "Asistente Administrativo",
+      "href": "http://insuco.edu.mx/certifications/asistente-administrativo/"
+    },
+    {
+      "text": "Diseño Gráfico y Web",
+      "href": "http://insuco.edu.mx/certifications/diseno-grafico-y-web/"
+    },
+    {
+      "text": "Inglés",
+      "href": "http://insuco.edu.mx/certifications/ingles/"
+    },
+    {
+      "text": "Mantenimiento y Reparación de PCs",
+      "href": "http://insuco.edu.mx/certifications/mantenimiento-y-reparacion-de-pcs/"
+    },
+    {
+      "text": "Office Express",
+      "href": "http://insuco.edu.mx/certifications/office-express/"
+    },
+    {
+      "text": "Informes",
+      "href": "http://insucorectoria.pagedemo.co/"
+    },
+    {
+      "text": "Informes",
+      "href": "http://insucorectoria.pagedemo.co/"
+    },
+    {
+      "text": "Ver Galeria",
+      "href": "https://www.facebook.com/UniversidadInsuco/photos/?tab=album&album_id=1032054206890562"
+    },
+    {
+      "text": "Galeria",
+      "href": "https://www.facebook.com/UniversidadInsuco/photos/?tab=albums"
+    },
+    {
+      "text": "Apodaca",
+      "href": "http://insuco.edu.mx/campuses/apodaca/"
+    },
+    {
+      "text": "Centro",
+      "href": "http://insuco.edu.mx/campuses/centro/"
+    },
+    {
+      "text": "Cuauhtemoc",
+      "href": "http://insuco.edu.mx/campuses/cuauhtemoc/"
+    },
+    {
+      "text": "Escobedo",
+      "href": "http://insuco.edu.mx/campuses/escobedo/"
+    },
+    {
+      "text": "La Fe",
+      "href": "http://insuco.edu.mx/campuses/la-fe/"
+    },
+    {
+      "text": "Lincoln",
+      "href": "http://insuco.edu.mx/campuses/lincoln/"
+    },
+    {
+      "text": "Ruiz Cortines",
+      "href": "http://insuco.edu.mx/campuses/ruiz-cortines/"
+    },
+    {
+      "text": "San Nicolás",
+      "href": "http://insuco.edu.mx/campuses/san-nicolas/"
+    },
+    {
+      "text": "San Pedro",
+      "href": "http://insuco.edu.mx/campuses/san-pedro/"
+    },
+    {
+      "text": "Previous",
+      "href": "#life-carousel"
+    },
+    {
+      "text": "Next",
+      "href": "#life-carousel"
+    },
+    {
+      "text": "¡Regístrate aquí!",
+      "href": "https://insucoedumx.unifik.com/empleo/login.jsf"
+    },
+    {
+      "text": "Licenciaturas",
+      "href": "http://insuco.edu.mx/bachelors/"
+    },
+    {
+      "text": "Ingenierías",
+      "href": "http://insuco.edu.mx/engineerings/"
+    },
+    {
+      "text": "Preparatorias",
+      "href": "http://insuco.edu.mx/preparatories/"
+    },
+    {
+      "text": "Diplomados",
+      "href": "http://insuco.edu.mx/certifications/"
+    },
+    {
+      "text": "Facebook",
+      "href": "https://www.facebook.com/UniversidadInsuco"
+    },
+    {
+      "text": "Twitter",
+      "href": "https://twitter.com/Uinsuco"
+    },
+    {
+      "text": "Becas e Inscripciones",
+      "href": "http://insucorectoria.pagedemo.co/"
+    },
+    {
+      "text": "Facturación",
+      "href": "http://insuco.edu.mx/facturacion/"
+    },
+    {
+      "text": "Servicios Escolares y Pagos",
+      "href": "http://insuco.edu.mx/servicios-escolares-y-pagos/"
+    },
+    {
+      "text": "Insuco en Linea",
+      "href": "http://insuco.edu.mx/insucoenlinea.html"
+    },
+    {
+      "text": "Contacto",
+      "href": "http://insuco.edu.mx/contacto/"
+    },
+    {
+      "text": "Licenciaturas",
+      "href": "http://insuco.edu.mx/bachelors/"
+    },
+    {
+      "text": "Ingenierías",
+      "href": "http://insuco.edu.mx/engineerings/"
+    },
+    {
+      "text": "Preparatorias",
+      "href": "http://insuco.edu.mx/preparatories/"
+    },
+    {
+      "text": "Diplomados",
+      "href": "http://insuco.edu.mx/certifications/"
+    }
+  ],
+  "task_id": "universidad-insuco__main__2017",
+  "university": "UNIVERSIDAD INSUCO",
+  "site_type": "main",
+  "year": 2017,
+  "source_url": "https://web.archive.org/web/20171029084905/http://insuco.edu.mx:80/"
+}

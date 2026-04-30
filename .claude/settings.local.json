@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import json; d=json.load\\(open\\('universities_main_urls.json','r',encoding='utf-8'\\)\\); print\\(f'Total universities: {len\\(d\\)}'\\); has_programs = [u for u in d if u.get\\('programs'\\)]; print\\(f'With programs: {len\\(has_programs\\)}'\\); print\\('Sample with programs:'\\); [print\\(f'  {u[\\\\\"name\\\\\"]}: {len\\(u[\\\\\"programs\\\\\"]\\)} programs'\\) for u in has_programs[:5]]\")",
+      "Bash(python -c \"import json; d=json.load\\(open\\('metadata_2000_2026.json','r',encoding='utf-8'\\)\\); print\\(f'Total results: {len\\(d[\\\\\"results\\\\\"]\\)}'\\); zero = [r for r in d['results'] if r['total_screenshots']==0]; print\\(f'Zero screenshots: {len\\(zero\\)}'\\); nonzero = [r for r in d['results'] if r['total_screenshots']>0]; print\\(f'With screenshots: {len\\(nonzero\\)}'\\)\")",
+      "Bash(python -c ':*)",
+      "Bash(python main.py --help)",
+      "Bash(python main.py scrape --help)",
+      "Bash(python -c \"import ast; [ast.parse\\(open\\(f,encoding='utf-8'\\).read\\(\\)\\) for f in \\('src/scraper.py','src/orchestrator.py','src/wayback.py','src/rate_limiter.py'\\)]; print\\('OK: all four modules parse cleanly'\\)\")",
+      "Bash(python -c \"import ast; [ast.parse\\(open\\(f,encoding='utf-8'\\).read\\(\\)\\) for f in \\('src/scraper.py','src/orchestrator.py','src/wayback.py','src/checkpoint.py','src/browser.py','src/models.py','main.py'\\)]; print\\('OK: all modules parse'\\)\")",
+      "Bash(venv\\\\Scripts\\\\python -c \"from src.orchestrator import Orchestrator; from src.checkpoint import CheckpointDB; from src.wayback import WaybackClient; print\\('imports OK'\\)\")",
+      "Bash(venv\\\\Scripts\\\\python main.py discover --help)",
+      "PowerShell(venv\\\\Scripts\\\\python.exe -c \"from src.orchestrator import Orchestrator; from src.checkpoint import CheckpointDB; from src.wayback import WaybackClient; from src.scraper import PageScraper; from src.browser import BrowserManager; print\\('imports OK'\\)\")"
+    ]
+  }
+}

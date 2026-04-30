@@ -1,0 +1,331 @@
+{
+  "page_title": "UAEH :: Universidad Autónoma del Estado de Hidalgo",
+  "meta_description": "Sitio Web de la Universidad Autonoma del Estado de Hidalgo (UAEH)",
+  "full_text": "Error: 404 Gestión Universitaria Organizaciones Universitarias Sectores universitarios Defensor Universitario Contraloría General Direcciones Generales Directorio Enlaces Catálogo de servicios Rectoría Secretaría General División de Administración y Finanzas División de Docencia División de Extensión de la Cultura División de Investigación y Posgrado División de Vinculación Fundación Hidalguense Sindicato de Personal Académico (SPAUAEH) Sindicato Único de Trabajadores y Empleados (SUTEUAEH) Mapa de Ubicación UAEH Reporte Metereológico Universitario Conversor de Divisas : Currency converter Correo Electrónico / E-mail Página Oficial de los 50 Años de la Universidad Error: 404",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "#text",
+              "text": "Error: 404"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "text": "Gestión Universitaria",
+                              "href": "javascript:;"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Organizaciones Universitarias",
+                              "href": "javascript:;"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Sectores universitarios",
+                              "href": "javascript:;"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Defensor Universitario",
+                              "href": "http://www.uaeh.edu.mx/defensor_univ/index.html"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Contraloría General",
+                              "href": "http://www.uaeh.edu.mx/adminyserv/dir_generales/contraloria/index.html"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Direcciones Generales",
+                              "href": "http://www.uaeh.edu.mx/adminyserv/dir_generales/index.html"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Directorio",
+                              "href": "javascript:abrirDirectorio();"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Enlaces",
+                              "href": "http://www.uaeh.edu.mx/enlaces/perfil_enlace.html"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Catálogo de servicios",
+                              "href": "http://www.uaeh.edu.mx/vinculacion/catalogo/es/es.html"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "text": "Rectoría",
+                              "href": "http://www.uaeh.edu.mx/adminyserv/gesuniv/rectoria/index.html"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Secretaría General",
+                              "href": "http://www.uaeh.edu.mx/adminyserv/gesuniv/secretaria_gral/index.html"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "División de Administración y Finanzas",
+                              "href": "http://www.uaeh.edu.mx/adminyserv/gesuniv/div_admonfin/index.html"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "División de Docencia",
+                              "href": "http://www.uaeh.edu.mx/adminyserv/gesuniv/div_docencia/index.html"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "División de Extensión de la Cultura",
+                              "href": "http://www.uaeh.edu.mx/adminyserv/gesuniv/div_ext/index.html"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "División de Investigación y Posgrado",
+                              "href": "http://www.uaeh.edu.mx/adminyserv/gesuniv/div_posgrado/index.html"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "División de Vinculación",
+                              "href": "http://www.uaeh.edu.mx/adminyserv/gesuniv/div_vin/index.html"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "text": "Fundación Hidalguense",
+                              "href": "http://fundacionhidalguense.org.mx/site/"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "text": "Sindicato de Personal Académico (SPAUAEH)",
+                              "href": "http://www.spauaeh.org/"
+                            },
+                            {
+                              "tag": "a",
+                              "text": "Sindicato Único de Trabajadores y Empleados (SUTEUAEH)",
+                              "href": "http://www.uaeh.edu.mx/adminyserv/sector_univ/suteuaeh/index.html"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "Mapa de Ubicación UAEH",
+                      "href": "javascript:void(0);"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "Reporte Metereológico Universitario",
+                      "href": "http://www.uaeh.edu.mx/principal/clima/clima.swf"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "Conversor de Divisas : Currency converter",
+                      "href": "http://www.uaeh.edu.mx/principal/conversor/divisas.swf"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "Correo Electrónico / E-mail",
+                      "href": "http://www.uaeh.edu.mx/principal/perfil_mail.html"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "Página Oficial de los 50 Años de la Universidad",
+                      "href": "http://www.uaeh.edu.mx/50aniversario/index.html"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "#text",
+              "text": "Error: 404"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Gestión Universitaria",
+      "href": "javascript:;"
+    },
+    {
+      "text": "Organizaciones Universitarias",
+      "href": "javascript:;"
+    },
+    {
+      "text": "Sectores universitarios",
+      "href": "javascript:;"
+    },
+    {
+      "text": "Defensor Universitario",
+      "href": "http://www.uaeh.edu.mx/defensor_univ/index.html"
+    },
+    {
+      "text": "Contraloría General",
+      "href": "http://www.uaeh.edu.mx/adminyserv/dir_generales/contraloria/index.html"
+    },
+    {
+      "text": "Direcciones Generales",
+      "href": "http://www.uaeh.edu.mx/adminyserv/dir_generales/index.html"
+    },
+    {
+      "text": "Directorio",
+      "href": "javascript:abrirDirectorio();"
+    },
+    {
+      "text": "Enlaces",
+      "href": "http://www.uaeh.edu.mx/enlaces/perfil_enlace.html"
+    },
+    {
+      "text": "Catálogo de servicios",
+      "href": "http://www.uaeh.edu.mx/vinculacion/catalogo/es/es.html"
+    },
+    {
+      "text": "Rectoría",
+      "href": "http://www.uaeh.edu.mx/adminyserv/gesuniv/rectoria/index.html"
+    },
+    {
+      "text": "Secretaría General",
+      "href": "http://www.uaeh.edu.mx/adminyserv/gesuniv/secretaria_gral/index.html"
+    },
+    {
+      "text": "División de Administración y Finanzas",
+      "href": "http://www.uaeh.edu.mx/adminyserv/gesuniv/div_admonfin/index.html"
+    },
+    {
+      "text": "División de Docencia",
+      "href": "http://www.uaeh.edu.mx/adminyserv/gesuniv/div_docencia/index.html"
+    },
+    {
+      "text": "División de Extensión de la Cultura",
+      "href": "http://www.uaeh.edu.mx/adminyserv/gesuniv/div_ext/index.html"
+    },
+    {
+      "text": "División de Investigación y Posgrado",
+      "href": "http://www.uaeh.edu.mx/adminyserv/gesuniv/div_posgrado/index.html"
+    },
+    {
+      "text": "División de Vinculación",
+      "href": "http://www.uaeh.edu.mx/adminyserv/gesuniv/div_vin/index.html"
+    },
+    {
+      "text": "Fundación Hidalguense",
+      "href": "http://fundacionhidalguense.org.mx/site/"
+    },
+    {
+      "text": "Sindicato de Personal Académico (SPAUAEH)",
+      "href": "http://www.spauaeh.org/"
+    },
+    {
+      "text": "Sindicato Único de Trabajadores y Empleados (SUTEUAEH)",
+      "href": "http://www.uaeh.edu.mx/adminyserv/sector_univ/suteuaeh/index.html"
+    },
+    {
+      "text": "Mapa de UbicaciónUAEH",
+      "href": "javascript:void(0);"
+    },
+    {
+      "text": "Reporte MetereológicoUniversitario",
+      "href": "http://www.uaeh.edu.mx/principal/clima/clima.swf"
+    },
+    {
+      "text": "Conversor de Divisas : Currency converter",
+      "href": "http://www.uaeh.edu.mx/principal/conversor/divisas.swf"
+    },
+    {
+      "text": "Correo Electrónico / E-mail",
+      "href": "http://www.uaeh.edu.mx/principal/perfil_mail.html"
+    },
+    {
+      "text": "Página Oficial de los 50 Años de la Universidad",
+      "href": "http://www.uaeh.edu.mx/50aniversario/index.html"
+    }
+  ],
+  "task_id": "escuela-superior-de-actopan__main__2011",
+  "university": "ESCUELA SUPERIOR DE ACTOPAN",
+  "site_type": "main",
+  "year": 2011,
+  "source_url": "https://web.archive.org/web/20111112135152/http://www.uaeh.edu.mx:80/"
+}

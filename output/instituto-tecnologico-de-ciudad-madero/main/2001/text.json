@@ -1,0 +1,76 @@
+{
+  "page_title": "ITCM",
+  "meta_description": "",
+  "full_text": "En la elaboración de este sitio se utilizó Macromedia \n  Flash 5. Si no puede usted ver la animación en la parte \n        superior, necesita instalar el Flash \n        Player de Macromedia, haga click en el logo para obtenerlo. O bien conozca, en modo texto, un poco acerca del ITCM . Instituto Tecnológico \n        de Ciudad Madero Copyright - All Rights Reserved Site Nodo M@dero, 2001 itcm@itcm.edu.mx",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "p",
+      "text": "En la elaboración de este sitio se utilizó Macromedia \n  Flash 5."
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Si no puede usted ver la animación en la parte \n        superior, necesita instalar el Flash \n        Player de Macromedia, haga click en el logo para obtenerlo."
+                },
+                {
+                  "tag": "td",
+                  "text": "O bien conozca, en modo texto, un poco acerca del ITCM ."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Instituto Tecnológico \n        de Ciudad Madero Copyright - All Rights Reserved Site Nodo M@dero, 2001 itcm@itcm.edu.mx"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Flash \n        Player",
+      "href": "http://www.macromedia.com/go/getflashplayer/"
+    },
+    {
+      "text": "ITCM",
+      "href": "itcmtexto.htm"
+    }
+  ],
+  "task_id": "instituto-tecnologico-de-ciudad-madero__main__2001",
+  "university": "INSTITUTO TECNOLOGICO DE CIUDAD MADERO",
+  "site_type": "main",
+  "year": 2001,
+  "source_url": "https://web.archive.org/web/20011128162252/http://www.itcm.edu.mx:80/"
+}

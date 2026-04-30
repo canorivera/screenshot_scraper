@@ -1,0 +1,67 @@
+{
+  "page_title": "",
+  "meta_description": "",
+  "full_text": "This domain has expired. Please renew it at Dynadot.com $9.99 domains, $2.00 privacy, $1.00 hosting, $15.99 ssl certs Bid on this domain!",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "table",
+              "children": [
+                {
+                  "tag": "tbody",
+                  "children": [
+                    {
+                      "tag": "tr",
+                      "children": [
+                        {
+                          "tag": "td",
+                          "text": "This domain has expired. Please renew it at Dynadot.com $9.99 domains, $2.00 privacy, $1.00 hosting, $15.99 ssl certs"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "Bid on this domain!"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "renew",
+      "href": "http://www.dynadot.com/community/help/question/renew-domain"
+    },
+    {
+      "text": "Dynadot.com",
+      "href": "http://www.dynadot.com/"
+    },
+    {
+      "text": "Bid on thisdomain!",
+      "href": "http://www.dynadot.com/expired/uvm.mx"
+    }
+  ],
+  "task_id": "universidad-del-valle-de-mexico-campus-uno-hermosillo__main__2014",
+  "university": "UNIVERSIDAD DEL VALLE DE MÉXICO - CAMPUS UNO HERMOSILLO",
+  "site_type": "main",
+  "year": 2014,
+  "source_url": "https://web.archive.org/web/20141024224014/http://uvm.mx:80/"
+}

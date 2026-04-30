@@ -1,0 +1,129 @@
+{
+  "page_title": "Bienvenido a UNITEC - Universidad Tecnológica de México",
+  "meta_description": "Página de la Universidad Tecnológica de México, ciencia y técnica con humanismo. Contiene información para prospectos, alumnos, exalumnos. Visítanos.",
+  "full_text": ". . . . . . . Incubadora de Empresas INITE Espacios Virtuales Acad... UNITEC®-EOI Directorio Ligas Interesantes . . No. de visitantes desde agosto \n  de 1999",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "."
+                },
+                {
+                  "tag": "td",
+                  "text": "."
+                },
+                {
+                  "tag": "td",
+                  "text": "."
+                },
+                {
+                  "tag": "td",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "."
+                },
+                {
+                  "tag": "td",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Incubadora de Empresas INITE Espacios Virtuales Acad... UNITEC®-EOI Directorio Ligas Interesantes"
+                },
+                {
+                  "tag": "#text",
+                  "text": "Terminan ligas secundarias"
+                },
+                {
+                  "tag": "td",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "p",
+      "text": "No. de visitantes desde agosto \n  de 1999"
+    }
+  ],
+  "links": [
+    {
+      "text": "Incubadora de Empresas",
+      "href": "incubadora/index.html"
+    },
+    {
+      "text": "INITE",
+      "href": "inite/index.html"
+    },
+    {
+      "text": "Espacios Virtuales Acad...",
+      "href": "http://www.eva.com.mx/"
+    },
+    {
+      "text": "UNITEC®-EOI",
+      "href": "UNITEC-EOI/index.html"
+    },
+    {
+      "text": "Directorio",
+      "href": "pa/ig/dir/index.html"
+    },
+    {
+      "text": "Ligas Interesantes",
+      "href": "ligas.html"
+    }
+  ],
+  "task_id": "universidad-tecnologica-de-mexico__main__2002",
+  "university": "UNIVERSIDAD TECNOLOGICA DE MEXICO",
+  "site_type": "main",
+  "year": 2002,
+  "source_url": "https://web.archive.org/web/20021121034346/http://www.unitec.mx:80/"
+}

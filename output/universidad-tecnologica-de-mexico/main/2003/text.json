@@ -1,0 +1,264 @@
+{
+  "page_title": "Inicio",
+  "meta_description": "",
+  "full_text": "Índice | Comentarios | Sala \n            de Prensa Inicio Conócenos Empleo \n          en Unitec Planteles Bolsa \n          de Trabajo ¿Interesado? \n          Regístrate Oferta \n          Educativa Instituto \n          de Investigación Incubadora Noticias Eventos Crédito \n          Educativo Inicio > Admisiones Alumnos Exalumnos Universidad Tecnológica de México Copyright 2003 UNITEC",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "table",
+              "children": [
+                {
+                  "tag": "tbody",
+                  "children": [
+                    {
+                      "tag": "tr",
+                      "children": [
+                        {
+                          "tag": "td",
+                          "text": "Índice | Comentarios | Sala \n            de Prensa"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "table",
+              "children": [
+                {
+                  "tag": "tbody",
+                  "children": [
+                    {
+                      "tag": "tr",
+                      "children": [
+                        {
+                          "tag": "td",
+                          "text": "Inicio"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "Conócenos"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "Empleo \n          en Unitec"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "Planteles"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "Bolsa \n          de Trabajo"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "¿Interesado? \n          Regístrate"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tr",
+                      "children": [
+                        {
+                          "tag": "td",
+                          "text": "Oferta \n          Educativa"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "Instituto \n          de Investigación"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "Incubadora"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "Noticias"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "Eventos"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "Crédito \n          Educativo"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "table",
+          "children": [
+            {
+              "tag": "tbody",
+              "children": [
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "Inicio >"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "table",
+              "children": [
+                {
+                  "tag": "tbody",
+                  "children": [
+                    {
+                      "tag": "tr",
+                      "children": [
+                        {
+                          "tag": "td",
+                          "text": "Admisiones"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "Alumnos"
+                        },
+                        {
+                          "tag": "td",
+                          "text": "Exalumnos"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "children": [
+            {
+              "tag": "p",
+              "text": "Universidad Tecnológica de México Copyright 2003 UNITEC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "InstanceEnd"
+    }
+  ],
+  "links": [
+    {
+      "text": "Índice",
+      "href": "mapa.html"
+    },
+    {
+      "text": "Comentarios",
+      "href": "comentarios.html"
+    },
+    {
+      "text": "Sala \n            de Prensa",
+      "href": "Boletin/index.html"
+    },
+    {
+      "text": "Inicio",
+      "href": "index.html"
+    },
+    {
+      "text": "Conócenos",
+      "href": "Acerca/index.html"
+    },
+    {
+      "text": "Empleo \n          en Unitec",
+      "href": "Oportunidades/index.html"
+    },
+    {
+      "text": "Planteles",
+      "href": "Campi/index.html"
+    },
+    {
+      "text": "Bolsa \n          de Trabajo",
+      "href": "Bolsa/index.html"
+    },
+    {
+      "text": "¿Interesado? \n          Regístrate",
+      "href": "registro.html"
+    },
+    {
+      "text": "Oferta \n          Educativa",
+      "href": "Oferta_Educativa/index.html"
+    },
+    {
+      "text": "Instituto \n          de Investigación",
+      "href": "INITE/index.html"
+    },
+    {
+      "text": "Incubadora",
+      "href": "Incubadora/index.html"
+    },
+    {
+      "text": "Noticias",
+      "href": "Noticias/index.html"
+    },
+    {
+      "text": "Eventos",
+      "href": "Eventos/index.html"
+    },
+    {
+      "text": "Crédito \n          Educativo",
+      "href": "Credito_Educativo/index.html"
+    },
+    {
+      "text": "Inicio",
+      "href": "index.html"
+    },
+    {
+      "text": "Admisiones",
+      "href": "admisiones.html"
+    },
+    {
+      "text": "Alumnos",
+      "href": "alumnos.html"
+    },
+    {
+      "text": "Exalumnos",
+      "href": "Exalumnos/index.html"
+    }
+  ],
+  "task_id": "universidad-tecnologica-de-mexico__main__2003",
+  "university": "UNIVERSIDAD TECNOLOGICA DE MEXICO",
+  "site_type": "main",
+  "year": 2003,
+  "source_url": "https://web.archive.org/web/20031021235506/http://www.unitec.mx:80/"
+}

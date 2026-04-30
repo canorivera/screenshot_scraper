@@ -1,0 +1,163 @@
+{
+  "page_title": "ITCM Page - Por mi patria y por mi bien",
+  "meta_description": "XOOPS is a dynamic Object Oriented based open source portal script written in PHP.",
+  "full_text": "INICIO Instituto Tecnológico de Ciudad Madero Información General Servicios Estudiantiles Galería de Imagenes EVENTOS XXVII FESTIVAL NACIONAL DE ARTE Y CULTURA CIICC '06 y SICI '06 CONATEC '06 ¿Qué opinas del nuevo sitio del ITCM? Excelente Bueno Regular Malo TEC MADERO - \"Por mi patria y por mi bien\" BIBLIOTECAS VIRTUALES NUESTRO TEC PROGRAMAS ACADEMICOS Licenciaturas Ingreso Nombre: Contraseña: ¿Perdió su Contraseña? Regístrese Ahora! Instituto Tecnológico de Ciudad Madero Av. 1o. de Mayo esq. Sor Juana Inés de la Cruz s/n Col. Los Mangos C.P.89440 Cd. Madero Tamaulipas, México Conmutador: 01 (833) 357-48-20 Fax: 01 (833) 357-48-20 Ext. 1002 © 2006 Site ITCM Administración del Sitio wmaster@itcm.edu.mx Sitio diseñado para Internet Explorer Resolución mínima de 800x600 pixeles",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "INICIO"
+                },
+                {
+                  "tag": "td",
+                  "text": "Instituto Tecnológico de Ciudad Madero"
+                },
+                {
+                  "tag": "#text",
+                  "text": "Fin de Barra de Encabezado"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "Inicio del Cuerpo del Sitio"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Información General Servicios Estudiantiles Galería de Imagenes EVENTOS XXVII FESTIVAL NACIONAL DE ARTE Y CULTURA CIICC '06 y SICI '06 CONATEC '06 ¿Qué opinas del nuevo sitio del ITCM? Excelente Bueno Regular Malo"
+                },
+                {
+                  "tag": "td",
+                  "text": "TEC MADERO - \"Por mi patria y por mi bien\" BIBLIOTECAS VIRTUALES NUESTRO TEC"
+                },
+                {
+                  "tag": "td",
+                  "text": "PROGRAMAS ACADEMICOS Licenciaturas Ingreso Nombre: Contraseña: ¿Perdió su Contraseña? Regístrese Ahora!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "Inicio de Barra Inferior"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "#text",
+              "text": "slogan"
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Instituto Tecnológico de Ciudad Madero Av. 1o. de Mayo esq. Sor Juana Inés de la Cruz s/n Col. Los Mangos C.P.89440 Cd. Madero Tamaulipas, México Conmutador: 01 (833) 357-48-20 Fax: 01 (833) 357-48-20 Ext. 1002"
+                },
+                {
+                  "tag": "td",
+                  "text": "© 2006 Site ITCM Administración del Sitio wmaster@itcm.edu.mx Sitio diseñado para Internet Explorer Resolución mínima de 800x600 pixeles"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "#text",
+      "text": "Fin de Barra Inferior"
+    }
+  ],
+  "links": [
+    {
+      "text": "INICIO",
+      "href": "http://www.itcm.edu.mx/itcm06/html"
+    },
+    {
+      "text": "Información General",
+      "href": "http://www.itcm.edu.mx/itcm06/html/info/mensaje.php"
+    },
+    {
+      "text": "Servicios Estudiantiles",
+      "href": "http://www.itcm.edu.mx/itcm06/html/servicios/calendario.php"
+    },
+    {
+      "text": "Galería de Imagenes",
+      "href": "http://www.itcm.edu.mx/itcm06/html/logos/logos.php"
+    },
+    {
+      "text": "XXVII FESTIVAL NACIONAL DE ARTE Y CULTURA",
+      "href": "http://www.itcm.edu.mx/FestivalArteyCultura/"
+    },
+    {
+      "text": "CIICC '06 y SICI '06",
+      "href": "http://www.itcm.edu.mx/PagCIICC06/"
+    },
+    {
+      "text": "CONATEC '06",
+      "href": "http://www.itcm.edu.mx/convocaconatec06.pdf"
+    },
+    {
+      "text": "Licenciaturas",
+      "href": "http://www.itcm.edu.mx/itcm06/html/licenciaturas/Sistemas.php"
+    },
+    {
+      "text": "¿Perdió su Contraseña?",
+      "href": "http://www.itcm.edu.mx/itcm06/html/user.php#lost"
+    },
+    {
+      "text": "RegístreseAhora!",
+      "href": "http://www.itcm.edu.mx/itcm06/html/register.php"
+    },
+    {
+      "text": "Administración del Sitio",
+      "href": "http://www.itcm.edu.mx/admon_sitio.php"
+    },
+    {
+      "text": "wmaster@itcm.edu.mx",
+      "href": "http://mailto:wmaster@itcm.edu.mx"
+    }
+  ],
+  "task_id": "instituto-tecnologico-de-ciudad-madero__main__2006",
+  "university": "INSTITUTO TECNOLOGICO DE CIUDAD MADERO",
+  "site_type": "main",
+  "year": 2006,
+  "source_url": "https://web.archive.org/web/20061029050659/http://www.itcm.edu.mx:80/"
+}

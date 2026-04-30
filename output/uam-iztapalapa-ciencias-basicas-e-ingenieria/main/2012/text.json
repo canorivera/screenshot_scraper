@@ -1,0 +1,71 @@
+{
+  "page_title": "Página Principal de la UAM Iztapalapa",
+  "meta_description": "",
+  "full_text": "Av. San Rafael Atlixco N° 186, Col. Vicentina C.P. 09340, Iztapalapa, México D.F.; Tel. 01(55)58044600 Casa de las Bombas Casa de las Bombas Culturales Culturales Deportivos Deportivos CELEX CELEX Cómputo Cómputo Escolares Escolares Registro de autos Registro de autos Rectoría General Rectoría General UAM Azcapotzalco UAM Azcapotzalco UAM Cuajimalpa UAM Cuajimalpa UAM Xochimilco UAM Xochimilco UAM Lerma UAM Lerma Instalaciones Instalaciones Xanum Xanum Titlani Titlani Docencia Docencia Patentes Patentes Páginas de investigación Páginas de investigación Licenciaturas Licenciaturas Carga Académica Carga Académica Páginas Académicas Páginas Académicas Ciencias Básicas e Ingeniería Ciencias Básicas e Ingeniería Ciencias Biológicas y de la Salud Ciencias Biológicas y de la Salud Ciencias Sociales y Humanidades Ciencias Sociales y Humanidades Todos Todos Búsqueda Búsqueda Biblioteca digital Biblioteca digital Revistas electrónicas Revistas electrónicas Tesis Tesis Librería Librería Consejo Académico Consejo Académico Contactos Contactos Cemanáhuac Cemanáhuac Hidrobiológica Hidrobiológica Admisión Admisión Sistemas Escolares Sistemas Escolares Organigrama Ir al nuevo Portal de la UAMI Búsquedas en la UAMI",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "table",
+      "children": [
+        {
+          "tag": "tbody",
+          "children": [
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Av. San Rafael Atlixco N° 186, Col. Vicentina C.P. 09340, Iztapalapa, México D.F.; Tel. 01(55)58044600"
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Casa de las Bombas Casa de las Bombas Culturales Culturales Deportivos Deportivos CELEX CELEX Cómputo Cómputo Escolares Escolares Registro de autos Registro de autos Rectoría General Rectoría General UAM Azcapotzalco UAM Azcapotzalco UAM Cuajimalpa UAM Cuajimalpa UAM Xochimilco UAM Xochimilco UAM Lerma UAM Lerma Instalaciones Instalaciones Xanum Xanum Titlani Titlani Docencia Docencia Patentes Patentes Páginas de investigación Páginas de investigación Licenciaturas Licenciaturas Carga Académica Carga Académica Páginas Académicas Páginas Académicas Ciencias Básicas e Ingeniería Ciencias Básicas e Ingeniería Ciencias Biológicas y de la Salud Ciencias Biológicas y de la Salud Ciencias Sociales y Humanidades Ciencias Sociales y Humanidades Todos Todos Búsqueda Búsqueda Biblioteca digital Biblioteca digital Revistas electrónicas Revistas electrónicas Tesis Tesis Librería Librería Consejo Académico Consejo Académico Contactos Contactos Cemanáhuac Cemanáhuac Hidrobiológica Hidrobiológica Admisión Admisión Sistemas Escolares Sistemas Escolares"
+                }
+              ]
+            },
+            {
+              "tag": "tr",
+              "children": [
+                {
+                  "tag": "td",
+                  "text": "Organigrama Ir al nuevo Portal de la UAMI Búsquedas en la UAMI"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Organigrama",
+      "href": "organizacion_academica/uami_org_generico.htm"
+    },
+    {
+      "text": "Ir al nuevo Portal de la UAMI",
+      "href": "http://portal.izt.uam.mx/"
+    },
+    {
+      "text": "Búsquedas en la UAMI",
+      "href": "buscador/index.htm"
+    }
+  ],
+  "task_id": "uam-iztapalapa-ciencias-basicas-e-ingenieria__main__2012",
+  "university": "UAM IZTAPALAPA CIENCIAS BASICAS E INGENIERIA",
+  "site_type": "main",
+  "year": 2012,
+  "source_url": "https://web.archive.org/web/20121025015359/http://www.iztapalapa.uam.mx/"
+}

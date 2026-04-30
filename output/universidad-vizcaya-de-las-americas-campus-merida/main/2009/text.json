@@ -1,0 +1,58 @@
+{
+  "page_title": "Centro de Estudios Universitarios Vizcaya de las Américas",
+  "meta_description": "",
+  "full_text": "Visita la radio por internet del universo vizcaya Radio Vizcaya Entrevistas, recorridos y entretenimiento conducido por nuestros jóvenes. Vizcaya TV Disfruta de nuestra publicación mensual también en línea Revista Contextos Visitante no.",
+  "structure": [
+    {
+      "tag": "#text",
+      "text": "BEGIN WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "#text",
+      "text": "END WAYBACK TOOLBAR INSERT"
+    },
+    {
+      "tag": "div",
+      "children": [
+        {
+          "tag": "table",
+          "children": [
+            {
+              "tag": "tbody",
+              "children": [
+                {
+                  "tag": "tr",
+                  "children": [
+                    {
+                      "tag": "td",
+                      "text": "Visita la radio por internet del universo vizcaya Radio Vizcaya Entrevistas, recorridos y entretenimiento conducido por nuestros jóvenes. Vizcaya TV Disfruta de nuestra publicación mensual también en línea Revista Contextos Visitante no."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Radio Vizcaya",
+      "href": "ponleplay/"
+    },
+    {
+      "text": "Vizcaya TV",
+      "href": "transeunte/"
+    },
+    {
+      "text": "Revista Contextos",
+      "href": "contextos"
+    }
+  ],
+  "task_id": "universidad-vizcaya-de-las-americas-campus-merida__main__2009",
+  "university": "UNIVERSIDAD VIZCAYA DE LAS AMÉRICAS - CAMPUS MÉRIDA",
+  "site_type": "main",
+  "year": 2009,
+  "source_url": "https://web.archive.org/web/20091126151650/http://www.uva.edu.mx:80/"
+}
